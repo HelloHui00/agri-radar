@@ -52,6 +52,7 @@ def ingest(stream):
     conn = db.get_conn()
     new_cnt = dup_cnt = fail_cnt = 0
     errors = []
+    partials = []   # 源整体成功但部分 query 失败的覆盖缺口
 
     for line in stream:
         line = line.strip()
@@ -72,6 +73,10 @@ def ingest(stream):
         base_w = rec.get("items", [{}])[0].get("base_weight", 3) \
             if rec.get("items") else 3
         mult = db.get_source_multiplier(conn, src_name)
+
+        # 部分 query 失败也要记入覆盖缺口（但不影响源整体 ok 状态）
+        if rec.get("partial_errors"):
+            partials.append({"source": src_name, "partial_errors": rec["partial_errors"]})
 
         for it in rec.get("items", []):
             url = it.get("url", "").strip()
@@ -106,6 +111,10 @@ def ingest(stream):
     conn.execute(
         "INSERT OR REPLACE INTO meta(k,v) VALUES('last_run_errors',?)",
         (json.dumps(errors, ensure_ascii=False),))
+    # 部分 query 失败也记录,用于雷达页源健康展示
+    conn.execute(
+        "INSERT OR REPLACE INTO meta(k,v) VALUES('last_run_partials',?)",
+        (json.dumps(partials, ensure_ascii=False),))
     conn.execute(
         "INSERT OR REPLACE INTO meta(k,v) VALUES('last_run_at',?)",
         (db.now(),))
@@ -115,6 +124,7 @@ def ingest(stream):
     print(json.dumps({
         "new": new_cnt, "duplicates": dup_cnt,
         "failed_sources": fail_cnt, "errors": errors,
+        "partial_sources": len(partials),
     }, ensure_ascii=False))
 
 

@@ -12,3 +12,7 @@ output/
 *.db-journal
 *.db-wal
 *.db-shm
+
+# docs/data/ 是公开 API 产物，不受上面的 data/ 忽略规则影响
+!docs/data/
+!docs/data/*.json

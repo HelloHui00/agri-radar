@@ -1,0 +1,6 @@
+{
+  "generated_at": "2026-12-03T12:35:01.916508+00:00",
+  "strategy": "canonical_url_or_title_similarity_v1",
+  "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
+  "events": []
+}

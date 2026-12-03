@@ -67,6 +67,14 @@ jobs:
           FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
         run: python scripts/feishu_push.py "output/brief_${REPORT_DATE}.md" || true
 
+      - name: Export public radar data (read-only)
+        run: python scripts/intelligence.py
+
+      - name: Validate public JSON outputs
+        run: |
+          python -m json.tool docs/data/latest.json > /dev/null
+          python -m json.tool docs/data/merge-log.json > /dev/null
+
       - name: Generate HTML dashboard
         run: python scripts/generate_pages.py "$REPORT_DATE"
 

@@ -492,6 +492,7 @@ NAV = """
 <div class="nav">
   <div class="nav-inner">
     <a href="index.html" class="primary">今日简报</a>
+    <a href="radar.html">情报雷达</a>
     <a href="archive/index.html">历史归档</a>
     <a href="https://github.com/hellohui00/agri-radar">GitHub</a>
   </div>
@@ -901,7 +902,7 @@ def main():
     if len(sys.argv) > 1:
         date = sys.argv[1]
     else:
-        date = datetime.datetime.now().strftime("%Y-%m-%d")
+        date = os.environ.get("REPORT_DATE") or datetime.datetime.now().strftime("%Y-%m-%d")
 
     brief_path = os.path.join(OUTPUT_DIR, f"brief_{date}.md")
     # 扫描: 源 brief 和平盘 html 两侧都算归档索引依据
