@@ -534,78 +534,31 @@ def generate_index(date_str, brief_md, base_path=""):
     title_suffix = "今日" if not base_path else date_str
     content_html = md_to_html(brief_md)
     meta = get_brief_metadata(brief_md)
-    stats_html = ""
-    if meta["总条数"] > 0:
-        stats_html = f"""
-<div class="stats-bar" role="region" aria-label="今日统计">
-  <div class="stat-item">
-    <div class="stat-label">今日精选</div>
-    <div class="stat-value">{meta["总条数"]}</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-label">科研</div>
-    <div class="stat-value">{meta["科研"]}</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-label">产业界</div>
-    <div class="stat-value">{meta["产业界"]}</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-label">政府部门</div>
-    <div class="stat-value">{meta["政府部门"]}</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-label">公司</div>
-    <div class="stat-value">{meta["公司"]}</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-label">华南三省</div>
-    <div class="stat-value">{meta.get("华南三省", 0)}</div>
-  </div>
-</div>"""
+    archive = bool(base_path)
+    # 偏好快照 + 反馈表单只在今日主页出现，历史归档保持阅读轻量
+    prefs_html = _prefs_snapshot_html() if not archive else ""
+    asset = base_path + "assets/theme.css"
+    if archive:
+        nav = """<div class="nav"><div class="nav-inner"><a href="../index.html">今日简报</a><a href="../radar.html">情报雷达</a><a href="index.html">历史归档</a><a href="https://github.com/hellohui00/agri-radar">GitHub</a></div></div>"""
+        stats_html = ""
+        feedback_html = ""
+        radar_link = "../radar.html"
+    else:
+        nav = NAV
+        stats_html = f"""<div class="stats-bar" aria-label="今日精选 {meta[总条数]} 条">
+  <div class="stat-item"><span class="stat-value">{meta['总条数']}</span><span class="stat-label">条精选</span></div>
+  <span class="stat-label">科研 {meta['科研']} · 产业 {meta['产业界']} · 政府 {meta['政府部门']} · 公司 {meta['公司']} · 华南 {meta.get('华南三省', 0)}</span>
+</div>""" if meta["总条数"] else ""
+        feedback_html = _feedback_card_html(date_str)
+        radar_link = "radar.html"
+    return f"""<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7f4"><meta name="description" content="农业遥感每日简报：真实来源、研究动态与区域情报。">
+<title>农业遥感情报中心 · {title_suffix}</title><link rel="stylesheet" href="{asset}"></head><body>
+<header class="site-head"><div class="site-head-inner"><div class="brand"><div class="brand-kicker">农业遥感 · 每日研究简报</div><h1>农业遥感情报中心</h1></div><div class="date">{date_str}</div></div>{nav}</header>
+<main class="main brief-main" id="main">{stats_html}<article class="card" id="today">{content_html}</article>{feedback_html}</main>
+<footer class="footer"><p>由 agri-radar 自动生成 · <a href="{radar_link}">查看情报雷达与信源状态</a></p><p class="sources-line">内容摘要仅用于选题，请通过原文链接核实数据与结论。</p></footer></body></html>"""
 
-    # 偏好快照 + 反馈表单 (仅在今日主页显示,归档页省略以减重)
-    prefs_html = _prefs_snapshot_html() if not base_path else ""
-    feedback_html = _feedback_card_html(date_str) if not base_path else ""
-
-    return f"""<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>农业遥感情报中心 · {title_suffix}</title>
-<style>{CSS}</style>
-</head>
-<body>
-
-<header class="site-head">
-  <div class="site-head-inner">
-    <div>
-      <div class="eyebrow">Agri-Remote-Sensing Intelligence</div>
-      <h1>农业遥感情报中心</h1>
-    </div>
-    <div class="date">{date_str}</div>
-  </div>
-</header>
-
-{NAV}
-
-<main class="main">
-{stats_html}
-{prefs_html}
-  <article class="card" id="today">
-{content_html}
-  </article>
-{feedback_html}
-</main>
-
-<footer class="footer">
-  <p class="byline">由 <a href="https://github.com/hellohui00/agri-radar">agri-radar</a> 自动生成</p>
-  <p class="sources-line">RSE · ISPRS J P&R · IEEE TGRS · JAG · CEA · ESSD · Nature · Science · PNAS · ESA · NASA · 农业农村部 · 吉林一号 · Planet · Maxar</p>
-</footer>
-
-</body>
-</html>"""
 
 
 def get_brief_metadata(brief_md):
@@ -826,10 +779,10 @@ def generate_archive_index(archive_files, briefs_meta):
         days_html = ""
         for date_str, items in days:
             days_html += f"""
-      <div class="archive-day" onclick="window.location.href='{date_str}.html'">
+      <a class="archive-day" href="{date_str}.html">
         <div class="archive-date">{date_str}</div>
         <div class="archive-meta">{items} 条精选</div>
-      </div>"""
+      </a>"""
         months_html += f"""
 <div class="month-header"><span>{month_name}</span> <span class="badge">{len(days)} 天</span></div>
 <div class="archive-grid">{days_html}
@@ -839,29 +792,10 @@ def generate_archive_index(archive_files, briefs_meta):
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7f4">
 <title>历史简报归档 · 农业遥感情报中心</title>
-<style>{CSS}</style>
-<style>
-body {{ background: var(--bg); }}
-.arch-wrap {{ max-width: 880px; margin: 0 auto; padding: 2.2rem 1.5rem 3rem; }}
-.back-link {{
-  display: inline-block;
-  margin-bottom: 1.2rem;
-  color: var(--accent);
-  text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 500;
-}}
-.back-link:hover {{ color: var(--accent-strong); }}
-.arch-title {{
-  font-size: 1.5rem;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  color: var(--text);
-  margin-bottom: 1.6rem;
-}}
-</style>
+<link rel="stylesheet" href="../assets/theme.css">
+
 </head>
 <body>
 
@@ -956,7 +890,7 @@ def main():
         brief_file = os.path.join(OUTPUT_DIR, f"brief_{date_str}.md")
         with open(brief_file, encoding="utf-8") as fp:
             content = fp.read()
-        archive_html = generate_index(date_str, content)
+        archive_html = generate_index(date_str, content, "../")
         with open(os.path.join(ARCHIVE_DIR, f"{date_str}.html"), "w", encoding="utf-8") as f:
             f.write(archive_html)
         archived += 1
