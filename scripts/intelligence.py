@@ -127,9 +127,15 @@ def cluster_items(items):
                 break
         if match is None:
             best = (0, None)
+            # Compare against recent headlines only. Older clusters cannot
+            # form a new same-day event, and this avoids O(history²) scans.
+            current_day = (parse_date(item["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc)).date()
             for e in events:
-                # Original headline only: prevents churn as titles are translated later.
-                primary = e["items"][0]["title"]
+                primary_item = e["items"][0]
+                primary_day = (parse_date(primary_item["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc)).date()
+                if abs((primary_day-current_day).days) > 2:
+                    continue
+                primary = primary_item["title"]
                 s = similarity(primary, item["title"])
                 if s > best[0]:
                     best = (s, e)
@@ -163,38 +169,44 @@ def public_event(event, index):
 
 
 def export_payload(conn=None, days=7, max_items=600, now=None):
-    """Read-only: recent candidate feed and a separate 30-day selected archive.
-    A stale database becomes a labelled archive; it never becomes 'today's news'.
-    """
+    """Read-only bounded recent feed plus 30-day selected archive."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    rows = conn.execute("""SELECT id,title,url,source_name,source_tags,published,
-        summary,base_weight,score,shown FROM items ORDER BY id DESC""").fetchall()
-    dated = [parse_date(row["published"]) for row in rows if parse_date(row["published"])]
+    # Bounded candidates; monthly selected archive is intentionally smaller.
+    lower = (now-dt.timedelta(days=30)).isoformat()
+    upper = (now+dt.timedelta(days=1)).isoformat()
+    candidate_rows = conn.execute("""SELECT id,title,url,source_name,source_tags,published,
+        summary,base_weight,score,shown FROM items
+        WHERE published>=? AND published<=? AND shown=0
+        ORDER BY id DESC LIMIT 2000""", (lower,upper)).fetchall()
+    selected_rows = conn.execute("""SELECT id,title,url,source_name,source_tags,published,
+        summary,base_weight,score,shown FROM items WHERE shown=1
+        ORDER BY id DESC LIMIT 1000""").fetchall()
+    candidate_dates = [parse_date(r["published"]) for r in candidate_rows if parse_date(r["published"])]
     reference = now
-    if dated and max(dated) < now-dt.timedelta(days=days):
-        reference = max(dated)
+    if candidate_dates and max(candidate_dates) < now-dt.timedelta(days=days):
+        reference = max(candidate_dates)
     stale = reference < now-dt.timedelta(days=days)
     cutoff = reference-dt.timedelta(days=days)
-    selected_cutoff = now-dt.timedelta(days=30)
-    recent, selected, undated = [], [], 0
-    for row in rows:
-        d = parse_date(row["published"])
-        if not d:
-            undated += 1
-            continue
-        payload = item_payload(row)
-        if d >= min(cutoff, selected_cutoff):
-            selected.append(payload)
-        if cutoff <= d <= reference+dt.timedelta(days=1):
-            recent.append(payload)
-    candidate_cut = min(len(recent), max_items)
-    recent = recent[:candidate_cut]
-    # A single event can include both recent and selected coverage. No duplicates by item id.
-    pool = {x["id"]: x for x in selected+recent}
+    selected_cutoff = reference-dt.timedelta(days=30)
+    recent = []
+    for row in candidate_rows:
+        d=parse_date(row["published"])
+        if d and cutoff<=d<=reference+dt.timedelta(days=1):
+            recent.append(item_payload(row))
+    selected=[]
+    for row in selected_rows:
+        d=parse_date(row["published"])
+        # Source's future issue date is kept as metadata: journals may be online-first.
+        if d and selected_cutoff<=d:
+            selected.append(item_payload(row))
+    undated=conn.execute("SELECT count(*) FROM items WHERE published IS NULL OR published='' LIMIT 1000").fetchone()[0]
+    candidate_truncated=len(recent)>max_items
+    recent=recent[:max_items]
+    pool={x["id"]:x for x in selected+recent}
     candidate_events = [public_event(e,i+1) for i,e in enumerate(cluster_items(recent))]
     events = [public_event(e,i+1) for i,e in enumerate(cluster_items(list(pool.values())))]
-    selected_events = [e for e in events if e["selected"]]
-    hot = sorted([e for e in events if e["source_count"]>=2 and not e["selected"]],
+    selected_count_total = sum(1 for e in events if e["selected"])
+    hot = sorted([e for e in candidate_events if e["source_count"]>=2],
                  key=lambda e:(e["source_count"],e["latest"]),reverse=True)
     src_count=Counter(x["source"] for x in recent)
     selected_count=Counter(x["source"] for x in selected if x["selected"])
@@ -221,10 +233,10 @@ def export_payload(conn=None, days=7, max_items=600, now=None):
     return {
       "schema_version":1,"generated_at":now.isoformat(),
       "window":{"days":days,"start":cutoff.isoformat(),"end":reference.isoformat(),
-        "stale_archive":stale,"candidate_truncated":len(recent)>=max_items,
+        "stale_archive":stale,"candidate_truncated":candidate_truncated,
         "selected_days":30,"undated_excluded":undated,
         "basis":"候选池按源 published 时间取近7日（旧库显示最近采集期）；精选另按同时间取近30日。无日期不冒充最新。"},
-      "metrics":{"reports":len(recent),"events":len(events),"selected":len([x for x in selected if x["selected"]]),
+      "metrics":{"reports":len(recent),"events":len(events),"selected":selected_count_total,
         "multi_source_events":len(hot),"latest_collection_status":run_row["v"] if run_row else None},
       "candidate_metrics":{"reports":len(recent),"events":len(candidate_events),"sources":len(src_count)},
       "sources":sorted(sources,key=lambda s:s["window_items"],reverse=True),

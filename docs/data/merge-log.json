@@ -1,6 +1,367 @@
 {
-  "generated_at": "2026-12-03T12:35:01.916508+00:00",
+  "generated_at": "2026-12-03T12:47:49.431643+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
-  "events": []
+  "events": [
+    {
+      "event_id": "event-0170",
+      "title": "空缺近半年，这家ST公司终于有了新董秘 | 董秘沙龙 - 新浪财经_金融信息服务商",
+      "merges": [
+        {
+          "item_id": 36899,
+          "reason": "title_similarity",
+          "similarity": 0.884
+        }
+      ]
+    },
+    {
+      "event_id": "event-0181",
+      "title": "首单央企产业集团自贸离岸债落地，7家境内承销商实质性参与 - 新浪财经_金融信息服务商",
+      "merges": [
+        {
+          "item_id": 36905,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0183",
+      "title": "股票行情快报：北大荒（600598）12月3日主力资金净卖出668.15万元 - Sohu",
+      "merges": [
+        {
+          "item_id": 36914,
+          "reason": "title_similarity",
+          "similarity": 0.905
+        }
+      ]
+    },
+    {
+      "event_id": "event-0214",
+      "title": "Archer-Daniels-Midland Company (ADM) latest stock news and headlines - Yahoo Finance Singapore",
+      "merges": [
+        {
+          "item_id": 36963,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0236",
+      "title": "ESA releases 'goldmine' of Milky Way data from Gaia space telescope - AOL.co.uk",
+      "merges": [
+        {
+          "item_id": 37165,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0262",
+      "title": "Rice Price India FOB, 3 Dec 2026: EUR 0.51/kg FOB - CMB News",
+      "merges": [
+        {
+          "item_id": 36830,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0268",
+      "title": "十五五@你丨这些“聪明”场景，藏着农业新动能 - 京报网",
+      "merges": [
+        {
+          "item_id": 37098,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0355",
+      "title": "ADM270917C00120000 interactive stock chart | ADM Sep 2027 120.000 call stock - Yahoo Finance UK",
+      "merges": [
+        {
+          "item_id": 36976,
+          "reason": "title_similarity",
+          "similarity": 0.898
+        }
+      ]
+    },
+    {
+      "event_id": "event-0366",
+      "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope - WDTN.com",
+      "merges": [
+        {
+          "item_id": 37164,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 37183,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 37186,
+          "reason": "title_similarity",
+          "similarity": 0.928
+        }
+      ]
+    },
+    {
+      "event_id": "event-0378",
+      "title": "After nearly 50 years cruising in space, Voyager 1 reaches one light-day from Earth - KATU",
+      "merges": [
+        {
+          "item_id": 37130,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0422",
+      "title": "秋粮收购应打好“国家队”这张牌 - Sohu",
+      "merges": [
+        {
+          "item_id": 36891,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 37268,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0432",
+      "title": "U.S. proposes tariffs on 14 trading partners, including major farm export markets - Rural Radio Network",
+      "merges": [
+        {
+          "item_id": 37246,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0434",
+      "title": "Mali Acute Food Insecurity Classification",
+      "merges": [
+        {
+          "item_id": 37024,
+          "reason": "title_similarity",
+          "similarity": 0.905
+        },
+        {
+          "item_id": 37023,
+          "reason": "title_similarity",
+          "similarity": 0.886
+        },
+        {
+          "item_id": 37022,
+          "reason": "title_similarity",
+          "similarity": 0.94
+        },
+        {
+          "item_id": 37031,
+          "reason": "title_similarity",
+          "similarity": 0.907
+        }
+      ]
+    },
+    {
+      "event_id": "event-0441",
+      "title": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity - FEWS NET",
+      "merges": [
+        {
+          "item_id": 37027,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0442",
+      "title": "News - Engineering an unexpected journey: Tanaka reflects on 39 years of federal service - DVIDS",
+      "merges": [
+        {
+          "item_id": 36990,
+          "reason": "title_similarity",
+          "similarity": 0.899
+        }
+      ]
+    },
+    {
+      "event_id": "event-0454",
+      "title": "Bunge Limited (BG) Stock Forecasts - Yahoo! Finance Canada",
+      "merges": [
+        {
+          "item_id": 37012,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0474",
+      "title": "USS Colorado Completes Submarine Maintenance in Australia - cwibc.co.id",
+      "merges": [
+        {
+          "item_id": 37005,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0477",
+      "title": "ADM Jan 2027 57.500 put (ADM270115P00057500) Seasonal returns chart - Yahoo Finance UK",
+      "merges": [
+        {
+          "item_id": 36979,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0478",
+      "title": "NASA Europa Clipper - Goshen News",
+      "merges": [
+        {
+          "item_id": 37128,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0482",
+      "title": "U.S. threatens to withhold funding from U.N. food agency over disputed appointment - Japan Today",
+      "merges": [
+        {
+          "item_id": 36770,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0490",
+      "title": "Coffee Prices Finish Higher on Mild Short Covering - Barchart.com",
+      "merges": [
+        {
+          "item_id": 36845,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0515",
+      "title": "FAO Innovation Award 2026 recognizes Moroccan company using AI to improve crop health - Food and Agriculture Organization",
+      "merges": [
+        {
+          "item_id": 36743,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0545",
+      "title": "Onboard carbon capture works at sea, but carbon savings alone cannot yet cover the costs, MERC finds - The Des Moines Register",
+      "merges": [
+        {
+          "item_id": 37285,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0596",
+      "title": "Syngenta confirms closure of Grangemouth site - TheBusinessDesk.com",
+      "merges": [
+        {
+          "item_id": 36929,
+          "reason": "title_similarity",
+          "similarity": 0.923
+        }
+      ]
+    },
+    {
+      "event_id": "event-0604",
+      "title": "ADM Jan 2027 35.000 call (ADM270115C00035000) stock price, news, quote and history - Yahoo Finance UK",
+      "merges": [
+        {
+          "item_id": 36981,
+          "reason": "title_similarity",
+          "similarity": 0.942
+        }
+      ]
+    },
+    {
+      "event_id": "event-0617",
+      "title": "Hundreds of jobs at risk as Syngenta confirms Grangemouth site closure - BBC",
+      "merges": [
+        {
+          "item_id": 36920,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0635",
+      "title": "ADM Endeavors (OTCQB: ADMQ) Passes Its Full-Year 2025 Revenue in Eleven Months as Preliminary 2026 Revenue Reaches $5.66 Million, Up 7.7% - TradingView",
+      "merges": [
+        {
+          "item_id": 37291,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0698",
+      "title": "农险保单能帮农户贷款？汕头首笔“农险＋担保”业务落地 - Sohu",
+      "merges": [
+        {
+          "item_id": 37040,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0708",
+      "title": "剑指荔枝“大小年”难题，东莞拟打造30个以上稳产果园 - Sohu",
+      "merges": [
+        {
+          "item_id": 37035,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0755",
+      "title": "四川省集中整治群众身边不正之风和腐败问题领导小组办公室公开通报5起高标准农田建设领域违纪违法案例 - 川观新闻",
+      "merges": [
+        {
+          "item_id": 37071,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    }
+  ]
 }
