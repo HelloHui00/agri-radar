@@ -75,6 +75,9 @@ jobs:
           python -m json.tool docs/data/latest.json > /dev/null
           python -m json.tool docs/data/merge-log.json > /dev/null
 
+      - name: Test page rendering before publication
+        run: python -m unittest discover -s tests -v
+
       - name: Generate HTML dashboard
         run: python scripts/generate_pages.py "$REPORT_DATE"
 

@@ -545,7 +545,7 @@ def generate_index(date_str, brief_md, base_path=""):
         radar_link = "../radar.html"
     else:
         nav = NAV
-        stats_html = f"""<div class="stats-bar" aria-label="今日精选 {meta[总条数]} 条">
+        stats_html = f"""<div class="stats-bar" aria-label="今日精选 {meta['总条数']} 条">
   <div class="stat-item"><span class="stat-value">{meta['总条数']}</span><span class="stat-label">条精选</span></div>
   <span class="stat-label">科研 {meta['科研']} · 产业 {meta['产业界']} · 政府 {meta['政府部门']} · 公司 {meta['公司']} · 华南 {meta.get('华南三省', 0)}</span>
 </div>""" if meta["总条数"] else ""
