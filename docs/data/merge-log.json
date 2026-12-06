@@ -1,74 +1,87 @@
 {
-  "generated_at": "2026-12-05T06:44:49.874482+00:00",
+  "generated_at": "2026-12-06T01:57:45.776970+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0181",
-      "title": "2026年12月5日全国主要批发市场西瓜价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0275",
+      "title": "秀我中国｜这是广西甘蔗的丰收现场 - 网易新闻客户端",
       "merges": [
         {
-          "item_id": 37546,
+          "item_id": 38372,
           "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 37542,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 37551,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 37548,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 37543,
-          "reason": "title_similarity",
-          "similarity": 0.931
+          "similarity": 0.938
         }
       ]
     },
     {
-      "event_id": "event-0199",
-      "title": "Russia expands military sites near Finland as tensions with Europe mount - The Japan Times",
+      "event_id": "event-0316",
+      "title": "Salinity to affect over 1.3m hectares of coastal land by 2050 - The Financial Express",
       "merges": [
         {
-          "item_id": 37510,
+          "item_id": 38205,
+          "reason": "title_similarity",
+          "similarity": 0.891
+        }
+      ]
+    },
+    {
+      "event_id": "event-0320",
+      "title": "Friday's Scores - News-Times",
+      "merges": [
+        {
+          "item_id": 38348,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0222",
-      "title": "Japan to shorten stockpiled rice storage period to three years - The Japan Times",
+      "event_id": "event-0346",
+      "title": "“三亚鲜品”品牌新形象亮相冬交会 - Sohu",
       "merges": [
         {
-          "item_id": 37721,
-          "reason": "title_similarity",
-          "similarity": 0.95
-        }
-      ]
-    },
-    {
-      "event_id": "event-0247",
-      "title": "美媒：英伟达晶片被用于训练中国卫星 助伊朗锁定美军基地 - 早晨报",
-      "merges": [
-        {
-          "item_id": 37487,
+          "item_id": 38066,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0249",
+      "event_id": "event-0422",
+      "title": "Bunge Limited (BG) Stock forecasts - Yahoo Finance UK",
+      "merges": [
+        {
+          "item_id": 37982,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0439",
+      "title": "Archer Daniels Midland Sees Strong Margins and Biofuel Demand Heading Into 2027 - TradingView",
+      "merges": [
+        {
+          "item_id": 37945,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0472",
+      "title": "从北大荒水夫到五道口创始人 - 阿波罗新闻网",
+      "merges": [
+        {
+          "item_id": 37870,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0489",
       "title": "Zambia Acute Food Insecurity Classification",
       "merges": [
         {
@@ -89,18 +102,7 @@
       ]
     },
     {
-      "event_id": "event-0269",
-      "title": "'Nepal Meteorological Department White Paper, 2026' approved - The Rising Nepal",
-      "merges": [
-        {
-          "item_id": 37647,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0273",
+      "event_id": "event-0500",
       "title": "Bunge Plans to Exit Sugar Trading After Long Market Slump - www.tokenpost.com",
       "merges": [
         {
@@ -111,84 +113,29 @@
       ]
     },
     {
-      "event_id": "event-0303",
-      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion - Japan Today",
+      "event_id": "event-0594",
+      "title": "把主题党日开到献血屋，华南农业大学水利与土木工程学院把奉献做成了日常 - Sohu",
       "merges": [
         {
-          "item_id": 37501,
+          "item_id": 38017,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0327",
-      "title": "Robust Supplies and Brazilian Real Weakness Push Coffee Prices Lower - TradingView",
+      "event_id": "event-0610",
+      "title": "校企携手搭台！华南农业大学结构设计大赛举行 - Sohu",
       "merges": [
         {
-          "item_id": 37581,
+          "item_id": 38014,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0387",
-      "title": "Coffee Prices Slip on Brazilian Real Weakness and Ample Supplies - TradingView",
-      "merges": [
-        {
-          "item_id": 37587,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0392",
-      "title": "Mahama challenges Ghana to regain rice self-sufficiency, cut food imports - Modern Ghana",
-      "merges": [
-        {
-          "item_id": 37769,
-          "reason": "title_similarity",
-          "similarity": 0.966
-        }
-      ]
-    },
-    {
-      "event_id": "event-0415",
-      "title": "Planet Labs’ Defense Revenue Just Doubled—Here’s What Unlocks a $30 Rebound in 2027 - Yahoo Finance",
-      "merges": [
-        {
-          "item_id": 37496,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0507",
-      "title": "陵水30余家企业携百余种特色产品集中亮相 - 椰网",
-      "merges": [
-        {
-          "item_id": 38074,
-          "reason": "title_similarity",
-          "similarity": 0.93
-        }
-      ]
-    },
-    {
-      "event_id": "event-0621",
-      "title": "South West England moves out of severe drought following government intervention | News - Absolute Radio - Rayo",
-      "merges": [
-        {
-          "item_id": 37217,
-          "reason": "title_similarity",
-          "similarity": 0.891
-        }
-      ]
-    },
-    {
-      "event_id": "event-0629",
+      "event_id": "event-0671",
       "title": "20261204国内制糖集团报价 - 泛糖科技",
       "merges": [
         {
@@ -204,18 +151,40 @@
       ]
     },
     {
-      "event_id": "event-0672",
-      "title": "Soybeans Price China FOB, 4 Dec 2026: EUR 0.93/kg FOB - CMB News",
+      "event_id": "event-0677",
+      "title": "“扶绥糖”走“扶绥港” 运河流量变县域增量 - 广西新闻网",
       "merges": [
         {
-          "item_id": 37706,
+          "item_id": 38035,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0744",
+      "event_id": "event-0715",
+      "title": "#媒体原创 航拍广西扶绥甘蔗车排队进厂，上百辆货车满载甘蔗排满场地。网友：场面震撼，停车难度拉满！ 来源：@懂势长 #小羊拍客2026 （记者：罗钧栋；实习生：刘芷希；编辑：王中杰；审签：刘慧君） - Sohu",
+      "merges": [
+        {
+          "item_id": 38375,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0718",
+      "title": "七十载追光逐热 南繁硅谷向“种”图强 - Sohu",
+      "merges": [
+        {
+          "item_id": 38043,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0761",
       "title": "科研人员当上“科技副总” 企业创新难题有了“解题人” - 腾讯新闻",
       "merges": [
         {
@@ -226,7 +195,7 @@
       ]
     },
     {
-      "event_id": "event-0756",
+      "event_id": "event-0776",
       "title": "海南省6家食品企业获得新加坡进口“通行证” - 东盟头条",
       "merges": [
         {
@@ -237,9 +206,14 @@
       ]
     },
     {
-      "event_id": "event-0760",
+      "event_id": "event-0780",
       "title": "十五五@你丨这些“聪明”场景 藏着农业新动能 - 新华网",
       "merges": [
+        {
+          "item_id": 38400,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
         {
           "item_id": 38069,
           "reason": "title_similarity",
