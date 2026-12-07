@@ -1,21 +1,184 @@
 {
-  "generated_at": "2026-12-06T01:57:45.776970+00:00",
+  "generated_at": "2026-12-07T02:09:42.733247+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0275",
+      "event_id": "event-0192",
+      "title": "IIT Hyderabad team captures images of NASA’s Europa Clipper - The Pioneer",
+      "merges": [
+        {
+          "item_id": 38415,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0286",
+      "title": "Sugar has already risen by 25%: The phenomenon threatening food prices - The Jerusalem Post",
+      "merges": [
+        {
+          "item_id": 38555,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0308",
+      "title": "Anbumani opposes easing curbs on farmland use, urges TN govt to protect agriculture - The Hawk",
+      "merges": [
+        {
+          "item_id": 38595,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0330",
+      "title": "Compass Group Chile S.A. Adm General De Fondos - Cuota Fondos De Inversion (CFIVCBRB-E.SN) - Yahoo! Finance Canada",
+      "merges": [
+        {
+          "item_id": 38344,
+          "reason": "title_similarity",
+          "similarity": 0.964
+        }
+      ]
+    },
+    {
+      "event_id": "event-0385",
+      "title": "蔚蓝生物(603739.SH)：获得新兽药注册证书 - TradingView",
+      "merges": [
+        {
+          "item_id": 38540,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0441",
+      "title": "2026年12月6日全国主要批发市场韭苔价格行情_综合资讯 - 证券之星",
+      "merges": [
+        {
+          "item_id": 38531,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 38525,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 38523,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38522,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38533,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 38519,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 38520,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38529,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38521,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 38530,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38518,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38537,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 38517,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38515,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 38180,
+          "reason": "title_similarity",
+          "similarity": 0.881
+        }
+      ]
+    },
+    {
+      "event_id": "event-0453",
+      "title": "Webb & Hubble capture new views of Saturn - ESA",
+      "merges": [
+        {
+          "item_id": 38139,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0577",
       "title": "秀我中国｜这是广西甘蔗的丰收现场 - 网易新闻客户端",
       "merges": [
         {
           "item_id": 38372,
           "reason": "title_similarity",
           "similarity": 0.938
+        },
+        {
+          "item_id": 38735,
+          "reason": "title_similarity",
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0316",
+      "event_id": "event-0612",
+      "title": "海南保亭三道黎族文旅科技小院非遗数字体验装置亮相冬交会- 中国日报网 - China Daily",
+      "merges": [
+        {
+          "item_id": 38752,
+          "reason": "title_similarity",
+          "similarity": 0.9
+        }
+      ]
+    },
+    {
+      "event_id": "event-0614",
       "title": "Salinity to affect over 1.3m hectares of coastal land by 2050 - The Financial Express",
       "merges": [
         {
@@ -26,7 +189,7 @@
       ]
     },
     {
-      "event_id": "event-0320",
+      "event_id": "event-0619",
       "title": "Friday's Scores - News-Times",
       "merges": [
         {
@@ -37,185 +200,33 @@
       ]
     },
     {
-      "event_id": "event-0346",
+      "event_id": "event-0639",
       "title": "“三亚鲜品”品牌新形象亮相冬交会 - Sohu",
       "merges": [
         {
-          "item_id": 38066,
+          "item_id": 38754,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0422",
-      "title": "Bunge Limited (BG) Stock forecasts - Yahoo Finance UK",
+      "event_id": "event-0710",
+      "title": "多蜜咖啡学院亮相第29届海南冬交会，六款创意特调绘就热带咖啡产业新图景 - 凤凰网",
       "merges": [
         {
-          "item_id": 37982,
+          "item_id": 38402,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0439",
-      "title": "Archer Daniels Midland Sees Strong Margins and Biofuel Demand Heading Into 2027 - TradingView",
-      "merges": [
-        {
-          "item_id": 37945,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0472",
-      "title": "从北大荒水夫到五道口创始人 - 阿波罗新闻网",
-      "merges": [
-        {
-          "item_id": 37870,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0489",
-      "title": "Zambia Acute Food Insecurity Classification",
-      "merges": [
-        {
-          "item_id": 37990,
-          "reason": "title_similarity",
-          "similarity": 0.897
-        },
-        {
-          "item_id": 37996,
-          "reason": "title_similarity",
-          "similarity": 0.894
-        },
-        {
-          "item_id": 37995,
-          "reason": "title_similarity",
-          "similarity": 0.905
-        }
-      ]
-    },
-    {
-      "event_id": "event-0500",
-      "title": "Bunge Plans to Exit Sugar Trading After Long Market Slump - www.tokenpost.com",
-      "merges": [
-        {
-          "item_id": 37974,
-          "reason": "title_similarity",
-          "similarity": 0.958
-        }
-      ]
-    },
-    {
-      "event_id": "event-0594",
-      "title": "把主题党日开到献血屋，华南农业大学水利与土木工程学院把奉献做成了日常 - Sohu",
-      "merges": [
-        {
-          "item_id": 38017,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0610",
-      "title": "校企携手搭台！华南农业大学结构设计大赛举行 - Sohu",
-      "merges": [
-        {
-          "item_id": 38014,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0671",
-      "title": "20261204国内制糖集团报价 - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 38041,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        },
-        {
-          "item_id": 38042,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0677",
-      "title": "“扶绥糖”走“扶绥港” 运河流量变县域增量 - 广西新闻网",
-      "merges": [
-        {
-          "item_id": 38035,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0715",
-      "title": "#媒体原创 航拍广西扶绥甘蔗车排队进厂，上百辆货车满载甘蔗排满场地。网友：场面震撼，停车难度拉满！ 来源：@懂势长 #小羊拍客2026 （记者：罗钧栋；实习生：刘芷希；编辑：王中杰；审签：刘慧君） - Sohu",
-      "merges": [
-        {
-          "item_id": 38375,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0718",
-      "title": "七十载追光逐热 南繁硅谷向“种”图强 - Sohu",
-      "merges": [
-        {
-          "item_id": 38043,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0761",
-      "title": "科研人员当上“科技副总” 企业创新难题有了“解题人” - 腾讯新闻",
-      "merges": [
-        {
-          "item_id": 38032,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0776",
-      "title": "海南省6家食品企业获得新加坡进口“通行证” - 东盟头条",
-      "merges": [
-        {
-          "item_id": 37092,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0780",
+      "event_id": "event-0800",
       "title": "十五五@你丨这些“聪明”场景 藏着农业新动能 - 新华网",
       "merges": [
         {
           "item_id": 38400,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 38069,
           "reason": "title_similarity",
           "similarity": 1.0
         }
