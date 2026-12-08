@@ -1,173 +1,245 @@
 {
-  "generated_at": "2026-12-07T02:09:42.733247+00:00",
+  "generated_at": "2026-12-08T06:56:23.653577+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0192",
-      "title": "IIT Hyderabad team captures images of NASA’s Europa Clipper - The Pioneer",
+      "event_id": "event-0210",
+      "title": "Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now? - The Globe and Mail",
       "merges": [
         {
-          "item_id": 38415,
+          "item_id": 38837,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0286",
-      "title": "Sugar has already risen by 25%: The phenomenon threatening food prices - The Jerusalem Post",
+      "event_id": "event-0249",
+      "title": "DA Boosts Soil Health Programs to Combat El Niño's Impact on Crops - Daily Tribune",
       "merges": [
         {
-          "item_id": 38555,
+          "item_id": 39075,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0308",
-      "title": "Anbumani opposes easing curbs on farmland use, urges TN govt to protect agriculture - The Hawk",
+      "event_id": "event-0255",
+      "title": "Cooper Seeks Iran War Victory Plan as Trump Strategy Falters - Demokratis.co.id",
       "merges": [
         {
-          "item_id": 38595,
+          "item_id": 39257,
+          "reason": "title_similarity",
+          "similarity": 0.957
+        }
+      ]
+    },
+    {
+      "event_id": "event-0264",
+      "title": "The farm bill hasn’t been updated since 2018. Now there’s a deal. - WAFF",
+      "merges": [
+        {
+          "item_id": 38976,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0330",
-      "title": "Compass Group Chile S.A. Adm General De Fondos - Cuota Fondos De Inversion (CFIVCBRB-E.SN) - Yahoo! Finance Canada",
+      "event_id": "event-0297",
+      "title": "USDA resumes operations in Mexico's Michoacan after brief disruption, industry group says - Reuters",
       "merges": [
         {
-          "item_id": 38344,
-          "reason": "title_similarity",
-          "similarity": 0.964
-        }
-      ]
-    },
-    {
-      "event_id": "event-0385",
-      "title": "蔚蓝生物(603739.SH)：获得新兽药注册证书 - TradingView",
-      "merges": [
-        {
-          "item_id": 38540,
+          "item_id": 39188,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0441",
-      "title": "2026年12月6日全国主要批发市场韭苔价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0301",
+      "title": "先正达拟裁减约2%全球员工，应对农业市场压力--消息 - TradingView",
       "merges": [
         {
-          "item_id": 38531,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 38525,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 38523,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38522,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38533,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 38519,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 38520,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38529,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38521,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 38530,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38518,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38537,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 38517,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38515,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 38180,
-          "reason": "title_similarity",
-          "similarity": 0.881
-        }
-      ]
-    },
-    {
-      "event_id": "event-0453",
-      "title": "Webb & Hubble capture new views of Saturn - ESA",
-      "merges": [
-        {
-          "item_id": 38139,
+          "item_id": 39197,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0577",
-      "title": "秀我中国｜这是广西甘蔗的丰收现场 - 网易新闻客户端",
+      "event_id": "event-0319",
+      "title": "Guatemala Acute Food Insecurity Classification",
       "merges": [
         {
-          "item_id": 38372,
+          "item_id": 39282,
           "reason": "title_similarity",
-          "similarity": 0.938
+          "similarity": 0.889
         },
         {
-          "item_id": 38735,
+          "item_id": 39279,
+          "reason": "title_similarity",
+          "similarity": 0.899
+        }
+      ]
+    },
+    {
+      "event_id": "event-0327",
+      "title": "中央气象台发布暴雪、寒潮蓝色预警：陕西、山西、河南、安徽、湖北、四川、重庆、新疆、西藏等地部分地区有大雪，陕西、湖北等局地有暴雪 - 上观新闻",
+      "merges": [
+        {
+          "item_id": 38917,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0612",
+      "event_id": "event-0339",
+      "title": "Leading the Charge: Rear Adm. Reginald Ewing Visits NMCSD and Outlying Clinics to Advance Warfighter Readiness - DVIDS",
+      "merges": [
+        {
+          "item_id": 39238,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0357",
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope - Eurasia Review",
+      "merges": [
+        {
+          "item_id": 38785,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0433",
+      "title": "Arabica Coffee Prices Recover as the Dollar Weakens - TradingView",
+      "merges": [
+        {
+          "item_id": 38932,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0464",
+      "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook - Bloomberg.com",
+      "merges": [
+        {
+          "item_id": 38937,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0469",
+      "title": "Bunge Plans to Wind Down Sugar Trading - Wisevoter",
+      "merges": [
+        {
+          "item_id": 39265,
+          "reason": "title_similarity",
+          "similarity": 0.914
+        }
+      ]
+    },
+    {
+      "event_id": "event-0491",
+      "title": "Bunge Global, Nestle Place First Resources on Grievance Lists Over Deforestation Concerns - Moomoo",
+      "merges": [
+        {
+          "item_id": 39270,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0565",
+      "title": "Syngenta to cut global workforce by 2% in response to farming downturn, source says - The Sunday Guardian",
+      "merges": [
+        {
+          "item_id": 39213,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0575",
+      "title": "Nestle, Bunge put palm oil firm First Resources on 'no-buy' list for suspected violations - ET BrandEquity",
+      "merges": [
+        {
+          "item_id": 39263,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 39269,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0700",
+      "title": "新闻·期现·数据 | AI智糖日报（2026年12月4日） - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 39315,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 39320,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0721",
+      "title": "广西桂林万亩甘蔗丰收了，快过年了，瞧瞧甘蔗价格如何 - 网易新闻客户端",
+      "merges": [
+        {
+          "item_id": 38738,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0734",
+      "title": "瞭望·治国理政纪事丨推动海洋科技高水平自立自强 - 中国网新闻中心",
+      "merges": [
+        {
+          "item_id": 38747,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0746",
+      "title": "2026粤港澳大湾区（广州）“广传杯”啦啦操公开赛在华珠开赛 - Sohu",
+      "merges": [
+        {
+          "item_id": 38729,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0766",
       "title": "海南保亭三道黎族文旅科技小院非遗数字体验装置亮相冬交会- 中国日报网 - China Daily",
       "merges": [
         {
@@ -178,29 +250,7 @@
       ]
     },
     {
-      "event_id": "event-0614",
-      "title": "Salinity to affect over 1.3m hectares of coastal land by 2050 - The Financial Express",
-      "merges": [
-        {
-          "item_id": 38205,
-          "reason": "title_similarity",
-          "similarity": 0.891
-        }
-      ]
-    },
-    {
-      "event_id": "event-0619",
-      "title": "Friday's Scores - News-Times",
-      "merges": [
-        {
-          "item_id": 38348,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0639",
+      "event_id": "event-0770",
       "title": "“三亚鲜品”品牌新形象亮相冬交会 - Sohu",
       "merges": [
         {
@@ -211,24 +261,13 @@
       ]
     },
     {
-      "event_id": "event-0710",
-      "title": "多蜜咖啡学院亮相第29届海南冬交会，六款创意特调绘就热带咖啡产业新图景 - 凤凰网",
+      "event_id": "event-0773",
+      "title": "秀我中国丨这是广西甘蔗的丰收现场 - 新华网",
       "merges": [
         {
-          "item_id": 38402,
+          "item_id": 38735,
           "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0800",
-      "title": "十五五@你丨这些“聪明”场景 藏着农业新动能 - 新华网",
-      "merges": [
-        {
-          "item_id": 38400,
-          "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.938
         }
       ]
     }
