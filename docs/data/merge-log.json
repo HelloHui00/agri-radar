@@ -1,273 +1,269 @@
 {
-  "generated_at": "2026-12-08T06:56:23.653577+00:00",
+  "generated_at": "2026-12-09T05:12:25.666841+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0210",
-      "title": "Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now? - The Globe and Mail",
+      "event_id": "event-0182",
+      "title": "2026年12月9日全国主要批发市场韭菜价格行情_综合资讯 - 证券之星",
       "merges": [
         {
-          "item_id": 38837,
+          "item_id": 39577,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39579,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 39572,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39567,
+          "reason": "title_similarity",
+          "similarity": 0.885
+        },
+        {
+          "item_id": 39575,
+          "reason": "title_similarity",
+          "similarity": 0.885
+        },
+        {
+          "item_id": 39573,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39568,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 39574,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39565,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39576,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39580,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39589,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39571,
+          "reason": "title_similarity",
+          "similarity": 0.9
+        },
+        {
+          "item_id": 39584,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        },
+        {
+          "item_id": 39583,
+          "reason": "title_similarity",
+          "similarity": 0.949
+        },
+        {
+          "item_id": 39578,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        },
+        {
+          "item_id": 39569,
+          "reason": "title_similarity",
+          "similarity": 0.915
+        }
+      ]
+    },
+    {
+      "event_id": "event-0186",
+      "title": "Asia rice supply crunch fuels inflation as El Nino persists - The Straits Times",
+      "merges": [
+        {
+          "item_id": 39801,
+          "reason": "title_similarity",
+          "similarity": 0.967
+        }
+      ]
+    },
+    {
+      "event_id": "event-0216",
+      "title": "夏吾杰已任青海省政府党组成员 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 39566,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0249",
-      "title": "DA Boosts Soil Health Programs to Combat El Niño's Impact on Crops - Daily Tribune",
+      "event_id": "event-0267",
+      "title": "Nepal Acute Food Insecurity Classification",
       "merges": [
         {
-          "item_id": 39075,
+          "item_id": 40016,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.884
+        },
+        {
+          "item_id": 40013,
+          "reason": "title_similarity",
+          "similarity": 0.892
+        },
+        {
+          "item_id": 40012,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 40011,
+          "reason": "title_similarity",
+          "similarity": 0.905
         }
       ]
     },
     {
-      "event_id": "event-0255",
-      "title": "Cooper Seeks Iran War Victory Plan as Trump Strategy Falters - Demokratis.co.id",
+      "event_id": "event-0272",
+      "title": "Black Pearl Group Interim CFO Karen Cargill Purchases 166,252 Shares in December 2026 Placement - Kalkine Media",
       "merges": [
         {
-          "item_id": 39257,
+          "item_id": 39930,
           "reason": "title_similarity",
-          "similarity": 0.957
-        }
-      ]
-    },
-    {
-      "event_id": "event-0264",
-      "title": "The farm bill hasn’t been updated since 2018. Now there’s a deal. - WAFF",
-      "merges": [
-        {
-          "item_id": 38976,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0297",
-      "title": "USDA resumes operations in Mexico's Michoacan after brief disruption, industry group says - Reuters",
-      "merges": [
-        {
-          "item_id": 39188,
-          "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.952
         }
       ]
     },
     {
       "event_id": "event-0301",
-      "title": "先正达拟裁减约2%全球员工，应对农业市场压力--消息 - TradingView",
+      "title": "KTIC 840 AM/98.3 FM/98.7 FM - Daily Cash Grain Bids | Tuesday December 08, 2026 - Rural Radio Network",
       "merges": [
         {
-          "item_id": 39197,
+          "item_id": 39938,
+          "reason": "title_similarity",
+          "similarity": 0.939
+        }
+      ]
+    },
+    {
+      "event_id": "event-0329",
+      "title": "Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats - Vantor",
+      "merges": [
+        {
+          "item_id": 39553,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0319",
-      "title": "Guatemala Acute Food Insecurity Classification",
+      "event_id": "event-0341",
+      "title": "Amelia Kyambadde Calls for Government Extension Workers to Protect Fish Farmers from Exploitation - Nilepost",
       "merges": [
         {
-          "item_id": 39282,
+          "item_id": 39694,
           "reason": "title_similarity",
-          "similarity": 0.889
-        },
-        {
-          "item_id": 39279,
-          "reason": "title_similarity",
-          "similarity": 0.899
+          "similarity": 0.94
         }
       ]
     },
     {
-      "event_id": "event-0327",
-      "title": "中央气象台发布暴雪、寒潮蓝色预警：陕西、山西、河南、安徽、湖北、四川、重庆、新疆、西藏等地部分地区有大雪，陕西、湖北等局地有暴雪 - 上观新闻",
+      "event_id": "event-0413",
+      "title": "My ESA Therapist Announces New $99 Pricing for ESA and PSD Letters Ahead of 2027 - Macau Business",
       "merges": [
         {
-          "item_id": 38917,
+          "item_id": 39495,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0339",
-      "title": "Leading the Charge: Rear Adm. Reginald Ewing Visits NMCSD and Outlying Clinics to Advance Warfighter Readiness - DVIDS",
+      "event_id": "event-0475",
+      "title": "Barclays Adjusts Bunge Global Price Target to $135 From $150 - Moomoo",
       "merges": [
         {
-          "item_id": 39238,
+          "item_id": 39998,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0357",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope - Eurasia Review",
+      "event_id": "event-0486",
+      "title": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life - Modern Ghana",
       "merges": [
         {
-          "item_id": 38785,
+          "item_id": 39516,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0433",
-      "title": "Arabica Coffee Prices Recover as the Dollar Weakens - TradingView",
+      "event_id": "event-0573",
+      "title": "寒潮袭汉不用慌，中国太保产险武汉中支为田间披上“防寒衣” - Sohu",
       "merges": [
         {
-          "item_id": 38932,
+          "item_id": 39609,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0464",
-      "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook - Bloomberg.com",
+      "event_id": "event-0618",
+      "title": "Bystanders rush to help man attacked by crocodile on beach in Mexico - vertical - Valley News Live",
       "merges": [
         {
-          "item_id": 38937,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0469",
-      "title": "Bunge Plans to Wind Down Sugar Trading - Wisevoter",
-      "merges": [
-        {
-          "item_id": 39265,
-          "reason": "title_similarity",
-          "similarity": 0.914
-        }
-      ]
-    },
-    {
-      "event_id": "event-0491",
-      "title": "Bunge Global, Nestle Place First Resources on Grievance Lists Over Deforestation Concerns - Moomoo",
-      "merges": [
-        {
-          "item_id": 39270,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0565",
-      "title": "Syngenta to cut global workforce by 2% in response to farming downturn, source says - The Sunday Guardian",
-      "merges": [
-        {
-          "item_id": 39213,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0575",
-      "title": "Nestle, Bunge put palm oil firm First Resources on 'no-buy' list for suspected violations - ET BrandEquity",
-      "merges": [
-        {
-          "item_id": 39263,
+          "item_id": 39870,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 39269,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0700",
-      "title": "新闻·期现·数据 | AI智糖日报（2026年12月4日） - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 39315,
+          "item_id": 39861,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 39320,
+          "item_id": 39859,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 39855,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0721",
-      "title": "广西桂林万亩甘蔗丰收了，快过年了，瞧瞧甘蔗价格如何 - 网易新闻客户端",
+      "event_id": "event-0665",
+      "title": "Rice Price India, 8 Dec 2026: EUR 0.87/kg FOB - CMB News",
       "merges": [
         {
-          "item_id": 38738,
+          "item_id": 39653,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0734",
-      "title": "瞭望·治国理政纪事丨推动海洋科技高水平自立自强 - 中国网新闻中心",
-      "merges": [
-        {
-          "item_id": 38747,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0746",
-      "title": "2026粤港澳大湾区（广州）“广传杯”啦啦操公开赛在华珠开赛 - Sohu",
-      "merges": [
-        {
-          "item_id": 38729,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0766",
-      "title": "海南保亭三道黎族文旅科技小院非遗数字体验装置亮相冬交会- 中国日报网 - China Daily",
-      "merges": [
-        {
-          "item_id": 38752,
-          "reason": "title_similarity",
-          "similarity": 0.9
-        }
-      ]
-    },
-    {
-      "event_id": "event-0770",
-      "title": "“三亚鲜品”品牌新形象亮相冬交会 - Sohu",
-      "merges": [
-        {
-          "item_id": 38754,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0773",
-      "title": "秀我中国丨这是广西甘蔗的丰收现场 - 新华网",
-      "merges": [
-        {
-          "item_id": 38735,
-          "reason": "title_similarity",
-          "similarity": 0.938
         }
       ]
     }
