@@ -1,269 +1,293 @@
 {
-  "generated_at": "2026-12-09T05:12:25.666841+00:00",
+  "generated_at": "2026-12-10T09:06:50.223049+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0182",
-      "title": "2026年12月9日全国主要批发市场韭菜价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0196",
+      "title": "ICO issues final guidance on automated decision-making - Resultsense",
       "merges": [
         {
-          "item_id": 39577,
+          "item_id": 40670,
           "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39579,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 39572,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39567,
-          "reason": "title_similarity",
-          "similarity": 0.885
-        },
-        {
-          "item_id": 39575,
-          "reason": "title_similarity",
-          "similarity": 0.885
-        },
-        {
-          "item_id": 39573,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39568,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 39574,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39565,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39576,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39580,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39589,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39571,
-          "reason": "title_similarity",
-          "similarity": 0.9
-        },
-        {
-          "item_id": 39584,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        },
-        {
-          "item_id": 39583,
-          "reason": "title_similarity",
-          "similarity": 0.949
-        },
-        {
-          "item_id": 39578,
-          "reason": "title_similarity",
-          "similarity": 0.915
-        },
-        {
-          "item_id": 39569,
-          "reason": "title_similarity",
-          "similarity": 0.915
+          "similarity": 0.937
         }
       ]
     },
     {
-      "event_id": "event-0186",
-      "title": "Asia rice supply crunch fuels inflation as El Nino persists - The Straits Times",
+      "event_id": "event-0235",
+      "title": "Thailand steps up heavy metal tests on Myanmar farm imports - The Star",
       "merges": [
         {
-          "item_id": 39801,
-          "reason": "title_similarity",
-          "similarity": 0.967
-        }
-      ]
-    },
-    {
-      "event_id": "event-0216",
-      "title": "夏吾杰已任青海省政府党组成员 - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 39566,
+          "item_id": 40462,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0267",
-      "title": "Nepal Acute Food Insecurity Classification",
+      "event_id": "event-0266",
+      "title": "2026年12月10日全国主要批发市场韭菜花价格行情_综合资讯 - 证券之星",
       "merges": [
         {
-          "item_id": 40016,
+          "item_id": 40242,
           "reason": "title_similarity",
-          "similarity": 0.884
+          "similarity": 0.951
         },
         {
-          "item_id": 40013,
-          "reason": "title_similarity",
-          "similarity": 0.892
-        },
-        {
-          "item_id": 40012,
+          "item_id": 40244,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 40011,
+          "item_id": 40240,
           "reason": "title_similarity",
-          "similarity": 0.905
+          "similarity": 0.918
+        },
+        {
+          "item_id": 40245,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 40254,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 40250,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 40249,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 40247,
+          "reason": "title_similarity",
+          "similarity": 0.935
+        },
+        {
+          "item_id": 40260,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 40255,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 40258,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 40257,
+          "reason": "title_similarity",
+          "similarity": 0.921
+        },
+        {
+          "item_id": 40259,
+          "reason": "title_similarity",
+          "similarity": 0.935
+        },
+        {
+          "item_id": 40239,
+          "reason": "title_similarity",
+          "similarity": 0.918
         }
       ]
     },
     {
-      "event_id": "event-0272",
-      "title": "Black Pearl Group Interim CFO Karen Cargill Purchases 166,252 Shares in December 2026 Placement - Kalkine Media",
+      "event_id": "event-0271",
+      "title": "2026年12月10日全国主要批发市场特小凤西瓜价格行情_综合资讯 - 证券之星",
       "merges": [
         {
-          "item_id": 39930,
+          "item_id": 40256,
           "reason": "title_similarity",
-          "similarity": 0.952
+          "similarity": 0.921
         }
       ]
     },
     {
-      "event_id": "event-0301",
-      "title": "KTIC 840 AM/98.3 FM/98.7 FM - Daily Cash Grain Bids | Tuesday December 08, 2026 - Rural Radio Network",
+      "event_id": "event-0298",
+      "title": "新闻·期现·数据 | AI智糖日报（2026年12月9日） - 泛糖科技",
       "merges": [
         {
-          "item_id": 39938,
-          "reason": "title_similarity",
-          "similarity": 0.939
-        }
-      ]
-    },
-    {
-      "event_id": "event-0329",
-      "title": "Vantor Launches Space Sentry to Automate Space Object Monitoring and Identify Potential Threats - Vantor",
-      "merges": [
-        {
-          "item_id": 39553,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0341",
-      "title": "Amelia Kyambadde Calls for Government Extension Workers to Protect Fish Farmers from Exploitation - Nilepost",
-      "merges": [
-        {
-          "item_id": 39694,
-          "reason": "title_similarity",
-          "similarity": 0.94
-        }
-      ]
-    },
-    {
-      "event_id": "event-0413",
-      "title": "My ESA Therapist Announces New $99 Pricing for ESA and PSD Letters Ahead of 2027 - Macau Business",
-      "merges": [
-        {
-          "item_id": 39495,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0475",
-      "title": "Barclays Adjusts Bunge Global Price Target to $135 From $150 - Moomoo",
-      "merges": [
-        {
-          "item_id": 39998,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0486",
-      "title": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life - Modern Ghana",
-      "merges": [
-        {
-          "item_id": 39516,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0573",
-      "title": "寒潮袭汉不用慌，中国太保产险武汉中支为田间披上“防寒衣” - Sohu",
-      "merges": [
-        {
-          "item_id": 39609,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0618",
-      "title": "Bystanders rush to help man attacked by crocodile on beach in Mexico - vertical - Valley News Live",
-      "merges": [
-        {
-          "item_id": 39870,
+          "item_id": 40734,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 39861,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 39859,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 39855,
+          "item_id": 40736,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0665",
-      "title": "Rice Price India, 8 Dec 2026: EUR 0.87/kg FOB - CMB News",
+      "event_id": "event-0366",
+      "title": "Costco, Ciena, Planet Labs, and more set to report earnings Thursday - Investing.com",
       "merges": [
         {
-          "item_id": 39653,
+          "item_id": 40198,
           "reason": "title_similarity",
           "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0375",
+      "title": "Pakistan Acute Food Insecurity Classification",
+      "merges": [
+        {
+          "item_id": 40700,
+          "reason": "title_similarity",
+          "similarity": 0.897
+        },
+        {
+          "item_id": 40698,
+          "reason": "title_similarity",
+          "similarity": 0.899
+        }
+      ]
+    },
+    {
+      "event_id": "event-0378",
+      "title": "视频丨中华鲟首次天然水域自然繁殖试验成功 - 央广网",
+      "merges": [
+        {
+          "item_id": 40252,
+          "reason": "title_similarity",
+          "similarity": 0.919
+        }
+      ]
+    },
+    {
+      "event_id": "event-0396",
+      "title": "USDA targets 2 Brazilian meatpackers in 'large-scale' investigation: Rollins - WOAI",
+      "merges": [
+        {
+          "item_id": 40620,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 40612,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0414",
+      "title": "Navy Waives Post-Shakedown Availabilities for Most Virginia-Class Submarines - SSBCrack",
+      "merges": [
+        {
+          "item_id": 40683,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0454",
+      "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying - TradingView",
+      "merges": [
+        {
+          "item_id": 40287,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0456",
+      "title": "Herbicide Safeners Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+      "merges": [
+        {
+          "item_id": 40305,
+          "reason": "title_similarity",
+          "similarity": 0.894
+        }
+      ]
+    },
+    {
+      "event_id": "event-0533",
+      "title": "System failures delay or cancel more than 100 domestic flights across Japan - The Journal",
+      "merges": [
+        {
+          "item_id": 40469,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0615",
+      "title": "巴西科桑公司将向中粮集团出售铁路运营商鲁莫10%的股权 - TradingView",
+      "merges": [
+        {
+          "item_id": 40579,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 40576,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0651",
+      "title": "巴西Cosan公司将向中粮集团出售铁路运营商Rumo的10%股权 - TradingView",
+      "merges": [
+        {
+          "item_id": 40581,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 40577,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0689",
+      "title": "党建引领乡村治理经验交流活动在涪陵举办 - 重庆新闻",
+      "merges": [
+        {
+          "item_id": 40253,
+          "reason": "title_similarity",
+          "similarity": 0.95
+        }
+      ]
+    },
+    {
+      "event_id": "event-0717",
+      "title": "ESA open to contributions from other countries to build a human spaceflight capacity - CNA",
+      "merges": [
+        {
+          "item_id": 40159,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0733",
+      "title": "Syngenta to cut 2% of global workforce amid farm downturn - Food Business Middle East & Africa",
+      "merges": [
+        {
+          "item_id": 39214,
+          "reason": "title_similarity",
+          "similarity": 0.918
         }
       ]
     }
