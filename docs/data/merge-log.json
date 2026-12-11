@@ -1,293 +1,200 @@
 {
-  "generated_at": "2026-12-10T09:06:50.223049+00:00",
+  "generated_at": "2026-12-11T10:42:36.208553+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0196",
-      "title": "ICO issues final guidance on automated decision-making - Resultsense",
+      "event_id": "event-0221",
+      "title": "Gov. Little leads trade mission to Asia - Coeur d'Alene Press",
       "merges": [
         {
-          "item_id": 40670,
-          "reason": "title_similarity",
-          "similarity": 0.937
-        }
-      ]
-    },
-    {
-      "event_id": "event-0235",
-      "title": "Thailand steps up heavy metal tests on Myanmar farm imports - The Star",
-      "merges": [
-        {
-          "item_id": 40462,
+          "item_id": 41242,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0266",
-      "title": "2026年12月10日全国主要批发市场韭菜花价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0338",
+      "title": "2026年12月11日全国主要批发市场韭苔价格行情_综合资讯 - 证券之星",
       "merges": [
         {
-          "item_id": 40242,
-          "reason": "title_similarity",
-          "similarity": 0.951
-        },
-        {
-          "item_id": 40244,
+          "item_id": 41053,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 40240,
+          "item_id": 41062,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41047,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 40245,
+          "item_id": 41065,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41044,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41056,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41060,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41042,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41066,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41041,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41078,
           "reason": "title_similarity",
           "similarity": 0.903
         },
         {
-          "item_id": 40254,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 40250,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 40249,
+          "item_id": 41070,
           "reason": "title_similarity",
           "similarity": 0.903
         },
         {
-          "item_id": 40247,
+          "item_id": 41068,
           "reason": "title_similarity",
-          "similarity": 0.935
+          "similarity": 0.933
         },
         {
-          "item_id": 40260,
+          "item_id": 41071,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41055,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 41073,
           "reason": "title_similarity",
           "similarity": 0.903
         },
         {
-          "item_id": 40255,
-          "reason": "title_similarity",
-          "similarity": 0.903
-        },
-        {
-          "item_id": 40258,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 40257,
-          "reason": "title_similarity",
-          "similarity": 0.921
-        },
-        {
-          "item_id": 40259,
-          "reason": "title_similarity",
-          "similarity": 0.935
-        },
-        {
-          "item_id": 40239,
+          "item_id": 41064,
           "reason": "title_similarity",
           "similarity": 0.918
         }
       ]
     },
     {
-      "event_id": "event-0271",
-      "title": "2026年12月10日全国主要批发市场特小凤西瓜价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0347",
+      "title": "面积、单产和总产均实现增加，大国粮仓是如何交出高分答卷的？ - Sohu",
       "merges": [
         {
-          "item_id": 40256,
+          "item_id": 41076,
           "reason": "title_similarity",
-          "similarity": 0.921
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0298",
-      "title": "新闻·期现·数据 | AI智糖日报（2026年12月9日） - 泛糖科技",
+      "event_id": "event-0491",
+      "title": "Planet Signs €450 Million Agreement in Europe - Quantisnow",
       "merges": [
         {
-          "item_id": 40734,
+          "item_id": 40987,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0507",
+      "title": "Closing grain prices Thursday, December 10 - SaskToday.ca",
+      "merges": [
+        {
+          "item_id": 41539,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 40736,
+          "item_id": 41540,
+          "reason": "title_similarity",
+          "similarity": 0.927
+        }
+      ]
+    },
+    {
+      "event_id": "event-0515",
+      "title": "Drought Monitoring Task Force issues update post-Thanksgiving nor’easter - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 41188,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0366",
-      "title": "Costco, Ciena, Planet Labs, and more set to report earnings Thursday - Investing.com",
+      "event_id": "event-0521",
+      "title": "Arabica Coffee Supported by Prospects for Index Rebalance Buying - TradingView",
       "merges": [
         {
-          "item_id": 40198,
+          "item_id": 41102,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0375",
-      "title": "Pakistan Acute Food Insecurity Classification",
+      "event_id": "event-0549",
+      "title": "Coffee Prices Slip on Dollar Strength and Robust Brazil Exports - TradingView",
       "merges": [
         {
-          "item_id": 40700,
-          "reason": "title_similarity",
-          "similarity": 0.897
-        },
-        {
-          "item_id": 40698,
-          "reason": "title_similarity",
-          "similarity": 0.899
-        }
-      ]
-    },
-    {
-      "event_id": "event-0378",
-      "title": "视频丨中华鲟首次天然水域自然繁殖试验成功 - 央广网",
-      "merges": [
-        {
-          "item_id": 40252,
-          "reason": "title_similarity",
-          "similarity": 0.919
-        }
-      ]
-    },
-    {
-      "event_id": "event-0396",
-      "title": "USDA targets 2 Brazilian meatpackers in 'large-scale' investigation: Rollins - WOAI",
-      "merges": [
-        {
-          "item_id": 40620,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 40612,
+          "item_id": 41105,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0414",
-      "title": "Navy Waives Post-Shakedown Availabilities for Most Virginia-Class Submarines - SSBCrack",
+      "event_id": "event-0656",
+      "title": "Indian rice export prices surge to 20-month high. What's driving the rise? - India Today",
       "merges": [
         {
-          "item_id": 40683,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0454",
-      "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying - TradingView",
-      "merges": [
-        {
-          "item_id": 40287,
+          "item_id": 41308,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0456",
-      "title": "Herbicide Safeners Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+      "event_id": "event-0707",
+      "title": "SnE Company Expands Its Vietnam-Proven AI Farming Platform to Malaysia and Japan, Establishes U.S. Entity to Prepare for Larger Markets - The Manila Times",
       "merges": [
         {
-          "item_id": 40305,
-          "reason": "title_similarity",
-          "similarity": 0.894
-        }
-      ]
-    },
-    {
-      "event_id": "event-0533",
-      "title": "System failures delay or cancel more than 100 domestic flights across Japan - The Journal",
-      "merges": [
-        {
-          "item_id": 40469,
+          "item_id": 41255,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0615",
-      "title": "巴西科桑公司将向中粮集团出售铁路运营商鲁莫10%的股权 - TradingView",
-      "merges": [
-        {
-          "item_id": 40579,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 40576,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0651",
-      "title": "巴西Cosan公司将向中粮集团出售铁路运营商Rumo的10%股权 - TradingView",
-      "merges": [
-        {
-          "item_id": 40581,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 40577,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0689",
-      "title": "党建引领乡村治理经验交流活动在涪陵举办 - 重庆新闻",
-      "merges": [
-        {
-          "item_id": 40253,
-          "reason": "title_similarity",
-          "similarity": 0.95
-        }
-      ]
-    },
-    {
-      "event_id": "event-0717",
-      "title": "ESA open to contributions from other countries to build a human spaceflight capacity - CNA",
-      "merges": [
-        {
-          "item_id": 40159,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0733",
-      "title": "Syngenta to cut 2% of global workforce amid farm downturn - Food Business Middle East & Africa",
-      "merges": [
-        {
-          "item_id": 39214,
-          "reason": "title_similarity",
-          "similarity": 0.918
         }
       ]
     }
