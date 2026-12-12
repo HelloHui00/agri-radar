@@ -1,187 +1,243 @@
 {
-  "generated_at": "2026-12-11T10:42:36.208553+00:00",
+  "generated_at": "2026-12-12T10:49:26.534717+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0221",
-      "title": "Gov. Little leads trade mission to Asia - Coeur d'Alene Press",
+      "event_id": "event-0228",
+      "title": "NWS Issues Freeze Warning for Cuyama Valley Through Saturday - Peradaban.id",
       "merges": [
         {
-          "item_id": 41242,
+          "item_id": 41914,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0338",
-      "title": "2026年12月11日全国主要批发市场韭苔价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0287",
+      "title": "2026年12月12日全国主要批发市场葵花籽价格行情_综合资讯 - 证券之星",
       "merges": [
         {
-          "item_id": 41053,
+          "item_id": 41810,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 41062,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41047,
+          "item_id": 41809,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 41065,
+          "item_id": 41833,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 41044,
+          "item_id": 41827,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 41056,
+          "item_id": 41818,
           "reason": "title_similarity",
           "similarity": 0.918
         },
         {
-          "item_id": 41060,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41042,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41066,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41041,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41078,
+          "item_id": 41823,
           "reason": "title_similarity",
           "similarity": 0.903
         },
         {
-          "item_id": 41070,
+          "item_id": 41822,
           "reason": "title_similarity",
           "similarity": 0.903
         },
         {
-          "item_id": 41068,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41071,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41055,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 41073,
+          "item_id": 41813,
           "reason": "title_similarity",
           "similarity": 0.903
         },
         {
-          "item_id": 41064,
+          "item_id": 41817,
           "reason": "title_similarity",
           "similarity": 0.918
+        },
+        {
+          "item_id": 41831,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41814,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41812,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41807,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 41834,
+          "reason": "title_similarity",
+          "similarity": 0.889
+        },
+        {
+          "item_id": 41825,
+          "reason": "title_similarity",
+          "similarity": 0.921
         }
       ]
     },
     {
-      "event_id": "event-0347",
-      "title": "面积、单产和总产均实现增加，大国粮仓是如何交出高分答卷的？ - Sohu",
+      "event_id": "event-0303",
+      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases - Livemint",
       "merges": [
         {
-          "item_id": 41076,
+          "item_id": 42058,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0491",
-      "title": "Planet Signs €450 Million Agreement in Europe - Quantisnow",
+      "event_id": "event-0343",
+      "title": "NASA Restores Voyager 1 Data Transmission From Interstellar Space - www.suaralandak.co.id",
       "merges": [
         {
-          "item_id": 40987,
+          "item_id": 41619,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0507",
-      "title": "Closing grain prices Thursday, December 10 - SaskToday.ca",
+      "event_id": "event-0365",
+      "title": "West Roxbury Thai Spot Flunks Inspection as Dead Moths Turn Up in Rice Bin - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 41539,
+          "item_id": 42017,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0388",
+      "title": "12月11日易方达国证粮食产业ETF基金份额减少100万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
+      "merges": [
+        {
+          "item_id": 42097,
+          "reason": "title_similarity",
+          "similarity": 0.88
+        }
+      ]
+    },
+    {
+      "event_id": "event-0392",
+      "title": "Dell, Nvidia, Chevron, Planet Labs, GameStop, and More Stocks That Explain Today’s Market - Barron's",
+      "merges": [
+        {
+          "item_id": 41746,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        }
+      ]
+    },
+    {
+      "event_id": "event-0449",
+      "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling - Barchart.com",
+      "merges": [
+        {
+          "item_id": 41876,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0458",
+      "title": "Archer-Daniels-Midland Company (ADM) Stock Forecasts - Yahoo! Finance Canada",
+      "merges": [
+        {
+          "item_id": 42141,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0489",
+      "title": "Recruiter of the Year Week [Image 28 of 28] - DVIDS",
+      "merges": [
+        {
+          "item_id": 42148,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0492",
+      "title": "Wheat Falling as Ceasefire News Weighs on Futures - TradingView",
+      "merges": [
+        {
+          "item_id": 42051,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0526",
+      "title": "Why Planet Labs Stock Just Crashed - The Globe and Mail",
+      "merges": [
+        {
+          "item_id": 41727,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 41540,
-          "reason": "title_similarity",
-          "similarity": 0.927
-        }
-      ]
-    },
-    {
-      "event_id": "event-0515",
-      "title": "Drought Monitoring Task Force issues update post-Thanksgiving nor’easter - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 41188,
+          "item_id": 41716,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0521",
-      "title": "Arabica Coffee Supported by Prospects for Index Rebalance Buying - TradingView",
+      "event_id": "event-0533",
+      "title": "Planet Labs CEO Says SpaceX Isn’t the ‘Only Game in Town’ as Launch Costs Rise - TradingView",
       "merges": [
         {
-          "item_id": 41102,
+          "item_id": 41728,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0549",
-      "title": "Coffee Prices Slip on Dollar Strength and Robust Brazil Exports - TradingView",
+      "event_id": "event-0551",
+      "title": "Planet Labs Stock Plunges 17% Despite Beating Estimates - Yahoo Finance",
       "merges": [
         {
-          "item_id": 41105,
+          "item_id": 41734,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0656",
-      "title": "Indian rice export prices surge to 20-month high. What's driving the rise? - India Today",
+      "event_id": "event-0598",
+      "title": "Iowa restores state payment system after suspicious activity - KIMT",
       "merges": [
         {
-          "item_id": 41308,
+          "item_id": 42174,
           "reason": "title_similarity",
           "similarity": 1.0
         }
@@ -189,10 +245,10 @@
     },
     {
       "event_id": "event-0707",
-      "title": "SnE Company Expands Its Vietnam-Proven AI Farming Platform to Malaysia and Japan, Establishes U.S. Entity to Prepare for Larger Markets - The Manila Times",
+      "title": "Dell, GameStop, Chevron, Planet Labs, and More Stocks That Explain Today's Market -- Barrons.com - 富途牛牛",
       "merges": [
         {
-          "item_id": 41255,
+          "item_id": 41753,
           "reason": "title_similarity",
           "similarity": 1.0
         }
