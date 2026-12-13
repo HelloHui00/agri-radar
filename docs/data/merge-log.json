@@ -1,102 +1,138 @@
 {
-  "generated_at": "2026-12-12T10:49:26.534717+00:00",
+  "generated_at": "2026-12-13T08:56:09.392001+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0228",
-      "title": "NWS Issues Freeze Warning for Cuyama Valley Through Saturday - Peradaban.id",
+      "event_id": "event-0207",
+      "title": "Esa Lindell and Tyler Myers get 1st goals as Stars score season high in 8-4 win over Blues - Columbia Missourian",
       "merges": [
         {
-          "item_id": 41914,
+          "item_id": 42233,
+          "reason": "title_similarity",
+          "similarity": 0.952
+        }
+      ]
+    },
+    {
+      "event_id": "event-0241",
+      "title": "2026年12月13日全国主要批发市场菠萝蜜价格行情_综合资讯 - 证券之星",
+      "merges": [
+        {
+          "item_id": 42328,
+          "reason": "title_similarity",
+          "similarity": 0.984
+        },
+        {
+          "item_id": 42304,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 42327,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 42331,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 42324,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 42317,
+          "reason": "title_similarity",
+          "similarity": 0.906
+        },
+        {
+          "item_id": 42310,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 42330,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 42313,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        }
+      ]
+    },
+    {
+      "event_id": "event-0251",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700 - Fijivillage",
+      "merges": [
+        {
+          "item_id": 42283,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0287",
-      "title": "2026年12月12日全国主要批发市场葵花籽价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0252",
+      "title": "CNO and MCPON attend Army-Navy game [Image 11 of 11] - DVIDS",
       "merges": [
         {
-          "item_id": 41810,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41809,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41833,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41827,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41818,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41823,
-          "reason": "title_similarity",
-          "similarity": 0.903
-        },
-        {
-          "item_id": 41822,
-          "reason": "title_similarity",
-          "similarity": 0.903
-        },
-        {
-          "item_id": 41813,
-          "reason": "title_similarity",
-          "similarity": 0.903
-        },
-        {
-          "item_id": 41817,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41831,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41814,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41812,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41807,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 41834,
+          "item_id": 42498,
           "reason": "title_similarity",
           "similarity": 0.889
-        },
-        {
-          "item_id": 41825,
-          "reason": "title_similarity",
-          "similarity": 0.921
         }
       ]
     },
     {
-      "event_id": "event-0303",
+      "event_id": "event-0300",
+      "title": "Agricultural Fabrics Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
+      "merges": [
+        {
+          "item_id": 42367,
+          "reason": "title_similarity",
+          "similarity": 0.917
+        }
+      ]
+    },
+    {
+      "event_id": "event-0341",
+      "title": "GX94 Precision Weather Forecast – Afternoon December 12, 2026 - GX94 Radio",
+      "merges": [
+        {
+          "item_id": 42371,
+          "reason": "title_similarity",
+          "similarity": 0.912
+        }
+      ]
+    },
+    {
+      "event_id": "event-0456",
+      "title": "外媒：习特会前夕 中国采购11个月来最大一批美国高粱 - Newswav",
+      "merges": [
+        {
+          "item_id": 42080,
+          "reason": "title_similarity",
+          "similarity": 0.939
+        }
+      ]
+    },
+    {
+      "event_id": "event-0458",
+      "title": "哈尔滨通报宰销濒死猪肉事件 - 红歌会网",
+      "merges": [
+        {
+          "item_id": 42101,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0564",
       "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases - Livemint",
       "merges": [
         {
@@ -107,18 +143,29 @@
       ]
     },
     {
-      "event_id": "event-0343",
-      "title": "NASA Restores Voyager 1 Data Transmission From Interstellar Space - www.suaralandak.co.id",
+      "event_id": "event-0580",
+      "title": "中央气象台：12月12日起中东部将有低温雨雪冰冻天气 - 中国新闻网",
       "merges": [
         {
-          "item_id": 41619,
+          "item_id": 42184,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0365",
+      "event_id": "event-0591",
+      "title": "微博正文 - 微博",
+      "merges": [
+        {
+          "item_id": 42547,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0601",
       "title": "West Roxbury Thai Spot Flunks Inspection as Dead Moths Turn Up in Rice Bin - NewsBreak: Local News & Alerts",
       "merges": [
         {
@@ -129,7 +176,7 @@
       ]
     },
     {
-      "event_id": "event-0388",
+      "event_id": "event-0611",
       "title": "12月11日易方达国证粮食产业ETF基金份额减少100万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
       "merges": [
         {
@@ -140,29 +187,7 @@
       ]
     },
     {
-      "event_id": "event-0392",
-      "title": "Dell, Nvidia, Chevron, Planet Labs, GameStop, and More Stocks That Explain Today’s Market - Barron's",
-      "merges": [
-        {
-          "item_id": 41746,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        }
-      ]
-    },
-    {
-      "event_id": "event-0449",
-      "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling - Barchart.com",
-      "merges": [
-        {
-          "item_id": 41876,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0458",
+      "event_id": "event-0642",
       "title": "Archer-Daniels-Midland Company (ADM) Stock Forecasts - Yahoo! Finance Canada",
       "merges": [
         {
@@ -173,7 +198,7 @@
       ]
     },
     {
-      "event_id": "event-0489",
+      "event_id": "event-0648",
       "title": "Recruiter of the Year Week [Image 28 of 28] - DVIDS",
       "merges": [
         {
@@ -184,7 +209,7 @@
       ]
     },
     {
-      "event_id": "event-0492",
+      "event_id": "event-0650",
       "title": "Wheat Falling as Ceasefire News Weighs on Futures - TradingView",
       "merges": [
         {
@@ -195,45 +220,7 @@
       ]
     },
     {
-      "event_id": "event-0526",
-      "title": "Why Planet Labs Stock Just Crashed - The Globe and Mail",
-      "merges": [
-        {
-          "item_id": 41727,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 41716,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0533",
-      "title": "Planet Labs CEO Says SpaceX Isn’t the ‘Only Game in Town’ as Launch Costs Rise - TradingView",
-      "merges": [
-        {
-          "item_id": 41728,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0551",
-      "title": "Planet Labs Stock Plunges 17% Despite Beating Estimates - Yahoo Finance",
-      "merges": [
-        {
-          "item_id": 41734,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0598",
+      "event_id": "event-0696",
       "title": "Iowa restores state payment system after suspicious activity - KIMT",
       "merges": [
         {
@@ -244,11 +231,22 @@
       ]
     },
     {
-      "event_id": "event-0707",
-      "title": "Dell, GameStop, Chevron, Planet Labs, and More Stocks That Explain Today's Market -- Barrons.com - 富途牛牛",
+      "event_id": "event-0779",
+      "title": "崇左高标准农田建设领跑全区 - 广西新闻网",
       "merges": [
         {
-          "item_id": 41753,
+          "item_id": 42197,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0798",
+      "title": "新榨季来临，广西交出“甜蜜”成绩单 - Sohu",
+      "merges": [
+        {
+          "item_id": 42546,
           "reason": "title_similarity",
           "similarity": 1.0
         }
