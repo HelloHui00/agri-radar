@@ -1,308 +1,179 @@
 {
-  "generated_at": "2026-12-14T09:15:06.699011+00:00",
+  "generated_at": "2026-12-15T15:10:23.141236+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0204",
-      "title": "Tea Farmers Warn of Factory Financial Crisis Over Sh14 Billion Fertilizer Subsidy Debt - Kilimo News",
+      "event_id": "event-0222",
+      "title": "“中国糖都”广西崇左迎来糖料蔗机械化采收高峰期 - Sohu",
       "merges": [
         {
-          "item_id": 42791,
-          "reason": "title_similarity",
-          "similarity": 0.951
-        }
-      ]
-    },
-    {
-      "event_id": "event-0218",
-      "title": "T&T Group and its US partner collaborate on biocarbon production in Vietnam. - Vietnam.vn",
-      "merges": [
-        {
-          "item_id": 42837,
-          "reason": "title_similarity",
-          "similarity": 0.958
-        }
-      ]
-    },
-    {
-      "event_id": "event-0220",
-      "title": "Iran claims drone attack on Kuwaiti airbase - Al Jazeera",
-      "merges": [
-        {
-          "item_id": 42652,
+          "item_id": 43599,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0229",
-      "title": "浙江省经济信息中心 - 浙江省经济信息中心",
+      "event_id": "event-0325",
+      "title": "低温蓝色预警：最低气温0℃线将位于贵州南部至湖南中部一带 - 天气网",
       "merges": [
         {
-          "item_id": 42710,
+          "item_id": 43138,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0280",
-      "title": "2026年12月14日全国主要批发市场黄元帅苹果价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0329",
+      "title": "NGA Awards Vantor Contract to Deliver High-Resolution 3D Terrain Content in Support of Three U.S. Combatant Commands - The Joplin Globe",
       "merges": [
         {
-          "item_id": 42694,
+          "item_id": 43127,
           "reason": "title_similarity",
-          "similarity": 0.921
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0283",
-      "title": "2026年12月14日全国主要批发市场胡萝卜价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0352",
+      "title": "Dimorphos asteroid casts shade on its Didymos parent - Science X",
       "merges": [
         {
-          "item_id": 42702,
+          "item_id": 43048,
           "reason": "title_similarity",
-          "similarity": 0.889
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0289",
-      "title": "Kerala HC asks Centre to decide on revised Western Ghats ESA proposal in 4 weeks - Magzter",
+      "event_id": "event-0479",
+      "title": "Planet Labs renews Brazil federal police satellite imagery deal - Investing.com",
       "merges": [
         {
-          "item_id": 42644,
-          "reason": "title_similarity",
-          "similarity": 0.894
-        },
-        {
-          "item_id": 42640,
+          "item_id": 43120,
           "reason": "title_similarity",
           "similarity": 0.894
         }
       ]
     },
     {
-      "event_id": "event-0342",
-      "title": "Defense minister to visit US this week for talks with Hegseth, US Pacific commander - The Korea Times",
+      "event_id": "event-0493",
+      "title": "ESA asks Congress for federal tax credit for US game development - Mobile Goddess",
       "merges": [
         {
-          "item_id": 42939,
+          "item_id": 43056,
+          "reason": "title_similarity",
+          "similarity": 0.883
+        }
+      ]
+    },
+    {
+      "event_id": "event-0569",
+      "title": "Planet Labs' European Contract to Boost Backlog, Could Help Reach Nine-Figure Adjusted Free Cash Flow, Oppenheimer Says - Moomoo",
+      "merges": [
+        {
+          "item_id": 43098,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0346",
-      "title": "农业农村部部署行动应对超强厄尔尼诺 - 北京市人民政府门户网站",
+      "event_id": "event-0580",
+      "title": "12月14日粮食ETF广发基金份额增加100万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
       "merges": [
         {
-          "item_id": 42687,
+          "item_id": 43493,
+          "reason": "title_similarity",
+          "similarity": 0.896
+        },
+        {
+          "item_id": 43492,
+          "reason": "title_similarity",
+          "similarity": 0.884
+        }
+      ]
+    },
+    {
+      "event_id": "event-0584",
+      "title": "40 years of service: Snelgrove links flight tests to engineers on the ground [Image 1 of 7] - DVIDS",
+      "merges": [
+        {
+          "item_id": 43539,
+          "reason": "title_similarity",
+          "similarity": 0.893
+        }
+      ]
+    },
+    {
+      "event_id": "event-0627",
+      "title": "Planet Labs' Strong Gross Margins, European Award Improve Revenue Visibility, Oppenheimer Says - Moomoo",
+      "merges": [
+        {
+          "item_id": 43101,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0371",
-      "title": "GX94 Precision Weather Forecast – Evening December 13, 2026 - GX94 Radio",
+      "event_id": "event-0633",
+      "title": "Nigerian navy deploys 16 warships for Gulf of Guinea operation - Premium Times Nigeria",
       "merges": [
         {
-          "item_id": 42771,
+          "item_id": 43563,
           "reason": "title_similarity",
-          "similarity": 0.912
+          "similarity": 0.922
+        },
+        {
+          "item_id": 43560,
+          "reason": "title_similarity",
+          "similarity": 0.885
         }
       ]
     },
     {
-      "event_id": "event-0390",
-      "title": "Land degradation threatens global food supplies – UN - Punch Newspapers",
+      "event_id": "event-0634",
+      "title": "Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week - TradingView",
       "merges": [
         {
-          "item_id": 42390,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0394",
-      "title": "中央气象台12月14日6时继续发布低温蓝色预警 - 京报网",
-      "merges": [
-        {
-          "item_id": 42729,
-          "reason": "title_similarity",
-          "similarity": 0.913
-        }
-      ]
-    },
-    {
-      "event_id": "event-0399",
-      "title": "Serbia increases security at military facilities following deadly blasts, acting president says - Manistee News Advocate",
-      "merges": [
-        {
-          "item_id": 42669,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0442",
-      "title": "Serbia Blast - GazetteXtra",
-      "merges": [
-        {
-          "item_id": 42676,
+          "item_id": 43411,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 42674,
+          "item_id": 43182,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0742",
+      "title": "Air Test and Evaluation Squadron One holds change of command [Image 15 of 16] - DVIDS",
+      "merges": [
+        {
+          "item_id": 43544,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 42671,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 42678,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 42677,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 42673,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 42680,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 42679,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 42675,
+          "item_id": 43543,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0466",
-      "title": "Eisenkot Names Rear Adm. Amir Farhi As New Military Secretary - VINnews",
+      "event_id": "event-0760",
+      "title": "海南机场集团助力首单鲜冻文昌鸡、富硒鸡蛋直飞新加坡- 中国日报网 - China Daily",
       "merges": [
         {
-          "item_id": 42932,
+          "item_id": 43620,
           "reason": "title_similarity",
-          "similarity": 0.975
-        },
-        {
-          "item_id": 42922,
-          "reason": "title_similarity",
-          "similarity": 0.95
-        }
-      ]
-    },
-    {
-      "event_id": "event-0517",
-      "title": "Stahl Advances New ADM High School Construction in Iowa - cedarnews.net",
-      "merges": [
-        {
-          "item_id": 42926,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0520",
-      "title": "4预警齐发：今晚到明晚，甘肃、陕西、四川、湖北、安徽、青海有大到暴雪，西藏、云南大暴雪；贵州、重庆、湖南、安徽有冻雨 - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 42721,
-          "reason": "title_similarity",
-          "similarity": 0.951
-        }
-      ]
-    },
-    {
-      "event_id": "event-0560",
-      "title": "低温蓝色预警：7省区部分地区日平均气温较历史同期偏低7℃以上 - 天气网",
-      "merges": [
-        {
-          "item_id": 42730,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0575",
-      "title": "东西问丨G20峰会举办地的“顶流荔枝”，为什么姓“蒲”？ - 新浪财经",
-      "merges": [
-        {
-          "item_id": 42966,
-          "reason": "title_similarity",
-          "similarity": 0.913
-        }
-      ]
-    },
-    {
-      "event_id": "event-0596",
-      "title": "CNO and MCPON attend Army-Navy game [Image 11 of 11] - DVIDS",
-      "merges": [
-        {
-          "item_id": 42498,
-          "reason": "title_similarity",
-          "similarity": 0.889
-        }
-      ]
-    },
-    {
-      "event_id": "event-0763",
-      "title": "广东体育产业剑指万亿，眼光聚集在这里！ - QQ News",
-      "merges": [
-        {
-          "item_id": 42544,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0769",
-      "title": "中央气象台：12月12日起中东部将有低温雨雪冰冻天气 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 42184,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0781",
-      "title": "槟榔停收风波下的海南：千亿产业在等“一个身份” - https://www.mrjjxw.com/",
-      "merges": [
-        {
-          "item_id": 42560,
-          "reason": "title_similarity",
-          "similarity": 0.936
+          "similarity": 0.893
         }
       ]
     }
