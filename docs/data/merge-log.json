@@ -1,10 +1,214 @@
 {
-  "generated_at": "2026-12-15T15:10:23.141236+00:00",
+  "generated_at": "2026-12-16T09:22:46.586228+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0222",
+      "event_id": "event-0216",
+      "title": "中国气象局：“十五五”我国气象高质量发展实现良好开局 - 中国青年网",
+      "merges": [
+        {
+          "item_id": 43790,
+          "reason": "title_similarity",
+          "similarity": 0.943
+        }
+      ]
+    },
+    {
+      "event_id": "event-0251",
+      "title": "ESA at ILA 2026 – Day 2 highlights - ESA",
+      "merges": [
+        {
+          "item_id": 43663,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0310",
+      "title": "2026年12月16日全国主要批发市场鲢鱼价格行情_综合资讯 - 证券之星",
+      "merges": [
+        {
+          "item_id": 43771,
+          "reason": "title_similarity",
+          "similarity": 0.903
+        },
+        {
+          "item_id": 43780,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 43786,
+          "reason": "title_similarity",
+          "similarity": 0.918
+        },
+        {
+          "item_id": 43785,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 43766,
+          "reason": "title_similarity",
+          "similarity": 0.889
+        },
+        {
+          "item_id": 43782,
+          "reason": "title_similarity",
+          "similarity": 0.935
+        },
+        {
+          "item_id": 43787,
+          "reason": "title_similarity",
+          "similarity": 0.933
+        },
+        {
+          "item_id": 43773,
+          "reason": "title_similarity",
+          "similarity": 0.935
+        }
+      ]
+    },
+    {
+      "event_id": "event-0385",
+      "title": "Archer-Daniels-Midland or EOG Resources: Only One Gets My Dividend Dollars for the Next 10 Years - TIKR.com",
+      "merges": [
+        {
+          "item_id": 43530,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0444",
+      "title": "Korean, US defense chiefs stress need to advance alliance amid Seoul's OPCON transition push - The Korea Times",
+      "merges": [
+        {
+          "item_id": 44103,
+          "reason": "title_similarity",
+          "similarity": 0.924
+        }
+      ]
+    },
+    {
+      "event_id": "event-0459",
+      "title": "Europe agrees funds to kickstart its own human spaceflight programme - V2 Radio",
+      "merges": [
+        {
+          "item_id": 43705,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 43720,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 43721,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        },
+        {
+          "item_id": 43715,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0464",
+      "title": "KTIC 840 AM/98.3 FM/98.7 FM - Daily Cash Grain Bids | Tuesday December 15, 2026 - Rural Radio Network",
+      "merges": [
+        {
+          "item_id": 43512,
+          "reason": "title_similarity",
+          "similarity": 0.939
+        }
+      ]
+    },
+    {
+      "event_id": "event-0473",
+      "title": "Canada, Brazil pursuing a trade deal separate from continental bloc, Carney says - CityNews Winnipeg",
+      "merges": [
+        {
+          "item_id": 43993,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0497",
+      "title": "Dollar Weakness Spurs Short Covering in Coffee Futures - TradingView",
+      "merges": [
+        {
+          "item_id": 43823,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0519",
+      "title": "Europe reallocates $279M for space exploration to reduce reliance on US launches - Anadolu Ajansı",
+      "merges": [
+        {
+          "item_id": 43698,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0563",
+      "title": "Coffee Prices Edge Higher on Mild Short Covering - TradingView",
+      "merges": [
+        {
+          "item_id": 43832,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0566",
+      "title": "ESA explores independence from Nasa and SpaceX - BBC",
+      "merges": [
+        {
+          "item_id": 43654,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0612",
+      "title": "Navy Establishes New Fleet, Strengthens Strategic Forces - MilitarySpot -",
+      "merges": [
+        {
+          "item_id": 43535,
+          "reason": "title_similarity",
+          "similarity": 0.894
+        }
+      ]
+    },
+    {
+      "event_id": "event-0619",
+      "title": "ADM Reviews Revenue Works, Directs Speedy Disposal of Pending Cases - Dailyhunt",
+      "merges": [
+        {
+          "item_id": 43565,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0629",
       "title": "“中国糖都”广西崇左迎来糖料蔗机械化采收高峰期 - Sohu",
       "merges": [
         {
@@ -15,89 +219,51 @@
       ]
     },
     {
-      "event_id": "event-0325",
-      "title": "低温蓝色预警：最低气温0℃线将位于贵州南部至湖南中部一带 - 天气网",
+      "event_id": "event-0671",
+      "title": "NGA Awards Vantor Contract to Deliver High-Resolution 3D Terrain Content in Support of Three U.S. Combatant Commands - Eagle-Tribune",
       "merges": [
         {
-          "item_id": 43138,
+          "item_id": 43757,
+          "reason": "title_similarity",
+          "similarity": 0.943
+        }
+      ]
+    },
+    {
+      "event_id": "event-0676",
+      "title": "Andrew MacMillan Net Worth: $1.1 billion (December 2026) - CEOWORLD magazine",
+      "merges": [
+        {
+          "item_id": 44065,
+          "reason": "title_similarity",
+          "similarity": 0.962
+        }
+      ]
+    },
+    {
+      "event_id": "event-0702",
+      "title": "一粒米 从“广东第一田”看江门农业之变 - 江门市人民政府",
+      "merges": [
+        {
+          "item_id": 44122,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0329",
-      "title": "NGA Awards Vantor Contract to Deliver High-Resolution 3D Terrain Content in Support of Three U.S. Combatant Commands - The Joplin Globe",
+      "event_id": "event-0708",
+      "title": "“南繁硅谷”有个汉语角 - 人民网海南频道",
       "merges": [
         {
-          "item_id": 43127,
+          "item_id": 43611,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0352",
-      "title": "Dimorphos asteroid casts shade on its Didymos parent - Science X",
-      "merges": [
-        {
-          "item_id": 43048,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0479",
-      "title": "Planet Labs renews Brazil federal police satellite imagery deal - Investing.com",
-      "merges": [
-        {
-          "item_id": 43120,
-          "reason": "title_similarity",
-          "similarity": 0.894
-        }
-      ]
-    },
-    {
-      "event_id": "event-0493",
-      "title": "ESA asks Congress for federal tax credit for US game development - Mobile Goddess",
-      "merges": [
-        {
-          "item_id": 43056,
-          "reason": "title_similarity",
-          "similarity": 0.883
-        }
-      ]
-    },
-    {
-      "event_id": "event-0569",
-      "title": "Planet Labs' European Contract to Boost Backlog, Could Help Reach Nine-Figure Adjusted Free Cash Flow, Oppenheimer Says - Moomoo",
-      "merges": [
-        {
-          "item_id": 43098,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0580",
-      "title": "12月14日粮食ETF广发基金份额增加100万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
-      "merges": [
-        {
-          "item_id": 43493,
-          "reason": "title_similarity",
-          "similarity": 0.896
-        },
-        {
-          "item_id": 43492,
-          "reason": "title_similarity",
-          "similarity": 0.884
-        }
-      ]
-    },
-    {
-      "event_id": "event-0584",
+      "event_id": "event-0730",
       "title": "40 years of service: Snelgrove links flight tests to engineers on the ground [Image 1 of 7] - DVIDS",
       "merges": [
         {
@@ -108,18 +274,7 @@
       ]
     },
     {
-      "event_id": "event-0627",
-      "title": "Planet Labs' Strong Gross Margins, European Award Improve Revenue Visibility, Oppenheimer Says - Moomoo",
-      "merges": [
-        {
-          "item_id": 43101,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0633",
+      "event_id": "event-0739",
       "title": "Nigerian navy deploys 16 warships for Gulf of Guinea operation - Premium Times Nigeria",
       "merges": [
         {
@@ -135,23 +290,7 @@
       ]
     },
     {
-      "event_id": "event-0634",
-      "title": "Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week - TradingView",
-      "merges": [
-        {
-          "item_id": 43411,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 43182,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0742",
+      "event_id": "event-0755",
       "title": "Air Test and Evaluation Squadron One holds change of command [Image 15 of 16] - DVIDS",
       "merges": [
         {
@@ -167,13 +306,35 @@
       ]
     },
     {
-      "event_id": "event-0760",
+      "event_id": "event-0759",
+      "title": "“薯业+”如何“+”？广东“薯经济”先探一步 - Sohu",
+      "merges": [
+        {
+          "item_id": 43595,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0762",
       "title": "海南机场集团助力首单鲜冻文昌鸡、富硒鸡蛋直飞新加坡- 中国日报网 - China Daily",
       "merges": [
         {
           "item_id": 43620,
           "reason": "title_similarity",
           "similarity": 0.893
+        }
+      ]
+    },
+    {
+      "event_id": "event-0766",
+      "title": "AI赋能生物防治 广西端稳“糖罐子”守好农户“钱袋子” - 新浪财经",
+      "merges": [
+        {
+          "item_id": 43602,
+          "reason": "title_similarity",
+          "similarity": 1.0
         }
       ]
     }
