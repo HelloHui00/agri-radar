@@ -1,174 +1,156 @@
 {
-  "generated_at": "2026-12-16T09:22:46.586228+00:00",
+  "generated_at": "2026-12-17T01:39:47.575492+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0216",
-      "title": "中国气象局：“十五五”我国气象高质量发展实现良好开局 - 中国青年网",
+      "event_id": "event-0233",
+      "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions - Nasdaq",
       "merges": [
         {
-          "item_id": 43790,
-          "reason": "title_similarity",
-          "similarity": 0.943
-        }
-      ]
-    },
-    {
-      "event_id": "event-0251",
-      "title": "ESA at ILA 2026 – Day 2 highlights - ESA",
-      "merges": [
-        {
-          "item_id": 43663,
+          "item_id": 44271,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0310",
-      "title": "2026年12月16日全国主要批发市场鲢鱼价格行情_综合资讯 - 证券之星",
+      "event_id": "event-0265",
+      "title": "ESA’s Euclid lifts off on quest to unravel the cosmic mystery of dark matter and dark energy - ESA",
       "merges": [
         {
-          "item_id": 43771,
-          "reason": "title_similarity",
-          "similarity": 0.903
-        },
-        {
-          "item_id": 43780,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 43786,
-          "reason": "title_similarity",
-          "similarity": 0.918
-        },
-        {
-          "item_id": 43785,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 43766,
-          "reason": "title_similarity",
-          "similarity": 0.889
-        },
-        {
-          "item_id": 43782,
-          "reason": "title_similarity",
-          "similarity": 0.935
-        },
-        {
-          "item_id": 43787,
-          "reason": "title_similarity",
-          "similarity": 0.933
-        },
-        {
-          "item_id": 43773,
-          "reason": "title_similarity",
-          "similarity": 0.935
-        }
-      ]
-    },
-    {
-      "event_id": "event-0385",
-      "title": "Archer-Daniels-Midland or EOG Resources: Only One Gets My Dividend Dollars for the Next 10 Years - TIKR.com",
-      "merges": [
-        {
-          "item_id": 43530,
+          "item_id": 44207,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0444",
-      "title": "Korean, US defense chiefs stress need to advance alliance amid Seoul's OPCON transition push - The Korea Times",
+      "event_id": "event-0275",
+      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support - navy.mil",
       "merges": [
         {
-          "item_id": 44103,
+          "item_id": 44075,
           "reason": "title_similarity",
-          "similarity": 0.924
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0459",
-      "title": "Europe agrees funds to kickstart its own human spaceflight programme - V2 Radio",
+      "event_id": "event-0284",
+      "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab - Garowe Online",
       "merges": [
         {
-          "item_id": 43705,
+          "item_id": 44281,
+          "reason": "title_similarity",
+          "similarity": 0.985
+        }
+      ]
+    },
+    {
+      "event_id": "event-0288",
+      "title": "CNO and MCPON visit Naval Station Great Lakes [Image 6 of 6] - DVIDS",
+      "merges": [
+        {
+          "item_id": 44633,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0296",
+      "title": "Four SKUAST-K students selected for three-month ISRO internship - thekashmirimages.com",
+      "merges": [
+        {
+          "item_id": 44432,
+          "reason": "title_similarity",
+          "similarity": 0.895
+        },
+        {
+          "item_id": 44438,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0303",
+      "title": "Bunge Limited (BG) Stock Forecasts - Yahoo Finance",
+      "merges": [
+        {
+          "item_id": 44115,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0362",
+      "title": "Arabica Coffee Falls as Supply Concerns Ease - TradingView",
+      "merges": [
+        {
+          "item_id": 44339,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0398",
+      "title": "Mexico’s bean production to fall - Country Guide",
+      "merges": [
+        {
+          "item_id": 44553,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0403",
+      "title": "Cedar Rapids veteran to deliver remembrance wreaths to Arlington National Cemetery - KGAN",
+      "merges": [
+        {
+          "item_id": 44621,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0413",
+      "title": "Tuesday's Scores - New Haven Register",
+      "merges": [
+        {
+          "item_id": 44640,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0438",
+      "title": "Artemis: the ATV whisperer - ESA",
+      "merges": [
+        {
+          "item_id": 44229,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0556",
+      "title": "‘We couldn’t see it go away’: 4 Sisters Events expands into Cargill Room - Winona Daily News",
+      "merges": [
+        {
+          "item_id": 44593,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 43720,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 43721,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        },
-        {
-          "item_id": 43715,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0464",
-      "title": "KTIC 840 AM/98.3 FM/98.7 FM - Daily Cash Grain Bids | Tuesday December 15, 2026 - Rural Radio Network",
-      "merges": [
-        {
-          "item_id": 43512,
-          "reason": "title_similarity",
-          "similarity": 0.939
-        }
-      ]
-    },
-    {
-      "event_id": "event-0473",
-      "title": "Canada, Brazil pursuing a trade deal separate from continental bloc, Carney says - CityNews Winnipeg",
-      "merges": [
-        {
-          "item_id": 43993,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0497",
-      "title": "Dollar Weakness Spurs Short Covering in Coffee Futures - TradingView",
-      "merges": [
-        {
-          "item_id": 43823,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0519",
-      "title": "Europe reallocates $279M for space exploration to reduce reliance on US launches - Anadolu Ajansı",
-      "merges": [
-        {
-          "item_id": 43698,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0563",
-      "title": "Coffee Prices Edge Higher on Mild Short Covering - TradingView",
-      "merges": [
-        {
-          "item_id": 43832,
+          "item_id": 44592,
           "reason": "title_similarity",
           "similarity": 1.0
         }
@@ -176,10 +158,10 @@
     },
     {
       "event_id": "event-0566",
-      "title": "ESA explores independence from Nasa and SpaceX - BBC",
+      "title": "Bone dry: India must act on drought forecasts to protect farmers - Dailyhunt",
       "merges": [
         {
-          "item_id": 43654,
+          "item_id": 44343,
           "reason": "title_similarity",
           "similarity": 1.0
         }
@@ -187,154 +169,67 @@
     },
     {
       "event_id": "event-0612",
-      "title": "Navy Establishes New Fleet, Strengthens Strategic Forces - MilitarySpot -",
+      "title": "Agro-forestry-fisheries exports set to finish 2026 at 75 bln USD - Báo VietNamNet",
       "merges": [
         {
-          "item_id": 43535,
-          "reason": "title_similarity",
-          "similarity": 0.894
-        }
-      ]
-    },
-    {
-      "event_id": "event-0619",
-      "title": "ADM Reviews Revenue Works, Directs Speedy Disposal of Pending Cases - Dailyhunt",
-      "merges": [
-        {
-          "item_id": 43565,
+          "item_id": 44518,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0629",
-      "title": "“中国糖都”广西崇左迎来糖料蔗机械化采收高峰期 - Sohu",
+      "event_id": "event-0621",
+      "title": "学习手记｜粮食稳产增产根本出路在科技 - QQ News",
       "merges": [
         {
-          "item_id": 43599,
+          "item_id": 44683,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0671",
-      "title": "NGA Awards Vantor Contract to Deliver High-Resolution 3D Terrain Content in Support of Three U.S. Combatant Commands - Eagle-Tribune",
+      "event_id": "event-0689",
+      "title": "ESA Contracts NeuralAgent to Advance Technologies for Europe's Autonomous AI Infrastructure in Orbit - STT Info",
       "merges": [
         {
-          "item_id": 43757,
-          "reason": "title_similarity",
-          "similarity": 0.943
-        }
-      ]
-    },
-    {
-      "event_id": "event-0676",
-      "title": "Andrew MacMillan Net Worth: $1.1 billion (December 2026) - CEOWORLD magazine",
-      "merges": [
-        {
-          "item_id": 44065,
-          "reason": "title_similarity",
-          "similarity": 0.962
-        }
-      ]
-    },
-    {
-      "event_id": "event-0702",
-      "title": "一粒米 从“广东第一田”看江门农业之变 - 江门市人民政府",
-      "merges": [
-        {
-          "item_id": 44122,
+          "item_id": 44243,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0708",
-      "title": "“南繁硅谷”有个汉语角 - 人民网海南频道",
+      "event_id": "event-0691",
+      "title": "Muar LNG joins SEA-LNG as it develops Johor bunkering terminal - Manifold Times",
       "merges": [
         {
-          "item_id": 43611,
+          "item_id": 44073,
+          "reason": "title_similarity",
+          "similarity": 0.919
+        }
+      ]
+    },
+    {
+      "event_id": "event-0744",
+      "title": "中央气象台：今日湖北、重庆、湖南、安徽等地有大到暴雪，部分地区大暴雪（20～22毫米）；江西、广东等地有中到大雨，广西等有暴雨 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 44126,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0730",
-      "title": "40 years of service: Snelgrove links flight tests to engineers on the ground [Image 1 of 7] - DVIDS",
+      "event_id": "event-0749",
+      "title": "Korean, US defense chiefs stress need to advance alliance amid Seoul's OPCON transition push - The Korea Times",
       "merges": [
         {
-          "item_id": 43539,
+          "item_id": 44103,
           "reason": "title_similarity",
-          "similarity": 0.893
-        }
-      ]
-    },
-    {
-      "event_id": "event-0739",
-      "title": "Nigerian navy deploys 16 warships for Gulf of Guinea operation - Premium Times Nigeria",
-      "merges": [
-        {
-          "item_id": 43563,
-          "reason": "title_similarity",
-          "similarity": 0.922
-        },
-        {
-          "item_id": 43560,
-          "reason": "title_similarity",
-          "similarity": 0.885
-        }
-      ]
-    },
-    {
-      "event_id": "event-0755",
-      "title": "Air Test and Evaluation Squadron One holds change of command [Image 15 of 16] - DVIDS",
-      "merges": [
-        {
-          "item_id": 43544,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 43543,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0759",
-      "title": "“薯业+”如何“+”？广东“薯经济”先探一步 - Sohu",
-      "merges": [
-        {
-          "item_id": 43595,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0762",
-      "title": "海南机场集团助力首单鲜冻文昌鸡、富硒鸡蛋直飞新加坡- 中国日报网 - China Daily",
-      "merges": [
-        {
-          "item_id": 43620,
-          "reason": "title_similarity",
-          "similarity": 0.893
-        }
-      ]
-    },
-    {
-      "event_id": "event-0766",
-      "title": "AI赋能生物防治 广西端稳“糖罐子”守好农户“钱袋子” - 新浪财经",
-      "merges": [
-        {
-          "item_id": 43602,
-          "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.924
         }
       ]
     }
