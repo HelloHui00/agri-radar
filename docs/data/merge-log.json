@@ -1,235 +1,180 @@
 {
-  "generated_at": "2026-12-17T01:39:47.575492+00:00",
+  "generated_at": "2026-12-17T23:59:36.147545+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0233",
-      "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions - Nasdaq",
+      "event_id": "event-0214",
+      "title": "Disease takes gloss off canola yields with widespread 10pc yield penalties - Stock & Land",
       "merges": [
         {
-          "item_id": 44271,
+          "item_id": 44941,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0265",
-      "title": "ESA’s Euclid lifts off on quest to unravel the cosmic mystery of dark matter and dark energy - ESA",
+      "event_id": "event-0299",
+      "title": "Four SKUAST-K Students Selected for ISRO Internship - Only Kashmir",
       "merges": [
         {
-          "item_id": 44207,
+          "item_id": 45062,
+          "reason": "title_similarity",
+          "similarity": 0.949
+        }
+      ]
+    },
+    {
+      "event_id": "event-0318",
+      "title": "Is PL Worth Buying as Defense Growth Meets a Steep Sales Premium? - The Globe and Mail",
+      "merges": [
+        {
+          "item_id": 44848,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0275",
-      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support - navy.mil",
+      "event_id": "event-0358",
+      "title": "PL Stock Gains After Planet Labs Wins Seven-Figure U.S. Navy Contract For Pacific Maritime Surveillance - Yahoo Finance",
       "merges": [
         {
-          "item_id": 44075,
+          "item_id": 44830,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0284",
-      "title": "Satellite Images Show Houthis Digging Trenches Around Bab al-Mandab - Garowe Online",
+      "event_id": "event-0366",
+      "title": "Google Quietly Owns 8.7% of This Beaten-Down Space Stock—Why I Can’t Stop Buying Planet Labs - AOL.co.uk",
       "merges": [
         {
-          "item_id": 44281,
-          "reason": "title_similarity",
-          "similarity": 0.985
-        }
-      ]
-    },
-    {
-      "event_id": "event-0288",
-      "title": "CNO and MCPON visit Naval Station Great Lakes [Image 6 of 6] - DVIDS",
-      "merges": [
-        {
-          "item_id": 44633,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0296",
-      "title": "Four SKUAST-K students selected for three-month ISRO internship - thekashmirimages.com",
-      "merges": [
-        {
-          "item_id": 44432,
-          "reason": "title_similarity",
-          "similarity": 0.895
-        },
-        {
-          "item_id": 44438,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0303",
-      "title": "Bunge Limited (BG) Stock Forecasts - Yahoo Finance",
-      "merges": [
-        {
-          "item_id": 44115,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0362",
-      "title": "Arabica Coffee Falls as Supply Concerns Ease - TradingView",
-      "merges": [
-        {
-          "item_id": 44339,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0398",
-      "title": "Mexico’s bean production to fall - Country Guide",
-      "merges": [
-        {
-          "item_id": 44553,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0403",
-      "title": "Cedar Rapids veteran to deliver remembrance wreaths to Arlington National Cemetery - KGAN",
-      "merges": [
-        {
-          "item_id": 44621,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0413",
-      "title": "Tuesday's Scores - New Haven Register",
-      "merges": [
-        {
-          "item_id": 44640,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0438",
-      "title": "Artemis: the ATV whisperer - ESA",
-      "merges": [
-        {
-          "item_id": 44229,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0556",
-      "title": "‘We couldn’t see it go away’: 4 Sisters Events expands into Cargill Room - Winona Daily News",
-      "merges": [
-        {
-          "item_id": 44593,
+          "item_id": 44834,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 44592,
+          "item_id": 44829,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0566",
-      "title": "Bone dry: India must act on drought forecasts to protect farmers - Dailyhunt",
+      "event_id": "event-0406",
+      "title": "Planet Awarded Prime 7-Figure Contract by the U.S. Navy - Finviz",
       "merges": [
         {
-          "item_id": 44343,
+          "item_id": 44833,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0612",
-      "title": "Agro-forestry-fisheries exports set to finish 2026 at 75 bln USD - Báo VietNamNet",
+      "event_id": "event-0463",
+      "title": "FAO warns El Niño could affect Vietnam's agriculture in 2027 - SGGP English Edition",
       "merges": [
         {
-          "item_id": 44518,
+          "item_id": 45041,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0621",
-      "title": "学习手记｜粮食稳产增产根本出路在科技 - QQ News",
+      "event_id": "event-0466",
+      "title": "国务院食安办对哈尔滨屠宰销售濒死猪肉事件查处挂牌督办 - 风闻",
       "merges": [
         {
-          "item_id": 44683,
+          "item_id": 44868,
+          "reason": "title_similarity",
+          "similarity": 0.945
+        },
+        {
+          "item_id": 44889,
+          "reason": "title_similarity",
+          "similarity": 0.945
+        }
+      ]
+    },
+    {
+      "event_id": "event-0488",
+      "title": "国务院食安办挂牌督办哈尔滨濒死猪肉事件 - 观察者网",
+      "merges": [
+        {
+          "item_id": 44888,
+          "reason": "title_similarity",
+          "similarity": 0.905
+        }
+      ]
+    },
+    {
+      "event_id": "event-0522",
+      "title": "Vantor and SATIM Partner to Expand Space-based Monitoring at Night and Through Clouds - The Joplin Globe",
+      "merges": [
+        {
+          "item_id": 44856,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0689",
-      "title": "ESA Contracts NeuralAgent to Advance Technologies for Europe's Autonomous AI Infrastructure in Orbit - STT Info",
+      "event_id": "event-0544",
+      "title": "Indian rice export curb fears push prices to near two-year high; Thai rates jump - The Edge Malaysia",
       "merges": [
         {
-          "item_id": 44243,
+          "item_id": 45122,
+          "reason": "title_similarity",
+          "similarity": 0.968
+        }
+      ]
+    },
+    {
+      "event_id": "event-0555",
+      "title": "'Europe has to be part of this game', says ESA's human spaceflight director on the new space race - Euronews.com",
+      "merges": [
+        {
+          "item_id": 44769,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0691",
-      "title": "Muar LNG joins SEA-LNG as it develops Johor bunkering terminal - Manifold Times",
+      "event_id": "event-0627",
+      "title": "Vietnam promotes green, digital transformation for sustainable agriculture - Thông tấn xã Việt Nam (TTXVN)",
       "merges": [
         {
-          "item_id": 44073,
-          "reason": "title_similarity",
-          "similarity": 0.919
-        }
-      ]
-    },
-    {
-      "event_id": "event-0744",
-      "title": "中央气象台：今日湖北、重庆、湖南、安徽等地有大到暴雪，部分地区大暴雪（20～22毫米）；江西、广东等地有中到大雨，广西等有暴雨 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 44126,
+          "item_id": 45073,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0749",
-      "title": "Korean, US defense chiefs stress need to advance alliance amid Seoul's OPCON transition push - The Korea Times",
+      "event_id": "event-0731",
+      "title": "ADM Feb 2027 70.000 call (ADM270219C00070000) interactive stock chart - Yahoo Finance UK",
       "merges": [
         {
-          "item_id": 44103,
+          "item_id": 45248,
           "reason": "title_similarity",
-          "similarity": 0.924
+          "similarity": 0.91
+        }
+      ]
+    },
+    {
+      "event_id": "event-0821",
+      "title": "中央气象台：今日湖北、重庆、湖南、安徽等地有大到暴雪，部分地区大暴雪（20～22毫米）；江西、广东等地有中到大雨，广西等有暴雨 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 45297,
+          "reason": "title_similarity",
+          "similarity": 1.0
         }
       ]
     }
