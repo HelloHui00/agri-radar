@@ -1,11 +1,190 @@
 {
-  "generated_at": "2026-12-18T23:59:05.197471+00:00",
+  "generated_at": "2026-12-19T23:38:17.036760+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0248",
-      "title": "Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site - The Joplin Globe",
+      "event_id": "event-0221",
+      "title": "视频丨今年我国高标准农田建设任务已开工约九成 - 京报网",
+      "merges": [
+        {
+          "item_id": 46498,
+          "reason": "title_similarity",
+          "similarity": 0.927
+        }
+      ]
+    },
+    {
+      "event_id": "event-0238",
+      "title": "哈尔滨市人民政府主要负责人被约谈 - 天津日报",
+      "merges": [
+        {
+          "item_id": 46235,
+          "reason": "title_similarity",
+          "similarity": 0.914
+        }
+      ]
+    },
+    {
+      "event_id": "event-0269",
+      "title": "‘The umami is off the charts’: Skip the pad thai for epic fried rice in the suburbs - Brisbane Times",
+      "merges": [
+        {
+          "item_id": 46385,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0324",
+      "title": "Crewed spaceflight is ‘well within Europe's reach’, says space chief - inkl",
+      "merges": [
+        {
+          "item_id": 46141,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0327",
+      "title": "中央气象台发布低温、大风预警：今晚至明晚，青海、甘肃、湖北、安徽、云南、贵州、湖南、江西、广西、广东、福建等地气温偏低7℃以上 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 46248,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0368",
+      "title": "哈尔滨市濒死病猪非法屠宰销售事件，最新通报 - 新浪财经",
+      "merges": [
+        {
+          "item_id": 46223,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0466",
+      "title": "ESA’s Euclid captures the Milky Way’s crowded heart - ESA",
+      "merges": [
+        {
+          "item_id": 46113,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0481",
+      "title": "中国国务院食安办等四部门约谈哈尔滨政府主要负责人 - 早晨报",
+      "merges": [
+        {
+          "item_id": 46218,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0504",
+      "title": "Failure to launch as astronaut's space dream dashed - Braidwood Times",
+      "merges": [
+        {
+          "item_id": 46153,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 46155,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 46158,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 46154,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 46157,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 46151,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0513",
+      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it - WHEC.com",
+      "merges": [
+        {
+          "item_id": 45896,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0520",
+      "title": "Friday's Scores - News-Times",
+      "merges": [
+        {
+          "item_id": 46465,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0533",
+      "title": "Liberman meets visiting CENTCOM chief Cooper - ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
+      "merges": [
+        {
+          "item_id": 46003,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0582",
+      "title": "ESA and the European Commission uniting on Earth observation for the Philippines - ESA",
+      "merges": [
+        {
+          "item_id": 46137,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0610",
+      "title": "书记市长在忙啥？（2026年12月19日） - 黑龙江日报",
+      "merges": [
+        {
+          "item_id": 45918,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0632",
+      "title": "Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site - 01net",
       "merges": [
         {
           "item_id": 45543,
@@ -15,51 +194,18 @@
       ]
     },
     {
-      "event_id": "event-0249",
-      "title": "Brazilian Real Strength Pushes Coffee Prices Higher - Nasdaq",
+      "event_id": "event-0714",
+      "title": "越南高平与中国广西之间新增货物通道正式启用 - Vietnam+ (VietnamPlus)",
       "merges": [
         {
-          "item_id": 45862,
+          "item_id": 46030,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0282",
-      "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump - ABC News - Breaking News, Latest News and Videos",
-      "merges": [
-        {
-          "item_id": 45789,
-          "reason": "title_similarity",
-          "similarity": 0.953
-        }
-      ]
-    },
-    {
-      "event_id": "event-0335",
-      "title": "Mysterious light caught zooming past sun-watching spacecraft - Jambalaya News Louisiana",
-      "merges": [
-        {
-          "item_id": 45511,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0401",
-      "title": "ESA at ILA 2026 – Day 1 highlights - ESA",
-      "merges": [
-        {
-          "item_id": 45490,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0477",
+      "event_id": "event-0735",
       "title": "WWE star confirms SmackDown absence, claims will be ‘out for a while’ - NewsBreak: Local News & Alerts",
       "merges": [
         {
@@ -70,7 +216,7 @@
       ]
     },
     {
-      "event_id": "event-0513",
+      "event_id": "event-0744",
       "title": "工商银行海南省分行“四融”赋能南繁硅谷 - 中国新闻网",
       "merges": [
         {
@@ -81,7 +227,7 @@
       ]
     },
     {
-      "event_id": "event-0581",
+      "event_id": "event-0758",
       "title": "Jade Cargill Out For Awhile To Recover - eWrestlingNews.com",
       "merges": [
         {
@@ -92,18 +238,18 @@
       ]
     },
     {
-      "event_id": "event-0732",
-      "title": "Domestic strengths drive record agro-forestry-fishery exports - Báo Cần Thơ",
+      "event_id": "event-0764",
+      "title": "一颗珍珠、一粒种子与一张机票：封关一年三亚的“开放注脚”_Россия_新闻 - 华人头条",
       "merges": [
         {
-          "item_id": 45848,
+          "item_id": 46048,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.917
         }
       ]
     },
     {
-      "event_id": "event-0753",
+      "event_id": "event-0799",
       "title": "WWE SmackDown Star Breaks Silence Amid Recent Absence - Wrestlezone",
       "merges": [
         {
@@ -114,24 +260,18 @@
       ]
     },
     {
-      "event_id": "event-0754",
-      "title": "“三农”发展新图景｜沃野“耕”新好“丰”景 - 千龙网",
+      "event_id": "event-0826",
+      "title": "中央气象台：今晚湖北、湖南、青海、甘肃、河北等地有中到大雪；上海、浙江、江苏、江西、广西、广东等有中到大雨，局地暴雨 - ThePaper.cn",
       "merges": [
         {
-          "item_id": 45919,
+          "item_id": 46016,
           "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0825",
-      "title": "中央气象台：今晚至明天湖北、湖南、青海、甘肃、河北等地有中到大雪；上海、浙江、江苏、江西、广西、广东等有中到大雨，局地暴雨 - 凤凰网",
-      "merges": [
+          "similarity": 0.975
+        },
         {
           "item_id": 44679,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.975
         }
       ]
     }
