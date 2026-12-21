@@ -1,10 +1,196 @@
 {
-  "generated_at": "2026-12-19T23:38:17.036760+00:00",
+  "generated_at": "2026-12-21T00:00:34.175424+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0221",
+      "event_id": "event-0245",
+      "title": "Chargers Split Games vs Tigers - Raccoon Valley Radio",
+      "merges": [
+        {
+          "item_id": 46469,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0256",
+      "title": "Warning for Land Buyers in Tamil Nadu: New Registration Rules for Agricultural Land Above 20 Cents - LiveChennai",
+      "merges": [
+        {
+          "item_id": 46322,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0266",
+      "title": "Russia Ukraine Bridge - WV News",
+      "merges": [
+        {
+          "item_id": 46592,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0273",
+      "title": "Ukraine Stages New Attack On Crimea Bridge- Russia - Channels Television",
+      "merges": [
+        {
+          "item_id": 46600,
+          "reason": "title_similarity",
+          "similarity": 0.923
+        },
+        {
+          "item_id": 46597,
+          "reason": "title_similarity",
+          "similarity": 0.923
+        },
+        {
+          "item_id": 46601,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0314",
+      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Tacoma News Tribune",
+      "merges": [
+        {
+          "item_id": 46606,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0354",
+      "title": "917吨病猪肉成谜 中共约谈哈尔滨政府引质疑 - 阿波罗新闻网",
+      "merges": [
+        {
+          "item_id": 46237,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0382",
+      "title": "澳门回归27周年！吉林一号给澳门拍了“太空写真” - 凤凰网",
+      "merges": [
+        {
+          "item_id": 46570,
+          "reason": "title_similarity",
+          "similarity": 0.885
+        }
+      ]
+    },
+    {
+      "event_id": "event-0392",
+      "title": "南非1型口蹄疫纳入今年秋防强制免疫 多家动保上市公司受益 - 新浪网",
+      "merges": [
+        {
+          "item_id": 46230,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0416",
+      "title": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式 - 搜狐网",
+      "merges": [
+        {
+          "item_id": 46845,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0446",
+      "title": "安徽发布低温蓝色预警！预计20-22日全省大部分地区将出现持续低温天气，局部最低气温-10℃ - 搜狐网",
+      "merges": [
+        {
+          "item_id": 46243,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0459",
+      "title": "Universal Credit, Housing Benefit and ESA claimants could get £150 one-off payment - Nottingham Post",
+      "merges": [
+        {
+          "item_id": 46545,
+          "reason": "title_similarity",
+          "similarity": 0.893
+        }
+      ]
+    },
+    {
+      "event_id": "event-0463",
+      "title": "黑龙江：护住黑土耕地 筑牢连丰根基 - 21财经",
+      "merges": [
+        {
+          "item_id": 46436,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0499",
+      "title": "Zumwalt returns to San Diego following 3-year modernization supporting CPS integration [Image 1 of 3] - DVIDS",
+      "merges": [
+        {
+          "item_id": 46814,
+          "reason": "title_similarity",
+          "similarity": 0.896
+        }
+      ]
+    },
+    {
+      "event_id": "event-0503",
+      "title": "吉林一男子订99朵玫瑰花，求婚后申请退款，称其他店只卖90多元，店主：女方嫌贵让退的，但花都冻坏了，已无法退款 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 46577,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0517",
+      "title": "不断推动农业农村现代化迈出坚实步伐——习近平总书记对做好“三农”工作作出的重要指示引发热烈反响 - 广东广播电视台",
+      "merges": [
+        {
+          "item_id": 46828,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0521",
+      "title": "崖州湾实验室生物育种能力提升示范项目加快建设 - 中国新闻网",
+      "merges": [
+        {
+          "item_id": 46846,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0537",
       "title": "视频丨今年我国高标准农田建设任务已开工约九成 - 京报网",
       "merges": [
         {
@@ -15,7 +201,7 @@
       ]
     },
     {
-      "event_id": "event-0238",
+      "event_id": "event-0551",
       "title": "哈尔滨市人民政府主要负责人被约谈 - 天津日报",
       "merges": [
         {
@@ -26,7 +212,7 @@
       ]
     },
     {
-      "event_id": "event-0269",
+      "event_id": "event-0570",
       "title": "‘The umami is off the charts’: Skip the pad thai for epic fried rice in the suburbs - Brisbane Times",
       "merges": [
         {
@@ -37,18 +223,7 @@
       ]
     },
     {
-      "event_id": "event-0324",
-      "title": "Crewed spaceflight is ‘well within Europe's reach’, says space chief - inkl",
-      "merges": [
-        {
-          "item_id": 46141,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0327",
+      "event_id": "event-0606",
       "title": "中央气象台发布低温、大风预警：今晚至明晚，青海、甘肃、湖北、安徽、云南、贵州、湖南、江西、广西、广东、福建等地气温偏低7℃以上 - ThePaper.cn",
       "merges": [
         {
@@ -59,87 +234,7 @@
       ]
     },
     {
-      "event_id": "event-0368",
-      "title": "哈尔滨市濒死病猪非法屠宰销售事件，最新通报 - 新浪财经",
-      "merges": [
-        {
-          "item_id": 46223,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0466",
-      "title": "ESA’s Euclid captures the Milky Way’s crowded heart - ESA",
-      "merges": [
-        {
-          "item_id": 46113,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0481",
-      "title": "中国国务院食安办等四部门约谈哈尔滨政府主要负责人 - 早晨报",
-      "merges": [
-        {
-          "item_id": 46218,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0504",
-      "title": "Failure to launch as astronaut's space dream dashed - Braidwood Times",
-      "merges": [
-        {
-          "item_id": 46153,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 46155,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 46158,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 46154,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 46157,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 46151,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0513",
-      "title": "Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it - WHEC.com",
-      "merges": [
-        {
-          "item_id": 45896,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0520",
+      "event_id": "event-0726",
       "title": "Friday's Scores - News-Times",
       "merges": [
         {
@@ -150,124 +245,9 @@
       ]
     },
     {
-      "event_id": "event-0533",
-      "title": "Liberman meets visiting CENTCOM chief Cooper - ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
-      "merges": [
-        {
-          "item_id": 46003,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0582",
-      "title": "ESA and the European Commission uniting on Earth observation for the Philippines - ESA",
-      "merges": [
-        {
-          "item_id": 46137,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0610",
-      "title": "书记市长在忙啥？（2026年12月19日） - 黑龙江日报",
-      "merges": [
-        {
-          "item_id": 45918,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0632",
-      "title": "Planet Ships Pelican-13, Pelican-14, Tanager-3, and Flock 4K to Launch Site - 01net",
-      "merges": [
-        {
-          "item_id": 45543,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0714",
-      "title": "越南高平与中国广西之间新增货物通道正式启用 - Vietnam+ (VietnamPlus)",
-      "merges": [
-        {
-          "item_id": 46030,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0735",
-      "title": "WWE star confirms SmackDown absence, claims will be ‘out for a while’ - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 45931,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0744",
-      "title": "工商银行海南省分行“四融”赋能南繁硅谷 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 46042,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0758",
-      "title": "Jade Cargill Out For Awhile To Recover - eWrestlingNews.com",
-      "merges": [
-        {
-          "item_id": 45939,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0764",
-      "title": "一颗珍珠、一粒种子与一张机票：封关一年三亚的“开放注脚”_Россия_新闻 - 华人头条",
-      "merges": [
-        {
-          "item_id": 46048,
-          "reason": "title_similarity",
-          "similarity": 0.917
-        }
-      ]
-    },
-    {
-      "event_id": "event-0799",
-      "title": "WWE SmackDown Star Breaks Silence Amid Recent Absence - Wrestlezone",
-      "merges": [
-        {
-          "item_id": 45941,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0826",
+      "event_id": "event-0850",
       "title": "中央气象台：今晚湖北、湖南、青海、甘肃、河北等地有中到大雪；上海、浙江、江苏、江西、广西、广东等有中到大雨，局地暴雨 - ThePaper.cn",
       "merges": [
-        {
-          "item_id": 46016,
-          "reason": "title_similarity",
-          "similarity": 0.975
-        },
         {
           "item_id": 44679,
           "reason": "title_similarity",
