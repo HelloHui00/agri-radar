@@ -1,233 +1,217 @@
 {
-  "generated_at": "2026-12-22T02:28:47.521672+00:00",
+  "generated_at": "2026-12-23T00:52:13.258446+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0235",
-      "title": "Saffron Prices Ease in Iran, 22 Dec 2026: EUR 1159/kg FOB - CMB News",
+      "event_id": "event-0249",
+      "title": "JPL’s Voyager 1 is back on the line after a data glitch - Pasadena Star News",
       "merges": [
         {
-          "item_id": 47041,
+          "item_id": 47441,
           "reason": "title_similarity",
-          "similarity": 0.927
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0246",
+      "event_id": "event-0328",
+      "title": "Adapting agricultural practices to changing climate conditions essential to protecting farmers: TDP MP Putta Mahesh Kumar ahead of Kisan Diwas - Dailyhunt",
+      "merges": [
+        {
+          "item_id": 47721,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0333",
+      "title": "Will Planet Labs' Backlog Exceeding $1B Boost Revenue Visibility? - The Globe and Mail",
+      "merges": [
+        {
+          "item_id": 47492,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0351",
+      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - KRON4",
+      "merges": [
+        {
+          "item_id": 47530,
+          "reason": "title_similarity",
+          "similarity": 0.953
+        }
+      ]
+    },
+    {
+      "event_id": "event-0356",
+      "title": "WWE’s Jade Cargill Issues Formal Legal Notice Over Allegations About Her Marriage - Wrestlezone",
+      "merges": [
+        {
+          "item_id": 47863,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0436",
+      "title": "Herefordshire farm targeted as thieves steal agricultural vehicle - Howl.link",
+      "merges": [
+        {
+          "item_id": 47655,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0613",
+      "title": "12月22日“农产品批发价格200指数”比昨天上升0.45个点 - 中国新闻网",
+      "merges": [
+        {
+          "item_id": 47550,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0630",
+      "title": "新闻·期现·数据 | AI智糖日报（2026年12月21日） - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 47962,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0650",
+      "title": "Mustard Prices Fall in India, 22 Dec 2026: EUR 0.85/kg FCA - CMB News",
+      "merges": [
+        {
+          "item_id": 47620,
+          "reason": "title_similarity",
+          "similarity": 0.946
+        }
+      ]
+    },
+    {
+      "event_id": "event-0660",
+      "title": "Pepper Prices Steady in India, 22 Dec 2026: EUR 6.00/kg FOB - CMB News",
+      "merges": [
+        {
+          "item_id": 47789,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 47614,
+          "reason": "title_similarity",
+          "similarity": 0.895
+        }
+      ]
+    },
+    {
+      "event_id": "event-0663",
+      "title": "海南鲜品香飘狮城 以食为媒深化琼新农业合作 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 47420,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0684",
+      "title": "这联动绝了|国家能源集团|两京十五日|中粮资本|中国邮政 - 手机新浪网",
+      "merges": [
+        {
+          "item_id": 47842,
+          "reason": "title_similarity",
+          "similarity": 0.88
+        },
+        {
+          "item_id": 47836,
+          "reason": "title_similarity",
+          "similarity": 0.88
+        }
+      ]
+    },
+    {
+      "event_id": "event-0736",
+      "title": "我国加快推进灌区现代化建设与改造 - 广东广播电视台",
+      "merges": [
+        {
+          "item_id": 47950,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0754",
       "title": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式_人工智能 - www.anfangnews.com",
       "merges": [
+        {
+          "item_id": 47411,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
         {
           "item_id": 47412,
           "reason": "title_similarity",
           "similarity": 0.947
-        },
-        {
-          "item_id": 46849,
-          "reason": "title_similarity",
-          "similarity": 0.947
-        },
-        {
-          "item_id": 46845,
-          "reason": "title_similarity",
-          "similarity": 0.947
         }
       ]
     },
     {
-      "event_id": "event-0296",
-      "title": "USS Zumwalt Returns to San Diego Following 3-year Modernization Supporting CPS Integration - Seapower Magazine",
+      "event_id": "event-0782",
+      "title": "广西罗城“一池鳗鱼”激活山区乡村振兴新动能 - 东方财富",
       "merges": [
         {
-          "item_id": 46810,
-          "reason": "title_similarity",
-          "similarity": 0.91
-        },
-        {
-          "item_id": 46814,
-          "reason": "title_similarity",
-          "similarity": 0.962
-        }
-      ]
-    },
-    {
-      "event_id": "event-0352",
-      "title": "Rail traffic resumes on Crimea’s Kerch Bridge a day after Ukrainian attack, Russian official says - MyChamplainValley.com",
-      "merges": [
-        {
-          "item_id": 46959,
+          "item_id": 47402,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0357",
-      "title": "Jade Cargill Says She’ll Sue Anyone Who Targets Her Family - 411Mania",
-      "merges": [
-        {
-          "item_id": 47297,
-          "reason": "title_similarity",
-          "similarity": 0.889
-        }
-      ]
-    },
-    {
-      "event_id": "event-0360",
-      "title": "Isha Ambani celebrates the magic of early childhood with reading, arts and crafts on Reliance Foundation ESA Day at Hamleys Wonderland - Cityairnews",
-      "merges": [
-        {
-          "item_id": 46906,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0380",
-      "title": "Planet Labs Fell From $28 to $13 in 6 Months. Why a Navy Win Makes It a Buy Now - AOL.com",
-      "merges": [
-        {
-          "item_id": 46918,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0391",
-      "title": "Asia’s Biostimulant Market Builds Momentum - AgriBusiness Global",
-      "merges": [
-        {
-          "item_id": 47052,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0393",
-      "title": "Jade Cargill Threatens Legal Action Against Fans Who Target Her Family - PWMania",
-      "merges": [
-        {
-          "item_id": 47316,
-          "reason": "title_similarity",
-          "similarity": 0.922
-        },
-        {
-          "item_id": 47314,
-          "reason": "title_similarity",
-          "similarity": 0.884
-        },
-        {
-          "item_id": 47301,
-          "reason": "title_similarity",
-          "similarity": 0.959
-        }
-      ]
-    },
-    {
-      "event_id": "event-0401",
-      "title": "Below-Normal Brazil Rains Support Coffee Prices - TradingView",
-      "merges": [
-        {
-          "item_id": 47057,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0414",
-      "title": "US House approves landslide funding, plans to close Charlotte weather radar gap - Yahoo",
-      "merges": [
-        {
-          "item_id": 47120,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0433",
-      "title": "Jade Cargill sends strong warning over attacks against family - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 47296,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0450",
-      "title": "南方财经全媒体集团 - 南方财经",
-      "merges": [
-        {
-          "item_id": 46776,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0458",
-      "title": "Rice Futures Hit 18-Year High as Global Supplies Tighten - Ag Bull Trading",
-      "merges": [
-        {
-          "item_id": 47202,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0548",
+      "event_id": "event-0795",
       "title": "2026年海南自由贸易港“铸匠赋能”工程工匠邀请赛在三亚开幕- 中国日报网 - China Daily",
       "merges": [
         {
-          "item_id": 46852,
+          "item_id": 47976,
+          "reason": "title_similarity",
+          "similarity": 0.909
+        },
+        {
+          "item_id": 47977,
           "reason": "title_similarity",
           "similarity": 0.909
         }
       ]
     },
     {
-      "event_id": "event-0593",
-      "title": "最低降到4℃以下！柳州发布霜冻蓝色预警信号 - ThePaper.cn",
+      "event_id": "event-0840",
+      "title": "“试验场”变“产业场” 海南探路深海装备加快落地 - QQ News",
       "merges": [
         {
-          "item_id": 47014,
+          "item_id": 47409,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0655",
-      "title": "12月21日“农产品批发价格200指数”比上周五上升1.26个点 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 46990,
-          "reason": "title_similarity",
-          "similarity": 0.984
-        }
-      ]
-    },
-    {
-      "event_id": "event-0690",
-      "title": "从“看天吃饭”到“看屏种田”——河南、湖北、黑龙江乡村一线见闻 - 张家口新闻",
-      "merges": [
-        {
-          "item_id": 46781,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0797",
+      "event_id": "event-0847",
       "title": "崖州湾实验室与华为发布科研枢纽，水稻基因挖掘缩至12小时 - 凤凰网科技",
       "merges": [
         {
@@ -238,38 +222,11 @@
       ]
     },
     {
-      "event_id": "event-0809",
-      "title": "7400多万亩高标准农田建设任务加快推进 - 中国新闻网",
+      "event_id": "event-0849",
+      "title": "7400多万亩高标准农田建设任务加快推进 - 搜狐网",
       "merges": [
-        {
-          "item_id": 47392,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
         {
           "item_id": 47403,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0813",
-      "title": "武汉理工大学海洋科学与技术学院在三亚揭牌 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 46850,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0814",
-      "title": "崖州湾实验室生物育种能力提升示范项目加快建设 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 46846,
           "reason": "title_similarity",
           "similarity": 1.0
         }
