@@ -1,232 +1,156 @@
 {
-  "generated_at": "2026-12-23T00:52:13.258446+00:00",
+  "generated_at": "2026-12-24T00:59:31.058837+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0249",
-      "title": "JPL’s Voyager 1 is back on the line after a data glitch - Pasadena Star News",
+      "event_id": "event-0265",
+      "title": "JPL’s Curiosity Rover breaks record for longest mission on Mars – and a lot of cool selfies - San Gabriel Valley Tribune",
       "merges": [
         {
-          "item_id": 47441,
+          "item_id": 47994,
           "reason": "title_similarity",
           "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0292",
+      "title": "Arizona to host a rapid-response sterile fly facility for fight flesh-eating screwworm - ABC News - Breaking News, Latest News and Videos",
+      "merges": [
+        {
+          "item_id": 48428,
+          "reason": "title_similarity",
+          "similarity": 0.95
+        }
+      ]
+    },
+    {
+      "event_id": "event-0315",
+      "title": "Closing grain prices Wednesday, December 23 - 620 CKRM",
+      "merges": [
+        {
+          "item_id": 48540,
+          "reason": "title_similarity",
+          "similarity": 0.929
         }
       ]
     },
     {
       "event_id": "event-0328",
-      "title": "Adapting agricultural practices to changing climate conditions essential to protecting farmers: TDP MP Putta Mahesh Kumar ahead of Kisan Diwas - Dailyhunt",
+      "title": "NASA’s Curiosity Mars rover that sang ‘Happy Birthday’ to itself makes space exploration history - AOL.co.uk",
       "merges": [
         {
-          "item_id": 47721,
+          "item_id": 47996,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0333",
-      "title": "Will Planet Labs' Backlog Exceeding $1B Boost Revenue Visibility? - The Globe and Mail",
+      "event_id": "event-0363",
+      "title": "USDA taps Arizona for new screwworm sterile fly facility - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 47492,
+          "item_id": 48435,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0351",
-      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - KRON4",
+      "event_id": "event-0399",
+      "title": "NASA Restores Voyager 1 Science Data Transmission - BeritaJejaring.co.id",
       "merges": [
         {
-          "item_id": 47530,
-          "reason": "title_similarity",
-          "similarity": 0.953
-        }
-      ]
-    },
-    {
-      "event_id": "event-0356",
-      "title": "WWE’s Jade Cargill Issues Formal Legal Notice Over Allegations About Her Marriage - Wrestlezone",
-      "merges": [
-        {
-          "item_id": 47863,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0436",
-      "title": "Herefordshire farm targeted as thieves steal agricultural vehicle - Howl.link",
-      "merges": [
-        {
-          "item_id": 47655,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0613",
-      "title": "12月22日“农产品批发价格200指数”比昨天上升0.45个点 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 47550,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0630",
-      "title": "新闻·期现·数据 | AI智糖日报（2026年12月21日） - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 47962,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0650",
-      "title": "Mustard Prices Fall in India, 22 Dec 2026: EUR 0.85/kg FCA - CMB News",
-      "merges": [
-        {
-          "item_id": 47620,
-          "reason": "title_similarity",
-          "similarity": 0.946
-        }
-      ]
-    },
-    {
-      "event_id": "event-0660",
-      "title": "Pepper Prices Steady in India, 22 Dec 2026: EUR 6.00/kg FOB - CMB News",
-      "merges": [
-        {
-          "item_id": 47789,
+          "item_id": 48022,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 47614,
-          "reason": "title_similarity",
-          "similarity": 0.895
-        }
-      ]
-    },
-    {
-      "event_id": "event-0663",
-      "title": "海南鲜品香飘狮城 以食为媒深化琼新农业合作 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 47420,
+          "item_id": 48014,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0684",
-      "title": "这联动绝了|国家能源集团|两京十五日|中粮资本|中国邮政 - 手机新浪网",
+      "event_id": "event-0411",
+      "title": "1 BNB to ADM - Binance Coin to All Dogs Matter Live Exchange Rate - Bleap",
       "merges": [
         {
-          "item_id": 47842,
-          "reason": "title_similarity",
-          "similarity": 0.88
-        },
-        {
-          "item_id": 47836,
-          "reason": "title_similarity",
-          "similarity": 0.88
-        }
-      ]
-    },
-    {
-      "event_id": "event-0736",
-      "title": "我国加快推进灌区现代化建设与改造 - 广东广播电视台",
-      "merges": [
-        {
-          "item_id": 47950,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0754",
-      "title": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式_人工智能 - www.anfangnews.com",
-      "merges": [
-        {
-          "item_id": 47411,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 47412,
-          "reason": "title_similarity",
-          "similarity": 0.947
-        }
-      ]
-    },
-    {
-      "event_id": "event-0782",
-      "title": "广西罗城“一池鳗鱼”激活山区乡村振兴新动能 - 东方财富",
-      "merges": [
-        {
-          "item_id": 47402,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0795",
-      "title": "2026年海南自由贸易港“铸匠赋能”工程工匠邀请赛在三亚开幕- 中国日报网 - China Daily",
-      "merges": [
-        {
-          "item_id": 47976,
-          "reason": "title_similarity",
-          "similarity": 0.909
-        },
-        {
-          "item_id": 47977,
+          "item_id": 48507,
           "reason": "title_similarity",
           "similarity": 0.909
         }
       ]
     },
     {
-      "event_id": "event-0840",
-      "title": "“试验场”变“产业场” 海南探路深海装备加快落地 - QQ News",
+      "event_id": "event-0431",
+      "title": "崖州湾国家实验室广州粮油作物创新平台揭牌 - 中国新闻网",
       "merges": [
         {
-          "item_id": 47409,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0847",
-      "title": "崖州湾实验室与华为发布科研枢纽，水稻基因挖掘缩至12小时 - 凤凰网科技",
-      "merges": [
-        {
-          "item_id": 47410,
+          "item_id": 48545,
           "reason": "title_similarity",
           "similarity": 0.889
         }
       ]
     },
     {
-      "event_id": "event-0849",
-      "title": "7400多万亩高标准农田建设任务加快推进 - 搜狐网",
+      "event_id": "event-0437",
+      "title": "3 Beaten-Down Stocks for 2027 With an Earnings Turnaround to Watch - Zacks Investment Research",
       "merges": [
         {
-          "item_id": 47403,
+          "item_id": 48093,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0449",
+      "title": "Indonesia may need rice imports in 2027 as drought hits production - Newswav",
+      "merges": [
+        {
+          "item_id": 48392,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 48378,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0527",
+      "title": "中央决定，粟健履新职 - 搜狐网",
+      "merges": [
+        {
+          "item_id": 48444,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0544",
+      "title": "粟健任中粮集团有限公司董事、总经理、党组副书记 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 48441,
+          "reason": "title_similarity",
+          "similarity": 0.905
+        }
+      ]
+    },
+    {
+      "event_id": "event-0845",
+      "title": "2026年海南自由贸易港“铸匠赋能”工程工匠邀请赛在三亚开幕 - http://www.jingjiribao.cn/",
+      "merges": [
+        {
+          "item_id": 47977,
           "reason": "title_similarity",
           "similarity": 1.0
         }
