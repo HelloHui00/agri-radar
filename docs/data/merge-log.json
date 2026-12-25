@@ -1,32 +1,169 @@
 {
-  "generated_at": "2026-12-24T00:59:31.058837+00:00",
+  "generated_at": "2026-12-25T00:57:15.619872+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0265",
-      "title": "JPL’s Curiosity Rover breaks record for longest mission on Mars – and a lot of cool selfies - San Gabriel Valley Tribune",
+      "event_id": "event-0295",
+      "title": "NAPALM DEATH's SHANE EMBURY Featured In European Space Agency Documentary \"Last Orders: A Farewell To Cluster\"; Video - BraveWords",
       "merges": [
         {
-          "item_id": 47994,
+          "item_id": 48717,
+          "reason": "title_similarity",
+          "similarity": 0.93
+        }
+      ]
+    },
+    {
+      "event_id": "event-0344",
+      "title": "Curiosity rover breaks Opportunity's record for longest Mars surface mission - news.lavx.hu",
+      "merges": [
+        {
+          "item_id": 48649,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0345",
+      "title": "Coffee Prices Supported by Brazil Weather Concerns - TradingView",
+      "merges": [
+        {
+          "item_id": 48821,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0292",
-      "title": "Arizona to host a rapid-response sterile fly facility for fight flesh-eating screwworm - ABC News - Breaking News, Latest News and Videos",
+      "event_id": "event-0366",
+      "title": "寒潮冷空气影响 内地8省份局地降温料逾14℃ - TDM",
       "merges": [
         {
-          "item_id": 48428,
+          "item_id": 48788,
           "reason": "title_similarity",
-          "similarity": 0.95
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0315",
+      "event_id": "event-0376",
+      "title": "中非热带农业实用技术交流会在海南举办 - 搜狐网",
+      "merges": [
+        {
+          "item_id": 48576,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0475",
+      "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday - Investify",
+      "merges": [
+        {
+          "item_id": 48969,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0482",
+      "title": "空天院漠河副极地环境综合观测研究站正式投入运行 - 光明网",
+      "merges": [
+        {
+          "item_id": 48632,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 48631,
+          "reason": "title_similarity",
+          "similarity": 0.955
+        }
+      ]
+    },
+    {
+      "event_id": "event-0510",
+      "title": "农业农村部和中国气象局联合发布农业低温寒冻害风险预警 - 京报网",
+      "merges": [
+        {
+          "item_id": 48793,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0546",
+      "title": "20261224国内制糖集团报价 - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 48564,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0569",
+      "title": "NASA’s MoonFall Mission to Deploy Three Robotic Drones for Moon Exploration - FlipItMoney",
+      "merges": [
+        {
+          "item_id": 48666,
+          "reason": "title_similarity",
+          "similarity": 0.884
+        }
+      ]
+    },
+    {
+      "event_id": "event-0588",
+      "title": "全国首创！海南再添国家级政策加码→ - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 49157,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0611",
+      "title": "周进军任中国电子科技集团有限公司董事、总经理、党组副书记 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 49034,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0703",
+      "title": "农垦优鲜供应链5%股权挂牌转让 底价67.502324万元 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 49040,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0733",
+      "title": "20261223食糖进口成本估算 - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 48569,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0763",
       "title": "Closing grain prices Wednesday, December 23 - 620 CKRM",
       "merges": [
         {
@@ -37,122 +174,18 @@
       ]
     },
     {
-      "event_id": "event-0328",
-      "title": "NASA’s Curiosity Mars rover that sang ‘Happy Birthday’ to itself makes space exploration history - AOL.co.uk",
-      "merges": [
-        {
-          "item_id": 47996,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0363",
-      "title": "USDA taps Arizona for new screwworm sterile fly facility - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 48435,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0399",
-      "title": "NASA Restores Voyager 1 Science Data Transmission - BeritaJejaring.co.id",
-      "merges": [
-        {
-          "item_id": 48022,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 48014,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0411",
-      "title": "1 BNB to ADM - Binance Coin to All Dogs Matter Live Exchange Rate - Bleap",
-      "merges": [
-        {
-          "item_id": 48507,
-          "reason": "title_similarity",
-          "similarity": 0.909
-        }
-      ]
-    },
-    {
-      "event_id": "event-0431",
+      "event_id": "event-0779",
       "title": "崖州湾国家实验室广州粮油作物创新平台揭牌 - 中国新闻网",
       "merges": [
+        {
+          "item_id": 49136,
+          "reason": "title_similarity",
+          "similarity": 0.889
+        },
         {
           "item_id": 48545,
           "reason": "title_similarity",
           "similarity": 0.889
-        }
-      ]
-    },
-    {
-      "event_id": "event-0437",
-      "title": "3 Beaten-Down Stocks for 2027 With an Earnings Turnaround to Watch - Zacks Investment Research",
-      "merges": [
-        {
-          "item_id": 48093,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0449",
-      "title": "Indonesia may need rice imports in 2027 as drought hits production - Newswav",
-      "merges": [
-        {
-          "item_id": 48392,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 48378,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0527",
-      "title": "中央决定，粟健履新职 - 搜狐网",
-      "merges": [
-        {
-          "item_id": 48444,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0544",
-      "title": "粟健任中粮集团有限公司董事、总经理、党组副书记 - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 48441,
-          "reason": "title_similarity",
-          "similarity": 0.905
-        }
-      ]
-    },
-    {
-      "event_id": "event-0845",
-      "title": "2026年海南自由贸易港“铸匠赋能”工程工匠邀请赛在三亚开幕 - http://www.jingjiribao.cn/",
-      "merges": [
-        {
-          "item_id": 47977,
-          "reason": "title_similarity",
-          "similarity": 1.0
         }
       ]
     }
