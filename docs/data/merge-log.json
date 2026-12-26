@@ -1,67 +1,154 @@
 {
-  "generated_at": "2026-12-25T00:57:15.619872+00:00",
+  "generated_at": "2026-12-26T00:44:06.876076+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0295",
-      "title": "NAPALM DEATH's SHANE EMBURY Featured In European Space Agency Documentary \"Last Orders: A Farewell To Cluster\"; Video - BraveWords",
+      "event_id": "event-0251",
+      "title": "GX94 Precision Weather Forecast – Evening December 25, 2026 - GX94 Radio",
       "merges": [
         {
-          "item_id": 48717,
+          "item_id": 49318,
           "reason": "title_similarity",
-          "similarity": 0.93
+          "similarity": 0.912
         }
       ]
     },
     {
-      "event_id": "event-0344",
-      "title": "Curiosity rover breaks Opportunity's record for longest Mars surface mission - news.lavx.hu",
+      "event_id": "event-0289",
+      "title": "New Update On Jade Cargill’s Absence Since Survivor Series: WarGames Emerges - AOL.co.uk",
       "merges": [
         {
-          "item_id": 48649,
+          "item_id": 49486,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0301",
+      "title": "Jade Cargill Reportedly Out Of Action Due To An Injury - Wrestling News Co",
+      "merges": [
+        {
+          "item_id": 49509,
+          "reason": "title_similarity",
+          "similarity": 0.883
+        }
+      ]
+    },
+    {
+      "event_id": "event-0377",
+      "title": "Update on Jade Cargill’s WWE absence | Exclusive - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 49484,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0389",
+      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 49517,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0424",
+      "title": "多部门联合印发行动计划：到2030年实现县城黑臭水体基本消除 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 49267,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0442",
+      "title": "广西加快构建“北上广研发+广西集成+东盟应用”科创新路径 - 新浪网",
+      "merges": [
+        {
+          "item_id": 49146,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0458",
+      "title": "20261225国内制糖集团报价 - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 49149,
           "reason": "title_similarity",
           "similarity": 0.938
         }
       ]
     },
     {
-      "event_id": "event-0345",
-      "title": "Coffee Prices Supported by Brazil Weather Concerns - TradingView",
+      "event_id": "event-0463",
+      "title": "崖州湾国家实验室广州粮油作物创新平台在广州揭牌成立 - 搜狐网",
       "merges": [
         {
-          "item_id": 48821,
+          "item_id": 49136,
+          "reason": "title_similarity",
+          "similarity": 0.92
+        }
+      ]
+    },
+    {
+      "event_id": "event-0493",
+      "title": "农业农村部有奖征集线索 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 49258,
+          "reason": "title_similarity",
+          "similarity": 0.952
+        }
+      ]
+    },
+    {
+      "event_id": "event-0533",
+      "title": "Chilli Prices Ease in India, 25 Dec 2026: EUR 2.27/kg FOB - CMB News",
+      "merges": [
+        {
+          "item_id": 49369,
+          "reason": "title_similarity",
+          "similarity": 0.893
+        }
+      ]
+    },
+    {
+      "event_id": "event-0540",
+      "title": "广西平桂：甜蜜产业跑出新速度 - 华人头条",
+      "merges": [
+        {
+          "item_id": 49556,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49143,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0366",
-      "title": "寒潮冷空气影响 内地8省份局地降温料逾14℃ - TDM",
+      "event_id": "event-0562",
+      "title": "Asia Rice: Indian rice export prices steady, trading slows ahead of holiday - The Economic Times",
       "merges": [
         {
-          "item_id": 48788,
+          "item_id": 48974,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0376",
-      "title": "中非热带农业实用技术交流会在海南举办 - 搜狐网",
-      "merges": [
-        {
-          "item_id": 48576,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0475",
-      "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday - Investify",
-      "merges": [
+        },
         {
           "item_id": 48969,
           "reason": "title_similarity",
@@ -70,67 +157,51 @@
       ]
     },
     {
-      "event_id": "event-0482",
-      "title": "空天院漠河副极地环境综合观测研究站正式投入运行 - 光明网",
+      "event_id": "event-0622",
+      "title": "These 3 Agriculture Stocks Turn America’s Food Supply Chain Into Passive Income - The Globe and Mail",
       "merges": [
         {
-          "item_id": 48632,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 48631,
-          "reason": "title_similarity",
-          "similarity": 0.955
-        }
-      ]
-    },
-    {
-      "event_id": "event-0510",
-      "title": "农业农村部和中国气象局联合发布农业低温寒冻害风险预警 - 京报网",
-      "merges": [
-        {
-          "item_id": 48793,
+          "item_id": 49103,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0546",
-      "title": "20261224国内制糖集团报价 - 泛糖科技",
+      "event_id": "event-0625",
+      "title": "$6,600 in Annual Passive Income From 4 Stocks Yielding Over 3% That Have Raised Dividends for at Least 20 Straight Years - The Globe and Mail",
       "merges": [
         {
-          "item_id": 48564,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0569",
-      "title": "NASA’s MoonFall Mission to Deploy Three Robotic Drones for Moon Exploration - FlipItMoney",
-      "merges": [
-        {
-          "item_id": 48666,
-          "reason": "title_similarity",
-          "similarity": 0.884
-        }
-      ]
-    },
-    {
-      "event_id": "event-0588",
-      "title": "全国首创！海南再添国家级政策加码→ - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 49157,
+          "item_id": 49099,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0611",
+      "event_id": "event-0630",
+      "title": "青浦发布大风蓝色预警！出行请注意 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 49301,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0741",
+      "title": "海南4家单位入选全国标准实施监测点 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 49570,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0764",
       "title": "周进军任中国电子科技集团有限公司董事、总经理、党组副书记 - ThePaper.cn",
       "merges": [
         {
@@ -141,51 +212,13 @@
       ]
     },
     {
-      "event_id": "event-0703",
+      "event_id": "event-0799",
       "title": "农垦优鲜供应链5%股权挂牌转让 底价67.502324万元 - 凤凰网",
       "merges": [
         {
           "item_id": 49040,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0733",
-      "title": "20261223食糖进口成本估算 - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 48569,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0763",
-      "title": "Closing grain prices Wednesday, December 23 - 620 CKRM",
-      "merges": [
-        {
-          "item_id": 48540,
-          "reason": "title_similarity",
-          "similarity": 0.929
-        }
-      ]
-    },
-    {
-      "event_id": "event-0779",
-      "title": "崖州湾国家实验室广州粮油作物创新平台揭牌 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 49136,
-          "reason": "title_similarity",
-          "similarity": 0.889
-        },
-        {
-          "item_id": 48545,
-          "reason": "title_similarity",
-          "similarity": 0.889
         }
       ]
     }
