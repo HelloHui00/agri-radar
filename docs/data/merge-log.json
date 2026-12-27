@@ -1,21 +1,188 @@
 {
-  "generated_at": "2026-12-26T00:44:06.876076+00:00",
+  "generated_at": "2026-12-27T00:13:02.033029+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0251",
-      "title": "GX94 Precision Weather Forecast – Evening December 25, 2026 - GX94 Radio",
+      "event_id": "event-0253",
+      "title": "GX94 Precision Weather Forecast – Evening December 26, 2026 - GX94 Radio",
       "merges": [
+        {
+          "item_id": 49314,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
         {
           "item_id": 49318,
           "reason": "title_similarity",
-          "similarity": 0.912
+          "similarity": 0.895
         }
       ]
     },
     {
-      "event_id": "event-0289",
+      "event_id": "event-0264",
+      "title": "Indian rice export prices steady, trading slows ahead of holiday - Business Recorder",
+      "merges": [
+        {
+          "item_id": 49411,
+          "reason": "title_similarity",
+          "similarity": 0.926
+        }
+      ]
+    },
+    {
+      "event_id": "event-0312",
+      "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - 搜狐网",
+      "merges": [
+        {
+          "item_id": 49893,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0332",
+      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 49829,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49832,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49830,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49836,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49837,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49831,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49842,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49841,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49851,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49838,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49839,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49840,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49843,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49514,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49517,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0357",
+      "title": "Real reason behind Jade Cargill's WWE absence - Wrestling World",
+      "merges": [
+        {
+          "item_id": 49820,
+          "reason": "title_similarity",
+          "similarity": 0.909
+        }
+      ]
+    },
+    {
+      "event_id": "event-0366",
+      "title": "Kazakhstan, China take drone cooperation to new heights - Qazinform",
+      "merges": [
+        {
+          "item_id": 49738,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0371",
+      "title": "Cape Cod's cranberry bogs are getting a boost. See which farms won grants - Yahoo",
+      "merges": [
+        {
+          "item_id": 49732,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0484",
+      "title": "Backstage Update on Jade Cargill’s WWE Absence - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 49817,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49811,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49493,
+          "reason": "title_similarity",
+          "similarity": 0.893
+        },
+        {
+          "item_id": 49504,
+          "reason": "title_similarity",
+          "similarity": 0.893
+        }
+      ]
+    },
+    {
+      "event_id": "event-0574",
       "title": "New Update On Jade Cargill’s Absence Since Survivor Series: WarGames Emerges - AOL.co.uk",
       "merges": [
         {
@@ -26,7 +193,7 @@
       ]
     },
     {
-      "event_id": "event-0301",
+      "event_id": "event-0584",
       "title": "Jade Cargill Reportedly Out Of Action Due To An Injury - Wrestling News Co",
       "merges": [
         {
@@ -37,7 +204,18 @@
       ]
     },
     {
-      "event_id": "event-0377",
+      "event_id": "event-0609",
+      "title": "（乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子 - 中国新闻网",
+      "merges": [
+        {
+          "item_id": 49551,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0639",
       "title": "Update on Jade Cargill’s WWE absence | Exclusive - NewsBreak: Local News & Alerts",
       "merges": [
         {
@@ -48,73 +226,18 @@
       ]
     },
     {
-      "event_id": "event-0389",
-      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 49517,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0424",
-      "title": "多部门联合印发行动计划：到2030年实现县城黑臭水体基本消除 - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 49267,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0442",
-      "title": "广西加快构建“北上广研发+广西集成+东盟应用”科创新路径 - 新浪网",
-      "merges": [
-        {
-          "item_id": 49146,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0458",
-      "title": "20261225国内制糖集团报价 - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 49149,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0463",
+      "event_id": "event-0689",
       "title": "崖州湾国家实验室广州粮油作物创新平台在广州揭牌成立 - 搜狐网",
       "merges": [
         {
-          "item_id": 49136,
+          "item_id": 49881,
           "reason": "title_similarity",
-          "similarity": 0.92
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0493",
-      "title": "农业农村部有奖征集线索 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 49258,
-          "reason": "title_similarity",
-          "similarity": 0.952
-        }
-      ]
-    },
-    {
-      "event_id": "event-0533",
+      "event_id": "event-0737",
       "title": "Chilli Prices Ease in India, 25 Dec 2026: EUR 2.27/kg FOB - CMB News",
       "merges": [
         {
@@ -125,7 +248,7 @@
       ]
     },
     {
-      "event_id": "event-0540",
+      "event_id": "event-0743",
       "title": "广西平桂：甜蜜产业跑出新速度 - 华人头条",
       "merges": [
         {
@@ -141,45 +264,7 @@
       ]
     },
     {
-      "event_id": "event-0562",
-      "title": "Asia Rice: Indian rice export prices steady, trading slows ahead of holiday - The Economic Times",
-      "merges": [
-        {
-          "item_id": 48974,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 48969,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0622",
-      "title": "These 3 Agriculture Stocks Turn America’s Food Supply Chain Into Passive Income - The Globe and Mail",
-      "merges": [
-        {
-          "item_id": 49103,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0625",
-      "title": "$6,600 in Annual Passive Income From 4 Stocks Yielding Over 3% That Have Raised Dividends for at Least 20 Straight Years - The Globe and Mail",
-      "merges": [
-        {
-          "item_id": 49099,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0630",
+      "event_id": "event-0812",
       "title": "青浦发布大风蓝色预警！出行请注意 - 凤凰网",
       "merges": [
         {
@@ -190,33 +275,11 @@
       ]
     },
     {
-      "event_id": "event-0741",
+      "event_id": "event-0830",
       "title": "海南4家单位入选全国标准实施监测点 - 凤凰网",
       "merges": [
         {
           "item_id": 49570,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0764",
-      "title": "周进军任中国电子科技集团有限公司董事、总经理、党组副书记 - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 49034,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0799",
-      "title": "农垦优鲜供应链5%股权挂牌转让 底价67.502324万元 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 49040,
           "reason": "title_similarity",
           "similarity": 1.0
         }
