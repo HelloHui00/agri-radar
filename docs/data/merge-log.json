@@ -1,50 +1,99 @@
 {
-  "generated_at": "2026-12-27T00:13:02.033029+00:00",
+  "generated_at": "2026-12-28T00:23:46.878688+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0253",
-      "title": "GX94 Precision Weather Forecast – Evening December 26, 2026 - GX94 Radio",
+      "event_id": "event-0264",
+      "title": "GX94 Precision Weather Forecast – Evening December 27, 2026 - GX94 Radio",
       "merges": [
         {
-          "item_id": 49314,
+          "item_id": 49693,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0278",
+      "title": "Avient or Archer-Daniels-Midland: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine - TIKR.com",
+      "merges": [
+        {
+          "item_id": 49857,
+          "reason": "title_similarity",
+          "similarity": 0.896
+        }
+      ]
+    },
+    {
+      "event_id": "event-0319",
+      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 50198,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 49318,
-          "reason": "title_similarity",
-          "similarity": 0.895
-        }
-      ]
-    },
-    {
-      "event_id": "event-0264",
-      "title": "Indian rice export prices steady, trading slows ahead of holiday - Business Recorder",
-      "merges": [
-        {
-          "item_id": 49411,
-          "reason": "title_similarity",
-          "similarity": 0.926
-        }
-      ]
-    },
-    {
-      "event_id": "event-0312",
-      "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - 搜狐网",
-      "merges": [
-        {
-          "item_id": 49893,
+          "item_id": 50201,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0332",
-      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
-      "merges": [
+        },
+        {
+          "item_id": 50200,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50202,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50207,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50205,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50204,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50203,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50199,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50208,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50212,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50210,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 49826,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
         {
           "item_id": 49829,
           "reason": "title_similarity",
@@ -109,21 +158,175 @@
           "item_id": 49843,
           "reason": "title_similarity",
           "similarity": 1.0
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "event-0359",
+      "title": "Chargers Boys Basketball Season so Far - Raccoon Valley Radio",
+      "merges": [
         {
-          "item_id": 49514,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49517,
+          "item_id": 49867,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0357",
+      "event_id": "event-0366",
+      "title": "Ukraine Expands Covert Operations Against Russia Worldwide - Demokratis.co.id",
+      "merges": [
+        {
+          "item_id": 49979,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0385",
+      "title": "我国黑土地质量有效提升 - 央视网",
+      "merges": [
+        {
+          "item_id": 50003,
+          "reason": "title_similarity",
+          "similarity": 0.88
+        }
+      ]
+    },
+    {
+      "event_id": "event-0398",
+      "title": "El Nino Threatens Potato Production and Raises Food Prices - bsinews.id",
+      "merges": [
+        {
+          "item_id": 50051,
+          "reason": "title_similarity",
+          "similarity": 0.983
+        },
+        {
+          "item_id": 50060,
+          "reason": "title_similarity",
+          "similarity": 0.983
+        }
+      ]
+    },
+    {
+      "event_id": "event-0434",
+      "title": "海南“筑梦想环岛专列”再启程500余名一线职工开启环岛思政研学之旅- 中国日报网 - China Daily",
+      "merges": [
+        {
+          "item_id": 50277,
+          "reason": "title_similarity",
+          "similarity": 0.904
+        }
+      ]
+    },
+    {
+      "event_id": "event-0450",
+      "title": "India AI Impact Summit 2026 Showcases Youth-Led AI Innovation for Public Good - Press Information Bureau",
+      "merges": [
+        {
+          "item_id": 49737,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0460",
+      "title": "Dumpster fire next to building at ADM Milling, Camp Hill PA - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 50247,
+          "reason": "title_similarity",
+          "similarity": 0.908
+        }
+      ]
+    },
+    {
+      "event_id": "event-0470",
+      "title": "谁在给农民“科普”假农药？斩断网售假劣农药黑链条 - www.jcrb.com",
+      "merges": [
+        {
+          "item_id": 49668,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0533",
+      "title": "Chesnee vs R-S Central Boys Basketball - Jan 14, 2027 - Sports Illustrated",
+      "merges": [
+        {
+          "item_id": 49908,
+          "reason": "title_similarity",
+          "similarity": 0.931
+        }
+      ]
+    },
+    {
+      "event_id": "event-0578",
+      "title": "中国经济样本观察·企业样本篇丨25年坚守一颗农“芯”——安徽新世纪农业坚守乡村育种记 - 新华网",
+      "merges": [
+        {
+          "item_id": 49663,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0581",
+      "title": "江西省宜春市高安市发布霜冻蓝色预警信号 - QQ News",
+      "merges": [
+        {
+          "item_id": 50022,
+          "reason": "title_similarity",
+          "similarity": 0.914
+        },
+        {
+          "item_id": 50019,
+          "reason": "title_similarity",
+          "similarity": 0.895
+        }
+      ]
+    },
+    {
+      "event_id": "event-0582",
+      "title": "江西省赣州市龙南市发布霜冻蓝色预警信号 - News.QQ.com",
+      "merges": [
+        {
+          "item_id": 50025,
+          "reason": "title_similarity",
+          "similarity": 0.895
+        }
+      ]
+    },
+    {
+      "event_id": "event-0594",
+      "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
+      "merges": [
+        {
+          "item_id": 50260,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0638",
+      "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - 搜狐网",
+      "merges": [
+        {
+          "item_id": 49893,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0665",
       "title": "Real reason behind Jade Cargill's WWE absence - Wrestling World",
       "merges": [
         {
@@ -134,7 +337,7 @@
       ]
     },
     {
-      "event_id": "event-0366",
+      "event_id": "event-0672",
       "title": "Kazakhstan, China take drone cooperation to new heights - Qazinform",
       "merges": [
         {
@@ -145,7 +348,7 @@
       ]
     },
     {
-      "event_id": "event-0371",
+      "event_id": "event-0677",
       "title": "Cape Cod's cranberry bogs are getting a boost. See which farms won grants - Yahoo",
       "merges": [
         {
@@ -156,7 +359,18 @@
       ]
     },
     {
-      "event_id": "event-0484",
+      "event_id": "event-0691",
+      "title": "“海南鲜品”上海线下选品中心正式启用 - 新华网",
+      "merges": [
+        {
+          "item_id": 50281,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0757",
       "title": "Backstage Update on Jade Cargill’s WWE Absence - NewsBreak: Local News & Alerts",
       "merges": [
         {
@@ -168,118 +382,15 @@
           "item_id": 49811,
           "reason": "title_similarity",
           "similarity": 1.0
-        },
-        {
-          "item_id": 49493,
-          "reason": "title_similarity",
-          "similarity": 0.893
-        },
-        {
-          "item_id": 49504,
-          "reason": "title_similarity",
-          "similarity": 0.893
         }
       ]
     },
     {
-      "event_id": "event-0574",
-      "title": "New Update On Jade Cargill’s Absence Since Survivor Series: WarGames Emerges - AOL.co.uk",
-      "merges": [
-        {
-          "item_id": 49486,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0584",
-      "title": "Jade Cargill Reportedly Out Of Action Due To An Injury - Wrestling News Co",
-      "merges": [
-        {
-          "item_id": 49509,
-          "reason": "title_similarity",
-          "similarity": 0.883
-        }
-      ]
-    },
-    {
-      "event_id": "event-0609",
-      "title": "（乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 49551,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0639",
-      "title": "Update on Jade Cargill’s WWE absence | Exclusive - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 49484,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0689",
-      "title": "崖州湾国家实验室广州粮油作物创新平台在广州揭牌成立 - 搜狐网",
-      "merges": [
-        {
-          "item_id": 49881,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0737",
-      "title": "Chilli Prices Ease in India, 25 Dec 2026: EUR 2.27/kg FOB - CMB News",
-      "merges": [
-        {
-          "item_id": 49369,
-          "reason": "title_similarity",
-          "similarity": 0.893
-        }
-      ]
-    },
-    {
-      "event_id": "event-0743",
+      "event_id": "event-0820",
       "title": "广西平桂：甜蜜产业跑出新速度 - 华人头条",
       "merges": [
         {
-          "item_id": 49556,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
           "item_id": 49143,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0812",
-      "title": "青浦发布大风蓝色预警！出行请注意 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 49301,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0830",
-      "title": "海南4家单位入选全国标准实施监测点 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 49570,
           "reason": "title_similarity",
           "similarity": 1.0
         }
