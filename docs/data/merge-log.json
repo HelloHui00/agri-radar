@@ -1,322 +1,292 @@
 {
-  "generated_at": "2026-12-28T00:23:46.878688+00:00",
+  "generated_at": "2026-12-29T03:18:50.769471+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0264",
-      "title": "GX94 Precision Weather Forecast – Evening December 27, 2026 - GX94 Radio",
+      "event_id": "event-0287",
+      "title": "Cuba US - The Batesville Daily Guard",
       "merges": [
         {
-          "item_id": 49693,
+          "item_id": 50424,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50431,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50430,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50425,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0278",
-      "title": "Avient or Archer-Daniels-Midland: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine - TIKR.com",
+      "event_id": "event-0312",
+      "title": "Satellite photos show destruction wrought by U.S. strikes on the Port of Havana - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 49857,
+          "item_id": 50418,
           "reason": "title_similarity",
-          "similarity": 0.896
+          "similarity": 0.887
         }
       ]
     },
     {
-      "event_id": "event-0319",
+      "event_id": "event-0343",
+      "title": "Planet Labs CEO Marshall Spencer Exercises Options, Gifts 250,000 Shares - kalkine.com",
+      "merges": [
+        {
+          "item_id": 50429,
+          "reason": "title_similarity",
+          "similarity": 0.901
+        }
+      ]
+    },
+    {
+      "event_id": "event-0358",
+      "title": "Brazil Soybean Stress Builds as El Niño Peaks, Snodgrass Says - American Ag Network",
+      "merges": [
+        {
+          "item_id": 50514,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0408",
+      "title": "ADM Jammu reviews arrangements for Parkash Purab of Shri Guru Gobind Singh Ji Maharaj - Statetimes",
+      "merges": [
+        {
+          "item_id": 50856,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0420",
       "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 50198,
+          "item_id": 50782,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 50201,
+          "item_id": 50779,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 50200,
+          "item_id": 50789,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 50202,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50207,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50205,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50204,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50203,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50199,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50208,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50212,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50210,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49826,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49829,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49832,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49830,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49836,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49837,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49831,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49842,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49841,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49851,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49838,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49839,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49840,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49843,
+          "item_id": 50794,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0359",
-      "title": "Chargers Boys Basketball Season so Far - Raccoon Valley Radio",
+      "event_id": "event-0457",
+      "title": "Trump to let AI chip export bill become law without his signature - Cryptopolitan",
       "merges": [
         {
-          "item_id": 49867,
+          "item_id": 50558,
+          "reason": "title_similarity",
+          "similarity": 0.909
+        }
+      ]
+    },
+    {
+      "event_id": "event-0475",
+      "title": "Brazilian Real Weakness Weighs on Arabica Coffee Prices - TradingView",
+      "merges": [
+        {
+          "item_id": 50487,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0366",
-      "title": "Ukraine Expands Covert Operations Against Russia Worldwide - Demokratis.co.id",
+      "event_id": "event-0480",
+      "title": "Redwire Wins Computer Contract for ESA's First In-Orbit Servicing Mission - Benzinga",
       "merges": [
         {
-          "item_id": 49979,
+          "item_id": 50353,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0385",
-      "title": "我国黑土地质量有效提升 - 央视网",
+      "event_id": "event-0491",
+      "title": "NMCFHPC Holds Change of Command Ceremony [Image 3 of 6] - DVIDS",
       "merges": [
         {
-          "item_id": 50003,
+          "item_id": 50829,
           "reason": "title_similarity",
-          "similarity": 0.88
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0398",
-      "title": "El Nino Threatens Potato Production and Raises Food Prices - bsinews.id",
+      "event_id": "event-0511",
+      "title": "Redwire Selected To Supply Onboard Computer For ESA’s In-Orbit Servicing Mission - Stocktwits",
       "merges": [
         {
-          "item_id": 50051,
+          "item_id": 50361,
           "reason": "title_similarity",
-          "similarity": 0.983
+          "similarity": 0.926
+        }
+      ]
+    },
+    {
+      "event_id": "event-0518",
+      "title": "Redwire Selected to Provide Onboard Computer for ESA’s First Commercial In-Orbit Servicing Mission - 01net",
+      "merges": [
+        {
+          "item_id": 50384,
+          "reason": "title_similarity",
+          "similarity": 1.0
         },
         {
-          "item_id": 50060,
-          "reason": "title_similarity",
-          "similarity": 0.983
-        }
-      ]
-    },
-    {
-      "event_id": "event-0434",
-      "title": "海南“筑梦想环岛专列”再启程500余名一线职工开启环岛思政研学之旅- 中国日报网 - China Daily",
-      "merges": [
-        {
-          "item_id": 50277,
-          "reason": "title_similarity",
-          "similarity": 0.904
-        }
-      ]
-    },
-    {
-      "event_id": "event-0450",
-      "title": "India AI Impact Summit 2026 Showcases Youth-Led AI Innovation for Public Good - Press Information Bureau",
-      "merges": [
-        {
-          "item_id": 49737,
+          "item_id": 50352,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0460",
-      "title": "Dumpster fire next to building at ADM Milling, Camp Hill PA - NewsBreak: Local News & Alerts",
+      "event_id": "event-0531",
+      "title": "Japan’s education minister resigns over funding scandal in fresh blow to Takaichi’s cabinet - 联合早报",
       "merges": [
         {
-          "item_id": 50247,
+          "item_id": 50627,
           "reason": "title_similarity",
-          "similarity": 0.908
+          "similarity": 0.882
         }
       ]
     },
     {
-      "event_id": "event-0470",
-      "title": "谁在给农民“科普”假农药？斩断网售假劣农药黑链条 - www.jcrb.com",
+      "event_id": "event-0536",
+      "title": "Redwire wins contract to supply computer for ESA servicing mission By Investing.com - Investing.com South Africa",
       "merges": [
         {
-          "item_id": 49668,
+          "item_id": 50404,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0533",
-      "title": "Chesnee vs R-S Central Boys Basketball - Jan 14, 2027 - Sports Illustrated",
-      "merges": [
-        {
-          "item_id": 49908,
-          "reason": "title_similarity",
-          "similarity": 0.931
-        }
-      ]
-    },
-    {
-      "event_id": "event-0578",
-      "title": "中国经济样本观察·企业样本篇丨25年坚守一颗农“芯”——安徽新世纪农业坚守乡村育种记 - 新华网",
-      "merges": [
-        {
-          "item_id": 49663,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0581",
-      "title": "江西省宜春市高安市发布霜冻蓝色预警信号 - QQ News",
-      "merges": [
-        {
-          "item_id": 50022,
-          "reason": "title_similarity",
-          "similarity": 0.914
         },
         {
-          "item_id": 50019,
-          "reason": "title_similarity",
-          "similarity": 0.895
-        }
-      ]
-    },
-    {
-      "event_id": "event-0582",
-      "title": "江西省赣州市龙南市发布霜冻蓝色预警信号 - News.QQ.com",
-      "merges": [
-        {
-          "item_id": 50025,
-          "reason": "title_similarity",
-          "similarity": 0.895
-        }
-      ]
-    },
-    {
-      "event_id": "event-0594",
-      "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
-      "merges": [
-        {
-          "item_id": 50260,
+          "item_id": 50407,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0638",
-      "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - 搜狐网",
+      "event_id": "event-0622",
+      "title": "Japan’s Education Minister Resigns Over Fundraising Controversy - Voice of Nigeria",
+      "merges": [
+        {
+          "item_id": 50656,
+          "reason": "title_similarity",
+          "similarity": 0.885
+        }
+      ]
+    },
+    {
+      "event_id": "event-0706",
+      "title": "12月28日“农产品批发价格200指数”比上周五上升0.52个点 - 中国新闻网",
+      "merges": [
+        {
+          "item_id": 50458,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0713",
+      "title": "长春“空天地一体化”入选央视《智联中国·明日城市2026》年度样本 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 50414,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0761",
+      "title": "Cumin Prices Steady in India, 28 Dec 2026: EUR 2.48/kg FOB - CMB News",
+      "merges": [
+        {
+          "item_id": 50505,
+          "reason": "title_similarity",
+          "similarity": 0.891
+        }
+      ]
+    },
+    {
+      "event_id": "event-0800",
+      "title": "Japan’s Education Minister Quits Over Fundraising Scandal - Bloomberg",
+      "merges": [
+        {
+          "item_id": 50651,
+          "reason": "title_similarity",
+          "similarity": 0.906
+        }
+      ]
+    },
+    {
+      "event_id": "event-0806",
+      "title": "三明新增9个“国字号”农产品 - 凤凰网",
+      "merges": [
+        {
+          "item_id": 50471,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0822",
+      "title": "新闻·期现·数据 | AI智糖日报（2026年12月25日） - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 50899,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50898,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50901,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0838",
+      "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - QQ News",
       "merges": [
         {
           "item_id": 49893,
@@ -326,40 +296,29 @@
       ]
     },
     {
-      "event_id": "event-0665",
-      "title": "Real reason behind Jade Cargill's WWE absence - Wrestling World",
+      "event_id": "event-0842",
+      "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
       "merges": [
         {
-          "item_id": 49820,
-          "reason": "title_similarity",
-          "similarity": 0.909
-        }
-      ]
-    },
-    {
-      "event_id": "event-0672",
-      "title": "Kazakhstan, China take drone cooperation to new heights - Qazinform",
-      "merges": [
-        {
-          "item_id": 49738,
+          "item_id": 50871,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0677",
-      "title": "Cape Cod's cranberry bogs are getting a boost. See which farms won grants - Yahoo",
+      "event_id": "event-0851",
+      "title": "2026年第五届海南自贸港（临高）乡村振兴高质量发展论坛开幕式及主论坛举行 - 凤凰网",
       "merges": [
         {
-          "item_id": 49732,
+          "item_id": 50908,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0691",
+      "event_id": "event-0852",
       "title": "“海南鲜品”上海线下选品中心正式启用 - 新华网",
       "merges": [
         {
@@ -370,29 +329,13 @@
       ]
     },
     {
-      "event_id": "event-0757",
-      "title": "Backstage Update on Jade Cargill’s WWE Absence - NewsBreak: Local News & Alerts",
+      "event_id": "event-0856",
+      "title": "中新网关注 | （乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子 - 搜狐网",
       "merges": [
         {
-          "item_id": 49817,
+          "item_id": 49886,
           "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 49811,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0820",
-      "title": "广西平桂：甜蜜产业跑出新速度 - 华人头条",
-      "merges": [
-        {
-          "item_id": 49143,
-          "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.893
         }
       ]
     }
