@@ -1,71 +1,169 @@
 {
-  "generated_at": "2026-12-29T03:18:50.769471+00:00",
+  "generated_at": "2026-12-30T01:44:07.287234+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0287",
-      "title": "Cuba US - The Batesville Daily Guard",
+      "event_id": "event-0289",
+      "title": "South Sudan Acute Food Insecurity Classification",
       "merges": [
         {
-          "item_id": 50424,
+          "item_id": 51392,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0336",
+      "title": "Cuba US - Dayton Daily News",
+      "merges": [
+        {
+          "item_id": 51036,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0345",
+      "title": "Sugar Prices Fall in India, 29 Dec 2026 - CMB News",
+      "merges": [
+        {
+          "item_id": 51097,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0376",
+      "title": "News - How Rear Adm. Benjamin F. Isherwood Helped Usher the Navy into the Age of Steam - DVIDS",
+      "merges": [
+        {
+          "item_id": 51347,
+          "reason": "title_similarity",
+          "similarity": 0.964
+        }
+      ]
+    },
+    {
+      "event_id": "event-0378",
+      "title": "Saline County Jail Bookings 12-29-2026 - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 50812,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0406",
+      "title": "At least two buildings destroyed at US-hit Havana port: satellite analysis - NZ Herald",
+      "merges": [
+        {
+          "item_id": 51021,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0482",
+      "title": "Planet Labs' Q4 Revenue Outlook: Can Sales Growth Stay Above 30%? - Zacks Investment Research",
+      "merges": [
+        {
+          "item_id": 51000,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0497",
+      "title": "视频丨一张防贫网 如何兜住千家万户的好日子？ - 广东广播电视台",
+      "merges": [
+        {
+          "item_id": 51397,
+          "reason": "title_similarity",
+          "similarity": 0.923
+        }
+      ]
+    },
+    {
+      "event_id": "event-0603",
+      "title": "20261229郑商所白糖期货持仓数据 - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 50890,
+          "reason": "title_similarity",
+          "similarity": 0.947
+        }
+      ]
+    },
+    {
+      "event_id": "event-0604",
+      "title": "20261229国内制糖集团报价 - 泛糖科技",
+      "merges": [
+        {
+          "item_id": 50888,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0645",
+      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 51341,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 50431,
+          "item_id": 51321,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 50430,
+          "item_id": 51322,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 50425,
+          "item_id": 51324,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51323,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0312",
-      "title": "Satellite photos show destruction wrought by U.S. strikes on the Port of Havana - NewsBreak: Local News & Alerts",
+      "event_id": "event-0725",
+      "title": "Watch Foreign involvement suspected in Cuba's drone capabilities - FNC - FOX One",
       "merges": [
         {
-          "item_id": 50418,
+          "item_id": 50831,
           "reason": "title_similarity",
-          "similarity": 0.887
+          "similarity": 0.921
         }
       ]
     },
     {
-      "event_id": "event-0343",
-      "title": "Planet Labs CEO Marshall Spencer Exercises Options, Gifts 250,000 Shares - kalkine.com",
+      "event_id": "event-0738",
+      "title": "ADM Jammu reviews arrangements for Parkash Purab of Shri Guru Gobind Singh Ji Maharaj - Rising Kashmir",
       "merges": [
         {
-          "item_id": 50429,
-          "reason": "title_similarity",
-          "similarity": 0.901
-        }
-      ]
-    },
-    {
-      "event_id": "event-0358",
-      "title": "Brazil Soybean Stress Builds as El Niño Peaks, Snodgrass Says - American Ag Network",
-      "merges": [
-        {
-          "item_id": 50514,
+          "item_id": 50835,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0408",
-      "title": "ADM Jammu reviews arrangements for Parkash Purab of Shri Guru Gobind Singh Ji Maharaj - Statetimes",
-      "merges": [
+        },
         {
           "item_id": 50856,
           "reason": "title_similarity",
@@ -74,66 +172,63 @@
       ]
     },
     {
-      "event_id": "event-0420",
-      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "event_id": "event-0751",
+      "title": "GCC Water-Soluble Fertilizers - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
       "merges": [
         {
-          "item_id": 50782,
+          "item_id": 51102,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.95
         },
         {
-          "item_id": 50779,
+          "item_id": 51122,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.911
         },
         {
-          "item_id": 50789,
+          "item_id": 51121,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.938
         },
         {
-          "item_id": 50794,
+          "item_id": 51120,
           "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0457",
-      "title": "Trump to let AI chip export bill become law without his signature - Cryptopolitan",
-      "merges": [
+          "similarity": 0.969
+        },
         {
-          "item_id": 50558,
+          "item_id": 51103,
           "reason": "title_similarity",
-          "similarity": 0.909
-        }
-      ]
-    },
-    {
-      "event_id": "event-0475",
-      "title": "Brazilian Real Weakness Weighs on Arabica Coffee Prices - TradingView",
-      "merges": [
+          "similarity": 0.963
+        },
         {
-          "item_id": 50487,
+          "item_id": 51099,
           "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0480",
-      "title": "Redwire Wins Computer Contract for ESA's First In-Orbit Servicing Mission - Benzinga",
-      "merges": [
+          "similarity": 0.95
+        },
         {
-          "item_id": 50353,
+          "item_id": 51125,
           "reason": "title_similarity",
-          "similarity": 1.0
+          "similarity": 0.95
+        },
+        {
+          "item_id": 51123,
+          "reason": "title_similarity",
+          "similarity": 0.945
+        },
+        {
+          "item_id": 51101,
+          "reason": "title_similarity",
+          "similarity": 0.956
+        },
+        {
+          "item_id": 51100,
+          "reason": "title_similarity",
+          "similarity": 0.905
         }
       ]
     },
     {
-      "event_id": "event-0491",
+      "event_id": "event-0806",
       "title": "NMCFHPC Holds Change of Command Ceremony [Image 3 of 6] - DVIDS",
       "merges": [
         {
@@ -144,127 +239,7 @@
       ]
     },
     {
-      "event_id": "event-0511",
-      "title": "Redwire Selected To Supply Onboard Computer For ESA’s In-Orbit Servicing Mission - Stocktwits",
-      "merges": [
-        {
-          "item_id": 50361,
-          "reason": "title_similarity",
-          "similarity": 0.926
-        }
-      ]
-    },
-    {
-      "event_id": "event-0518",
-      "title": "Redwire Selected to Provide Onboard Computer for ESA’s First Commercial In-Orbit Servicing Mission - 01net",
-      "merges": [
-        {
-          "item_id": 50384,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50352,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0531",
-      "title": "Japan’s education minister resigns over funding scandal in fresh blow to Takaichi’s cabinet - 联合早报",
-      "merges": [
-        {
-          "item_id": 50627,
-          "reason": "title_similarity",
-          "similarity": 0.882
-        }
-      ]
-    },
-    {
-      "event_id": "event-0536",
-      "title": "Redwire wins contract to supply computer for ESA servicing mission By Investing.com - Investing.com South Africa",
-      "merges": [
-        {
-          "item_id": 50404,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50407,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0622",
-      "title": "Japan’s Education Minister Resigns Over Fundraising Controversy - Voice of Nigeria",
-      "merges": [
-        {
-          "item_id": 50656,
-          "reason": "title_similarity",
-          "similarity": 0.885
-        }
-      ]
-    },
-    {
-      "event_id": "event-0706",
-      "title": "12月28日“农产品批发价格200指数”比上周五上升0.52个点 - 中国新闻网",
-      "merges": [
-        {
-          "item_id": 50458,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0713",
-      "title": "长春“空天地一体化”入选央视《智联中国·明日城市2026》年度样本 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 50414,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0761",
-      "title": "Cumin Prices Steady in India, 28 Dec 2026: EUR 2.48/kg FOB - CMB News",
-      "merges": [
-        {
-          "item_id": 50505,
-          "reason": "title_similarity",
-          "similarity": 0.891
-        }
-      ]
-    },
-    {
-      "event_id": "event-0800",
-      "title": "Japan’s Education Minister Quits Over Fundraising Scandal - Bloomberg",
-      "merges": [
-        {
-          "item_id": 50651,
-          "reason": "title_similarity",
-          "similarity": 0.906
-        }
-      ]
-    },
-    {
-      "event_id": "event-0806",
-      "title": "三明新增9个“国字号”农产品 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 50471,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0822",
+      "event_id": "event-0844",
       "title": "新闻·期现·数据 | AI智糖日报（2026年12月25日） - 泛糖科技",
       "merges": [
         {
@@ -285,7 +260,23 @@
       ]
     },
     {
-      "event_id": "event-0838",
+      "event_id": "event-0861",
+      "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
+      "merges": [
+        {
+          "item_id": 49879,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 50871,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0863",
       "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - QQ News",
       "merges": [
         {
@@ -296,40 +287,7 @@
       ]
     },
     {
-      "event_id": "event-0842",
-      "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
-      "merges": [
-        {
-          "item_id": 50871,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0851",
-      "title": "2026年第五届海南自贸港（临高）乡村振兴高质量发展论坛开幕式及主论坛举行 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 50908,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0852",
-      "title": "“海南鲜品”上海线下选品中心正式启用 - 新华网",
-      "merges": [
-        {
-          "item_id": 50281,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0856",
+      "event_id": "event-0880",
       "title": "中新网关注 | （乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子 - 搜狐网",
       "merges": [
         {
