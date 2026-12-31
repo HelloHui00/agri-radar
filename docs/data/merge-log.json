@@ -1,122 +1,104 @@
 {
-  "generated_at": "2026-12-30T01:44:07.287234+00:00",
+  "generated_at": "2026-12-31T01:24:36.342575+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0289",
-      "title": "South Sudan Acute Food Insecurity Classification",
+      "event_id": "event-0296",
+      "title": "12月30日粮食ETF国泰基金份额减少100万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
       "merges": [
         {
-          "item_id": 51392,
+          "item_id": 51821,
+          "reason": "title_similarity",
+          "similarity": 0.917
+        }
+      ]
+    },
+    {
+      "event_id": "event-0312",
+      "title": "Rubio says US wants Democracy in Cuba as Trump, allies sign joint declaration - WPDE",
+      "merges": [
+        {
+          "item_id": 51556,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0336",
-      "title": "Cuba US - Dayton Daily News",
-      "merges": [
-        {
-          "item_id": 51036,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0345",
-      "title": "Sugar Prices Fall in India, 29 Dec 2026 - CMB News",
-      "merges": [
-        {
-          "item_id": 51097,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0376",
-      "title": "News - How Rear Adm. Benjamin F. Isherwood Helped Usher the Navy into the Age of Steam - DVIDS",
-      "merges": [
-        {
-          "item_id": 51347,
-          "reason": "title_similarity",
-          "similarity": 0.964
-        }
-      ]
-    },
-    {
-      "event_id": "event-0378",
-      "title": "Saline County Jail Bookings 12-29-2026 - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 50812,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0406",
-      "title": "At least two buildings destroyed at US-hit Havana port: satellite analysis - NZ Herald",
-      "merges": [
-        {
-          "item_id": 51021,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0482",
-      "title": "Planet Labs' Q4 Revenue Outlook: Can Sales Growth Stay Above 30%? - Zacks Investment Research",
-      "merges": [
-        {
-          "item_id": 51000,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0497",
-      "title": "视频丨一张防贫网 如何兜住千家万户的好日子？ - 广东广播电视台",
-      "merges": [
-        {
-          "item_id": 51397,
-          "reason": "title_similarity",
-          "similarity": 0.923
-        }
-      ]
-    },
-    {
-      "event_id": "event-0603",
-      "title": "20261229郑商所白糖期货持仓数据 - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 50890,
-          "reason": "title_similarity",
-          "similarity": 0.947
-        }
-      ]
-    },
-    {
-      "event_id": "event-0604",
-      "title": "20261229国内制糖集团报价 - 泛糖科技",
-      "merges": [
-        {
-          "item_id": 50888,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        }
-      ]
-    },
-    {
-      "event_id": "event-0645",
+      "event_id": "event-0313",
       "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
       "merges": [
+        {
+          "item_id": 51853,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51855,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51857,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51859,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51870,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51860,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51861,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51856,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51862,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51869,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51871,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51882,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51876,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 51319,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
         {
           "item_id": 51341,
           "reason": "title_similarity",
@@ -145,27 +127,77 @@
       ]
     },
     {
-      "event_id": "event-0725",
-      "title": "Watch Foreign involvement suspected in Cuba's drone capabilities - FNC - FOX One",
+      "event_id": "event-0395",
+      "title": "Argentina's Farmers Face a Double Threat From Flooding Rains - DTN Progressive Farmer",
       "merges": [
         {
-          "item_id": 50831,
+          "item_id": 51789,
           "reason": "title_similarity",
-          "similarity": 0.921
+          "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0738",
-      "title": "ADM Jammu reviews arrangements for Parkash Purab of Shri Guru Gobind Singh Ji Maharaj - Rising Kashmir",
+      "event_id": "event-0396",
+      "title": "Coffee Prices Pressured by Brazilian Real Weakness - TradingView",
       "merges": [
         {
-          "item_id": 50835,
+          "item_id": 51622,
           "reason": "title_similarity",
           "similarity": 1.0
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "event-0477",
+      "title": "BlackSky Expands Partnership With HEO: Can NEI Provide Strategic Edge? - Nasdaq",
+      "merges": [
         {
-          "item_id": 50856,
+          "item_id": 51543,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0481",
+      "title": "农业农村部等四部门部署元旦春节期间“菜篮子”产品稳产保供工作 - 网易新闻客户端",
+      "merges": [
+        {
+          "item_id": 51568,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0492",
+      "title": "Trump Adm. has lost touch with reality: IRGC - NewsCord",
+      "merges": [
+        {
+          "item_id": 51346,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0640",
+      "title": "Chickpea Prices Firm in India, 30 Dec 2026: EUR 1.24/kg FOB - CMB News",
+      "merges": [
+        {
+          "item_id": 51637,
+          "reason": "title_similarity",
+          "similarity": 0.947
+        }
+      ]
+    },
+    {
+      "event_id": "event-0702",
+      "title": "Vietnam improves hydro-meteorological forecasting capacity for APEC 2027 - ຂ່າວສານປະເທດລາວ",
+      "merges": [
+        {
+          "item_id": 51657,
           "reason": "title_similarity",
           "similarity": 1.0
         }
@@ -173,127 +205,67 @@
     },
     {
       "event_id": "event-0751",
-      "title": "GCC Water-Soluble Fertilizers - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+      "title": "九场沙龙，一场长谈：党外智慧如何汇入海南自贸港？ - 中国新闻网",
       "merges": [
         {
-          "item_id": 51102,
-          "reason": "title_similarity",
-          "similarity": 0.95
-        },
-        {
-          "item_id": 51122,
-          "reason": "title_similarity",
-          "similarity": 0.911
-        },
-        {
-          "item_id": 51121,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        },
-        {
-          "item_id": 51120,
-          "reason": "title_similarity",
-          "similarity": 0.969
-        },
-        {
-          "item_id": 51103,
-          "reason": "title_similarity",
-          "similarity": 0.963
-        },
-        {
-          "item_id": 51099,
-          "reason": "title_similarity",
-          "similarity": 0.95
-        },
-        {
-          "item_id": 51125,
-          "reason": "title_similarity",
-          "similarity": 0.95
-        },
-        {
-          "item_id": 51123,
-          "reason": "title_similarity",
-          "similarity": 0.945
-        },
-        {
-          "item_id": 51101,
-          "reason": "title_similarity",
-          "similarity": 0.956
-        },
-        {
-          "item_id": 51100,
-          "reason": "title_similarity",
-          "similarity": 0.905
-        }
-      ]
-    },
-    {
-      "event_id": "event-0806",
-      "title": "NMCFHPC Holds Change of Command Ceremony [Image 3 of 6] - DVIDS",
-      "merges": [
-        {
-          "item_id": 50829,
+          "item_id": 51421,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0844",
-      "title": "新闻·期现·数据 | AI智糖日报（2026年12月25日） - 泛糖科技",
+      "event_id": "event-0761",
+      "title": "从西亚沙漠到南海之滨6万株阿联酋椰枣苗如何在海南扎根结果？ - 搜狐网",
       "merges": [
         {
-          "item_id": 50899,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50898,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 50901,
+          "item_id": 51946,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0861",
+      "event_id": "event-0763",
+      "title": "South Sudan Acute Food Insecurity Classification",
+      "merges": [
+        {
+          "item_id": 51392,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0786",
+      "title": "News - How Rear Adm. Benjamin F. Isherwood Helped Usher the Navy into the Age of Steam - DVIDS",
+      "merges": [
+        {
+          "item_id": 51347,
+          "reason": "title_similarity",
+          "similarity": 0.964
+        }
+      ]
+    },
+    {
+      "event_id": "event-0802",
+      "title": "一渠清水，润出丰收底气 - 搜狐网",
+      "merges": [
+        {
+          "item_id": 51401,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0892",
       "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
       "merges": [
         {
           "item_id": 49879,
           "reason": "title_similarity",
           "similarity": 1.0
-        },
-        {
-          "item_id": 50871,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0863",
-      "title": "顺着大河流向海｜昌化江畔，看南繁沃土如何孕育“中国种” - QQ News",
-      "merges": [
-        {
-          "item_id": 49893,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0880",
-      "title": "中新网关注 | （乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子 - 搜狐网",
-      "merges": [
-        {
-          "item_id": 49886,
-          "reason": "title_similarity",
-          "similarity": 0.893
         }
       ]
     }
