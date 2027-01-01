@@ -1,269 +1,272 @@
 {
-  "generated_at": "2026-12-31T01:24:36.342575+00:00",
+  "generated_at": "2027-01-01T01:44:34.635970+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0296",
-      "title": "12月30日粮食ETF国泰基金份额减少100万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
+      "event_id": "event-0310",
+      "title": "12月31日粮食ETF鹏华基金份额减少1000万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
       "merges": [
         {
-          "item_id": 51821,
+          "item_id": 52433,
           "reason": "title_similarity",
-          "similarity": 0.917
+          "similarity": 0.887
+        },
+        {
+          "item_id": 52430,
+          "reason": "title_similarity",
+          "similarity": 0.948
         }
       ]
     },
     {
-      "event_id": "event-0312",
-      "title": "Rubio says US wants Democracy in Cuba as Trump, allies sign joint declaration - WPDE",
+      "event_id": "event-0315",
+      "title": "Former Saline County Treasurer’s office employee arrested - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 51556,
+          "item_id": 52472,
+          "reason": "title_similarity",
+          "similarity": 0.955
+        }
+      ]
+    },
+    {
+      "event_id": "event-0316",
+      "title": "$475M seized in Iranian cryptocurrency in 2026, given to terrorism victims: CENTCOM - KVII",
+      "merges": [
+        {
+          "item_id": 52507,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0313",
+      "event_id": "event-0367",
+      "title": "GX94 Precision Weather Forecast – Thurs. Dec. 31, 2026 (MIdday) - GX94 Radio",
+      "merges": [
+        {
+          "item_id": 52268,
+          "reason": "title_similarity",
+          "similarity": 0.936
+        }
+      ]
+    },
+    {
+      "event_id": "event-0387",
+      "title": "Bahrain Prochloraz and Imidazole Fungicides - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+      "merges": [
+        {
+          "item_id": 52239,
+          "reason": "title_similarity",
+          "similarity": 0.967
+        }
+      ]
+    },
+    {
+      "event_id": "event-0439",
+      "title": "LEGAL NOTICE: ZONING BOARD OF APPEALS — 174 AND 176 MIDDLESEX TURNPIKE - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 52441,
+          "reason": "title_similarity",
+          "similarity": 0.912
+        }
+      ]
+    },
+    {
+      "event_id": "event-0478",
+      "title": "Freedom Broker initiated coverage on Bunge with a new price target - Quantisnow",
+      "merges": [
+        {
+          "item_id": 52492,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        },
+        {
+          "item_id": 52503,
+          "reason": "title_similarity",
+          "similarity": 0.926
+        }
+      ]
+    },
+    {
+      "event_id": "event-0585",
       "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 51853,
+          "item_id": 52446,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51855,
+          "item_id": 52465,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51857,
+          "item_id": 52463,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51859,
+          "item_id": 52452,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51870,
+          "item_id": 52445,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51860,
+          "item_id": 52449,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51861,
+          "item_id": 52454,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51856,
+          "item_id": 52457,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51862,
+          "item_id": 52470,
           "reason": "title_similarity",
           "similarity": 1.0
         },
         {
-          "item_id": 51869,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51871,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51882,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51876,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51319,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51341,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51321,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51322,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51324,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 51323,
+          "item_id": 52469,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0395",
-      "title": "Argentina's Farmers Face a Double Threat From Flooding Rains - DTN Progressive Farmer",
+      "event_id": "event-0598",
+      "title": "罗成，获任重庆市副市长 - 搜狐网",
       "merges": [
         {
-          "item_id": 51789,
+          "item_id": 52189,
+          "reason": "title_similarity",
+          "similarity": 0.9
+        }
+      ]
+    },
+    {
+      "event_id": "event-0617",
+      "title": "12月31日“农产品批发价格200指数”比昨天上升0.51个点 - 中国新闻网",
+      "merges": [
+        {
+          "item_id": 52177,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0396",
-      "title": "Coffee Prices Pressured by Brazilian Real Weakness - TradingView",
+      "event_id": "event-0619",
+      "title": "四部门部署“两节”期间“菜篮子”产品稳产保供 - 中国新闻网",
       "merges": [
         {
-          "item_id": 51622,
+          "item_id": 52176,
+          "reason": "title_similarity",
+          "similarity": 0.957
+        }
+      ]
+    },
+    {
+      "event_id": "event-0638",
+      "title": "跨年冷空气来了！上海发布寒潮、大风蓝色预警信号 - ThePaper.cn",
+      "merges": [
+        {
+          "item_id": 52204,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0477",
-      "title": "BlackSky Expands Partnership With HEO: Can NEI Provide Strategic Edge? - Nasdaq",
+      "event_id": "event-0643",
+      "title": "20261231国内制糖集团报价 - 泛糖科技",
       "merges": [
         {
-          "item_id": 51543,
+          "item_id": 51937,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        }
+      ]
+    },
+    {
+      "event_id": "event-0774",
+      "title": "元旦最低气温-8℃！安徽发布寒潮蓝色预警 - 凤凰网安徽",
+      "merges": [
+        {
+          "item_id": 52208,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0481",
-      "title": "农业农村部等四部门部署元旦春节期间“菜篮子”产品稳产保供工作 - 网易新闻客户端",
+      "event_id": "event-0793",
+      "title": "海南胶林下“铁姑娘”：收获“满杯”胶乳 - 腾讯新闻",
       "merges": [
         {
-          "item_id": 51568,
+          "item_id": 51943,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0492",
-      "title": "Trump Adm. has lost touch with reality: IRGC - NewsCord",
+      "event_id": "event-0823",
+      "title": "在广西想吃甘蔗很容易，只要脸皮厚，张嘴就能讨到 - 网易新闻客户端",
       "merges": [
         {
-          "item_id": 51346,
+          "item_id": 52557,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0640",
-      "title": "Chickpea Prices Firm in India, 30 Dec 2026: EUR 1.24/kg FOB - CMB News",
+      "event_id": "event-0843",
+      "title": "华南农业大学成立岭南茶学院 - 中青在线",
       "merges": [
         {
-          "item_id": 51637,
-          "reason": "title_similarity",
-          "similarity": 0.947
-        }
-      ]
-    },
-    {
-      "event_id": "event-0702",
-      "title": "Vietnam improves hydro-meteorological forecasting capacity for APEC 2027 - ຂ່າວສານປະເທດລາວ",
-      "merges": [
-        {
-          "item_id": 51657,
+          "item_id": 52553,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0751",
-      "title": "九场沙龙，一场长谈：党外智慧如何汇入海南自贸港？ - 中国新闻网",
+      "event_id": "event-0865",
+      "title": "广东清远一地被曝山谷水体被污染，附近泉水已变成黑色，当地通报：已关停1家养猪场，转运生猪800头，场内积存粪污全部清理 - 凤凰网",
       "merges": [
         {
-          "item_id": 51421,
+          "item_id": 52551,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0761",
+      "event_id": "event-0870",
       "title": "从西亚沙漠到南海之滨6万株阿联酋椰枣苗如何在海南扎根结果？ - 搜狐网",
       "merges": [
         {
           "item_id": 51946,
           "reason": "title_similarity",
           "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0763",
-      "title": "South Sudan Acute Food Insecurity Classification",
-      "merges": [
+        },
         {
-          "item_id": 51392,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0786",
-      "title": "News - How Rear Adm. Benjamin F. Isherwood Helped Usher the Navy into the Age of Steam - DVIDS",
-      "merges": [
-        {
-          "item_id": 51347,
-          "reason": "title_similarity",
-          "similarity": 0.964
-        }
-      ]
-    },
-    {
-      "event_id": "event-0802",
-      "title": "一渠清水，润出丰收底气 - 搜狐网",
-      "merges": [
-        {
-          "item_id": 51401,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0892",
-      "title": "深圳一写字楼种出水稻，身高只有20多厘米，年亩产竟高达3000公斤，一年四季都能长，口感软糯香甜，稻壳还能做半导体材料 - 新浪财经",
-      "merges": [
-        {
-          "item_id": 49879,
+          "item_id": 52582,
           "reason": "title_similarity",
           "similarity": 1.0
         }
