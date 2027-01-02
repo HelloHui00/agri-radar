@@ -1,99 +1,49 @@
 {
-  "generated_at": "2027-01-01T01:44:34.635970+00:00",
+  "generated_at": "2027-01-02T01:45:21.516820+00:00",
   "strategy": "canonical_url_or_title_similarity_v1",
   "merge_strategy_note": "Conservative lexical clustering only; does not claim semantic equivalence.",
   "events": [
     {
-      "event_id": "event-0310",
-      "title": "12月31日粮食ETF鹏华基金份额减少1000万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
+      "event_id": "event-0222",
+      "title": "Argentina Flufenacet and Dimethenamid - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
       "merges": [
         {
-          "item_id": 52433,
+          "item_id": 52777,
           "reason": "title_similarity",
-          "similarity": 0.887
+          "similarity": 0.953
+        }
+      ]
+    },
+    {
+      "event_id": "event-0333",
+      "title": "This Dividend King Has Raised Its Payout for 54 Straight Years and Its Stock Just Got Cheaper - AOL.com",
+      "merges": [
+        {
+          "item_id": 52966,
+          "reason": "title_similarity",
+          "similarity": 1.0
         },
         {
-          "item_id": 52430,
+          "item_id": 52953,
           "reason": "title_similarity",
-          "similarity": 0.948
-        }
-      ]
-    },
-    {
-      "event_id": "event-0315",
-      "title": "Former Saline County Treasurer’s office employee arrested - NewsBreak: Local News & Alerts",
-      "merges": [
+          "similarity": 1.0
+        },
         {
-          "item_id": 52472,
-          "reason": "title_similarity",
-          "similarity": 0.955
-        }
-      ]
-    },
-    {
-      "event_id": "event-0316",
-      "title": "$475M seized in Iranian cryptocurrency in 2026, given to terrorism victims: CENTCOM - KVII",
-      "merges": [
-        {
-          "item_id": 52507,
+          "item_id": 52951,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0367",
-      "title": "GX94 Precision Weather Forecast – Thurs. Dec. 31, 2026 (MIdday) - GX94 Radio",
-      "merges": [
-        {
-          "item_id": 52268,
-          "reason": "title_similarity",
-          "similarity": 0.936
-        }
-      ]
-    },
-    {
-      "event_id": "event-0387",
-      "title": "Bahrain Prochloraz and Imidazole Fungicides - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
-      "merges": [
-        {
-          "item_id": 52239,
-          "reason": "title_similarity",
-          "similarity": 0.967
-        }
-      ]
-    },
-    {
-      "event_id": "event-0439",
-      "title": "LEGAL NOTICE: ZONING BOARD OF APPEALS — 174 AND 176 MIDDLESEX TURNPIKE - NewsBreak: Local News & Alerts",
-      "merges": [
-        {
-          "item_id": 52441,
-          "reason": "title_similarity",
-          "similarity": 0.912
-        }
-      ]
-    },
-    {
-      "event_id": "event-0478",
-      "title": "Freedom Broker initiated coverage on Bunge with a new price target - Quantisnow",
-      "merges": [
-        {
-          "item_id": 52492,
-          "reason": "title_similarity",
-          "similarity": 0.938
-        },
-        {
-          "item_id": 52503,
-          "reason": "title_similarity",
-          "similarity": 0.926
-        }
-      ]
-    },
-    {
-      "event_id": "event-0585",
+      "event_id": "event-0366",
       "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
       "merges": [
+        {
+          "item_id": 52448,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
         {
           "item_id": 52446,
           "reason": "title_similarity",
@@ -147,51 +97,115 @@
       ]
     },
     {
-      "event_id": "event-0598",
-      "title": "罗成，获任重庆市副市长 - 搜狐网",
+      "event_id": "event-0371",
+      "title": "Voyager 1 Beams Science Data Again After 33-Day Blackout - TechnoSports Media Group",
       "merges": [
         {
-          "item_id": 52189,
+          "item_id": 52608,
           "reason": "title_similarity",
-          "similarity": 0.9
+          "similarity": 0.946
         }
       ]
     },
     {
-      "event_id": "event-0617",
-      "title": "12月31日“农产品批发价格200指数”比昨天上升0.51个点 - 中国新闻网",
+      "event_id": "event-0519",
+      "title": "$475M seized in Iranian cryptocurrency in 2026, given to terrorism victims: CENTCOM - WPDE",
       "merges": [
         {
-          "item_id": 52177,
+          "item_id": 52495,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 52507,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0619",
-      "title": "四部门部署“两节”期间“菜篮子”产品稳产保供 - 中国新闻网",
+      "event_id": "event-0527",
+      "title": "Aggravated Assault on a LEO, Manslaughter, and Domestic Violence in Carthage and Leake County Arrests - NewsBreak: Local News & Alerts",
       "merges": [
         {
-          "item_id": 52176,
-          "reason": "title_similarity",
-          "similarity": 0.957
-        }
-      ]
-    },
-    {
-      "event_id": "event-0638",
-      "title": "跨年冷空气来了！上海发布寒潮、大风蓝色预警信号 - ThePaper.cn",
-      "merges": [
-        {
-          "item_id": 52204,
+          "item_id": 52444,
           "reason": "title_similarity",
           "similarity": 1.0
         }
       ]
     },
     {
-      "event_id": "event-0643",
+      "event_id": "event-0698",
+      "title": "12月31日粮食ETF鹏华基金份额减少1000万份，重仓股隆平高科、北大荒、诺普信_基金提醒_雷达 - 证券之星",
+      "merges": [
+        {
+          "item_id": 52433,
+          "reason": "title_similarity",
+          "similarity": 0.887
+        },
+        {
+          "item_id": 52430,
+          "reason": "title_similarity",
+          "similarity": 0.948
+        }
+      ]
+    },
+    {
+      "event_id": "event-0703",
+      "title": "Former Saline County Treasurer’s office employee arrested - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 52472,
+          "reason": "title_similarity",
+          "similarity": 0.955
+        }
+      ]
+    },
+    {
+      "event_id": "event-0740",
+      "title": "LEGAL NOTICE: ZONING BOARD OF APPEALS — 174 AND 176 MIDDLESEX TURNPIKE - NewsBreak: Local News & Alerts",
+      "merges": [
+        {
+          "item_id": 52441,
+          "reason": "title_similarity",
+          "similarity": 0.912
+        }
+      ]
+    },
+    {
+      "event_id": "event-0761",
+      "title": "Freedom Broker initiated coverage on Bunge with a new price target - Quantisnow",
+      "merges": [
+        {
+          "item_id": 52492,
+          "reason": "title_similarity",
+          "similarity": 0.938
+        },
+        {
+          "item_id": 52503,
+          "reason": "title_similarity",
+          "similarity": 0.926
+        }
+      ]
+    },
+    {
+      "event_id": "event-0807",
+      "title": "从西亚沙漠到南海之滨 6万株阿联酋椰枣苗如何在海南扎根结果？ - 中阿合作论坛",
+      "merges": [
+        {
+          "item_id": 51428,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        },
+        {
+          "item_id": 52582,
+          "reason": "title_similarity",
+          "similarity": 1.0
+        }
+      ]
+    },
+    {
+      "event_id": "event-0815",
       "title": "20261231国内制糖集团报价 - 泛糖科技",
       "merges": [
         {
@@ -202,18 +216,7 @@
       ]
     },
     {
-      "event_id": "event-0774",
-      "title": "元旦最低气温-8℃！安徽发布寒潮蓝色预警 - 凤凰网安徽",
-      "merges": [
-        {
-          "item_id": 52208,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0793",
+      "event_id": "event-0859",
       "title": "海南胶林下“铁姑娘”：收获“满杯”胶乳 - 腾讯新闻",
       "merges": [
         {
@@ -224,7 +227,7 @@
       ]
     },
     {
-      "event_id": "event-0823",
+      "event_id": "event-0876",
       "title": "在广西想吃甘蔗很容易，只要脸皮厚，张嘴就能讨到 - 网易新闻客户端",
       "merges": [
         {
@@ -235,38 +238,11 @@
       ]
     },
     {
-      "event_id": "event-0843",
+      "event_id": "event-0883",
       "title": "华南农业大学成立岭南茶学院 - 中青在线",
       "merges": [
         {
           "item_id": 52553,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0865",
-      "title": "广东清远一地被曝山谷水体被污染，附近泉水已变成黑色，当地通报：已关停1家养猪场，转运生猪800头，场内积存粪污全部清理 - 凤凰网",
-      "merges": [
-        {
-          "item_id": 52551,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        }
-      ]
-    },
-    {
-      "event_id": "event-0870",
-      "title": "从西亚沙漠到南海之滨6万株阿联酋椰枣苗如何在海南扎根结果？ - 搜狐网",
-      "merges": [
-        {
-          "item_id": 51946,
-          "reason": "title_similarity",
-          "similarity": 1.0
-        },
-        {
-          "item_id": 52582,
           "reason": "title_similarity",
           "similarity": 1.0
         }
